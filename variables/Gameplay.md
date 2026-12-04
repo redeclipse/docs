@@ -313,6 +313,7 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `aitargethurttime` | how long bots remember who last hurt them when choosing whom to fight | `milliseconds` |
 | `aitargetcarrier` | multiplier of how far away bots treat an enemy carrying an objective | `value` |
 | `aitargetweak` | multiplier of how far away bots treat an enemy at half health or less | `value` |
+| `aistrafetime` | how long bots fighting at range step one way before they think about stepping the other, 0 = never | `milliseconds` |
 | `aiweightpull` | multiplier of waypoint pull when bots weigh routes | `value` |
 | `aiweightdrag` | divisor of waypoint drag when bots weigh routes, 0 = ignore drag | `value` |
 | `botbalancescale` | multiply the bot balance by this much | `value` |
