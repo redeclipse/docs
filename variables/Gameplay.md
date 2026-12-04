@@ -296,6 +296,12 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `itemdropspreadxy` | horizontal angle between items dropped at the same time | `degrees` |
 | `itemdropspreadz` | vertical angle between items dropped at the same time | `degrees` |
 | `aihunttime` | how long bots chase or escort in objective modes before re-evaluating | `milliseconds` |
+| `aigoalweapon` | how far away bots without a loadout weapon with ammo treat one they want, as a multiplier of its distance | `value` |
+| `aigoalrestock` | how far away armed bots treat a loadout weapon they want back, as a multiplier of its distance | `value` |
+| `aigoalitem` | how far away bots treat a weapon outside their loadout, as a multiplier of its distance | `value` |
+| `aigoalobjective` | how far away bots treat an objective, as a multiplier of its distance | `value` |
+| `aigoalheal` | multiplier of aigoalobjective for hurt bots guarding where they regenerate | `value` |
+| `aigoalassist` | how far away bots treat a team-mate to escort, as a multiplier of their distance | `value` |
 | `aiweightpull` | multiplier of waypoint pull when bots weigh routes | `value` |
 | `aiweightdrag` | divisor of waypoint drag when bots weigh routes, 0 = ignore drag | `value` |
 | `botbalancescale` | multiply the bot balance by this much | `value` |
