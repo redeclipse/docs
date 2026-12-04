@@ -298,6 +298,7 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `aihunttime` | how long bots chase or escort in objective modes before re-evaluating | `milliseconds` |
 | `aigoalweapon` | how far away bots without a loadout weapon with ammo treat one they want, as a multiplier of its distance | `value` |
 | `aigoalrestock` | how far away armed bots treat a loadout weapon they want back, as a multiplier of its distance | `value` |
+| `aigoaltrident` | multiplier of how far away bots treat the trident they threw, against other weapons they want | `value` |
 | `aigoalitem` | how far away bots treat a weapon outside their loadout, as a multiplier of its distance | `value` |
 | `aigoalobjective` | how far away bots treat an objective, as a multiplier of its distance | `value` |
 | `aigoalheal` | multiplier of aigoalobjective for hurt bots guarding where they regenerate | `value` |
