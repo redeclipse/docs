@@ -307,6 +307,12 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `aiconenarrow` | how far off a skill 100 bot's aim may be when it fires, as a fraction of its view | `value` |
 | `aiconesettle` | how much of that a bot no longer allows itself once it has tracked its target for aiconetime | `value` |
 | `aiconetime` | how long a bot tracks its target before its aim is as settled as it gets | `milliseconds` |
+| `aitargetvisible` | multiplier of how far away bots treat an enemy they can see | `value` |
+| `aitargetrevenge` | multiplier of how far away bots treat an enemy dominating them | `value` |
+| `aitargethurt` | multiplier of how far away bots treat the enemy that last hurt them within aitargethurttime | `value` |
+| `aitargethurttime` | how long bots remember who last hurt them when choosing whom to fight | `milliseconds` |
+| `aitargetcarrier` | multiplier of how far away bots treat an enemy carrying an objective | `value` |
+| `aitargetweak` | multiplier of how far away bots treat an enemy at half health or less | `value` |
 | `aiweightpull` | multiplier of waypoint pull when bots weigh routes | `value` |
 | `aiweightdrag` | divisor of waypoint drag when bots weigh routes, 0 = ignore drag | `value` |
 | `botbalancescale` | multiply the bot balance by this much | `value` |
