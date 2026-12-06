@@ -53,6 +53,7 @@ Menus, the HUD and the field of view.
 | `radarbandunlimited` | which weapons in the band around the edge of the radar show however far away they are, beyond radarweaponsmax and radarmaxdist, as radarweapons | `bitfield` |
 | `weaponlowammo` | how little ammo you hold for a weapon, as a share of a full load, before the radar, minimap and bearing count you as low on ammo for it | `value` |
 | `radarnames` | which blips on the radar are labelled;<br>1 = objectives<br>2 = players<br>4 = weapons | `bitfield` |
+| `radarweaponnames` | which weapons on the radar are labelled, when radarnames has 4, as radarweapons | `bitfield` |
 | `radarstreak` | sweep a line of light across blips on the radar as it sweeps across their players, objectives and weapons | `boolean` |
 | `radarband` | what sits in a band around the edge of the radar by its direction alone, however far away, with the compass when either does, and leaves it once close enough to take;<br>1 = objectives<br>2 = weapons | `bitfield` |
 | `radarchevrons` | when objectives and weapons on the radar get a white chevron pointing the way they lie;<br>0 = never<br>1 = in the band<br>2 = out of the band<br>3 = always | `value` |
@@ -68,6 +69,7 @@ Menus, the HUD and the field of view.
 | `minimapaffinitiesmax` | how far away objectives show on the minimap, 0 = any distance | `distance` |
 | `minimapweaponsmax` | how far away weapons show on the minimap, 0 = as far as it goes | `distance` |
 | `minimapnames` | which blips on the minimap are labelled;<br>1 = objectives<br>2 = players<br>4 = weapons | `bitfield` |
+| `minimapweaponnames` | which weapons on the minimap are labelled, when minimapnames has 4, as minimapweapons | `bitfield` |
 | `minimapstreak` | sweep a line of light across blips on the minimap as it sweeps across their players, objectives and weapons | `boolean` |
 | `minimapelevation` | how far above or below you a player must be for their blip on the minimap to get a tick pointing up or down, 0 = never | `distance` |
 | `bearingblipsize` | size of player blips on the bearing bar, in terms of screen size | `value` |
@@ -80,6 +82,7 @@ Menus, the HUD and the field of view.
 | `bearingaffinitiesmax` | how far away objectives show on the bearing bar, 0 = any distance | `distance` |
 | `bearingweaponsmax` | how far away weapons show on the bearing bar, 0 = as far as it goes | `distance` |
 | `bearingnames` | which blips on the bearing bar are labelled;<br>1 = objectives<br>2 = players<br>4 = weapons | `bitfield` |
+| `bearingweaponnames` | which weapons on the bearing bar are labelled, when bearingnames has 4, as bearingweapons | `bitfield` |
 | `bearingstreak` | sweep a line of light across blips on the bearing bar as it sweeps across their players, objectives and weapons | `boolean` |
 | `bearingelevation` | how far above or below you a player must be for their blip on the bearing bar to get a tick pointing up or down, 0 = never | `distance` |
 | `showhud` | toggle heads up display visibility | `boolean` |
