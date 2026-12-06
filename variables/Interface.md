@@ -45,7 +45,13 @@ Menus, the HUD and the field of view.
 | `radaroutline` | width of the dark outline around blips on the radar, which a player's low health, burning, bleeding or other status effect tints, 0 = no outline | `value` |
 | `radarallyblend` | opacity of teammates on the radar, which are drawn beneath enemies | `value` |
 | `radarfalloff` | how much smaller and fainter blips get towards the edge of the radar's range | `value` |
-| `radarweapons` | which weapons lying at their spawns or dropped show on the radar;<br>1 = super weapons<br>2 = grenades and mines<br>4 = other weapons you could pick up now<br>8 = the other weapons | `bitfield` |
+| `radarweapons` | which weapons lying at their spawns or dropped show on the radar;<br>1 = super weapons<br>2 = grenades and mines<br>4 = other weapons you could pick up now<br>8 = the other weapons<br>16 = other weapons you could pick up now and are out of or low on ammo for, see weaponlowammo | `bitfield` |
+| `radarplayersmax` | how far away players show on the radar, 0 = as far as it goes | `distance` |
+| `radaraffinitiesmax` | how far away objectives show on the radar, 0 = any distance | `distance` |
+| `radarweaponsmax` | how far away weapons show on the radar, 0 = as far as it goes | `distance` |
+| `radarbandweapons` | which weapons go in the band around the edge of the radar, as radarweapons, the rest placed by distance inside it | `bitfield` |
+| `radarbandunlimited` | which weapons in the band around the edge of the radar show however far away they are, beyond radarweaponsmax and radarmaxdist, as radarweapons | `bitfield` |
+| `weaponlowammo` | how little ammo you hold for a weapon, as a share of a full load, before the radar, minimap and bearing count you as low on ammo for it | `value` |
 | `radarnames` | which blips on the radar are labelled;<br>1 = objectives<br>2 = players<br>4 = weapons | `bitfield` |
 | `radarstreak` | sweep a line of light across blips on the radar as it sweeps across their players, objectives and weapons | `boolean` |
 | `radarband` | what sits in a band around the edge of the radar by its direction alone, however far away, with the compass when either does, and leaves it once close enough to take;<br>1 = objectives<br>2 = weapons | `bitfield` |
@@ -57,7 +63,10 @@ Menus, the HUD and the field of view.
 | `minimapoutline` | width of the dark outline around blips on the minimap, which a player's low health, burning, bleeding or other status effect tints, 0 = no outline | `value` |
 | `minimapallyblend` | opacity of teammates on the minimap, which are drawn beneath enemies | `value` |
 | `minimapfalloff` | how much smaller and fainter blips get towards the edge of the minimap's range | `value` |
-| `minimapweapons` | which weapons lying at their spawns or dropped show on the minimap;<br>1 = super weapons<br>2 = grenades and mines<br>4 = other weapons you could pick up now<br>8 = the other weapons | `bitfield` |
+| `minimapweapons` | which weapons lying at their spawns or dropped show on the minimap;<br>1 = super weapons<br>2 = grenades and mines<br>4 = other weapons you could pick up now<br>8 = the other weapons<br>16 = other weapons you could pick up now and are out of or low on ammo for, see weaponlowammo | `bitfield` |
+| `minimapplayersmax` | how far away players show on the minimap, 0 = as far as it goes | `distance` |
+| `minimapaffinitiesmax` | how far away objectives show on the minimap, 0 = any distance | `distance` |
+| `minimapweaponsmax` | how far away weapons show on the minimap, 0 = as far as it goes | `distance` |
 | `minimapnames` | which blips on the minimap are labelled;<br>1 = objectives<br>2 = players<br>4 = weapons | `bitfield` |
 | `minimapstreak` | sweep a line of light across blips on the minimap as it sweeps across their players, objectives and weapons | `boolean` |
 | `minimapelevation` | how far above or below you a player must be for their blip on the minimap to get a tick pointing up or down, 0 = never | `distance` |
@@ -66,7 +75,10 @@ Menus, the HUD and the field of view.
 | `bearingoutline` | width of the dark outline around blips on the bearing bar, which a player's low health, burning, bleeding or other status effect tints, 0 = no outline | `value` |
 | `bearingallyblend` | opacity of teammates on the bearing bar, which are drawn beneath enemies | `value` |
 | `bearingfalloff` | how much smaller and fainter blips get towards the edge of the bearing bar's range | `value` |
-| `bearingweapons` | which weapons lying at their spawns or dropped show on the bearing bar;<br>1 = super weapons<br>2 = grenades and mines<br>4 = other weapons you could pick up now<br>8 = the other weapons | `bitfield` |
+| `bearingweapons` | which weapons lying at their spawns or dropped show on the bearing bar;<br>1 = super weapons<br>2 = grenades and mines<br>4 = other weapons you could pick up now<br>8 = the other weapons<br>16 = other weapons you could pick up now and are out of or low on ammo for, see weaponlowammo | `bitfield` |
+| `bearingplayersmax` | how far away players show on the bearing bar, 0 = as far as it goes | `distance` |
+| `bearingaffinitiesmax` | how far away objectives show on the bearing bar, 0 = any distance | `distance` |
+| `bearingweaponsmax` | how far away weapons show on the bearing bar, 0 = as far as it goes | `distance` |
 | `bearingnames` | which blips on the bearing bar are labelled;<br>1 = objectives<br>2 = players<br>4 = weapons | `bitfield` |
 | `bearingstreak` | sweep a line of light across blips on the bearing bar as it sweeps across their players, objectives and weapons | `boolean` |
 | `bearingelevation` | how far above or below you a player must be for their blip on the bearing bar to get a tick pointing up or down, 0 = never | `distance` |
