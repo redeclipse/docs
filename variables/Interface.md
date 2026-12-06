@@ -40,8 +40,8 @@ Menus, the HUD and the field of view.
 | `showconsole` | display console messages in the hud without opening the console, will prevent lines from fading;<br>0 = off, 1 = only while editing, 2 = always | `value` |
 | `clearconsole` | clears the selected console output;<br>-1: all<br>0: debug<br>1: event<br>2: frag<br>3: chat | `console-index` |
 | `showminimap` | toggle minimap visibility | `boolean` |
-| `radarblipsize` | size of player blips on the radar, in terms of screen size | `value` |
-| `radarblipsizelarge` | size of objective blips on the radar, in terms of screen size | `value` |
+| `radarblipsize` | size player blips are drawn on the radar, in terms of screen size, their shapes about two thirds of it, leaving room for the outline | `value` |
+| `radarblipsizelarge` | size objective and weapon blips are drawn on the radar, in terms of screen size, their shapes about two thirds of it, leaving room for the outline | `value` |
 | `radaroutline` | width of the dark outline around blips on the radar, which a player's low health, burning, bleeding or other status effect tints, 0 = no outline | `value` |
 | `radarallyblend` | opacity of teammates on the radar, which are drawn beneath enemies | `value` |
 | `radarfalloff` | how much smaller and fainter blips get towards the edge of the radar's range | `value` |
@@ -57,12 +57,13 @@ Menus, the HUD and the field of view.
 | `radarstreak` | sweep a line of light across blips on the radar as it sweeps across their players, objectives and weapons | `boolean` |
 | `radarband` | what sits in a band around the edge of the radar by its direction alone, however far away, with the compass when either does, and leaves it once close enough to take;<br>1 = objectives<br>2 = weapons | `bitfield` |
 | `radarchevrons` | when objectives and weapons on the radar get a white chevron pointing the way they lie;<br>0 = never<br>1 = in the band<br>2 = out of the band<br>3 = always | `value` |
+| `radarchevronscale` | how much bigger than an objective or weapon blip on the radar its chevron is drawn, so it sits clear of it | `value` |
 | `radarweaponchevrons` | which weapons on the radar get chevrons, as radarweapons | `bitfield` |
 | `radarelevation` | how far above or below you a player must be for their blip on the radar to get a tick pointing up or down, 0 = never | `distance` |
 | `radarplayerdot` | size of the dot in each player's blip on the radar, in their body colour, as a share of the blip, 0 = none | `value` |
 | `radarplayerdotoutline` | width of the ring around the dot in each player's blip on the radar, in their accent colour | `value` |
-| `minimapblipsize` | size of player blips on the minimap, in terms of screen size | `value` |
-| `minimapblipsizelarge` | size of objective blips on the minimap, in terms of screen size | `value` |
+| `minimapblipsize` | size player blips are drawn on the minimap, in terms of screen size, their shapes about two thirds of it, leaving room for the outline | `value` |
+| `minimapblipsizelarge` | size objective and weapon blips are drawn on the minimap, in terms of screen size, their shapes about two thirds of it, leaving room for the outline | `value` |
 | `minimapoutline` | width of the dark outline around blips on the minimap, which a player's low health, burning, bleeding or other status effect tints, 0 = no outline | `value` |
 | `minimapallyblend` | opacity of teammates on the minimap, which are drawn beneath enemies | `value` |
 | `minimapfalloff` | how much smaller and fainter blips get towards the edge of the minimap's range | `value` |
@@ -76,8 +77,8 @@ Menus, the HUD and the field of view.
 | `minimapelevation` | how far above or below you a player must be for their blip on the minimap to get a tick pointing up or down, 0 = never | `distance` |
 | `minimapplayerdot` | size of the dot in each player's blip on the minimap, in their body colour, as a share of the blip, 0 = none | `value` |
 | `minimapplayerdotoutline` | width of the ring around the dot in each player's blip on the minimap, in their accent colour | `value` |
-| `bearingblipsize` | size of player blips on the bearing bar, in terms of screen size | `value` |
-| `bearingblipsizelarge` | size of objective blips on the bearing bar, in terms of screen size | `value` |
+| `bearingblipsize` | size player blips are drawn on the bearing bar, in terms of screen size, their shapes about two thirds of it, leaving room for the outline | `value` |
+| `bearingblipsizelarge` | size objective and weapon blips are drawn on the bearing bar, in terms of screen size, their shapes about two thirds of it, leaving room for the outline | `value` |
 | `bearingoutline` | width of the dark outline around blips on the bearing bar, which a player's low health, burning, bleeding or other status effect tints, 0 = no outline | `value` |
 | `bearingallyblend` | opacity of teammates on the bearing bar, which are drawn beneath enemies | `value` |
 | `bearingfalloff` | how much smaller and fainter blips get towards the edge of the bearing bar's range | `value` |
