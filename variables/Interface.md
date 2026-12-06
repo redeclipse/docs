@@ -59,6 +59,8 @@ Menus, the HUD and the field of view.
 | `radarchevrons` | when objectives and weapons on the radar get a white chevron pointing the way they lie;<br>0 = never<br>1 = in the band<br>2 = out of the band<br>3 = always | `value` |
 | `radarweaponchevrons` | which weapons on the radar get chevrons, as radarweapons | `bitfield` |
 | `radarelevation` | how far above or below you a player must be for their blip on the radar to get a tick pointing up or down, 0 = never | `distance` |
+| `radarplayerdot` | size of the dot in each player's blip on the radar, in their body colour, as a share of the blip, 0 = none | `value` |
+| `radarplayerdotoutline` | width of the ring around the dot in each player's blip on the radar, in their accent colour | `value` |
 | `minimapblipsize` | size of player blips on the minimap, in terms of screen size | `value` |
 | `minimapblipsizelarge` | size of objective blips on the minimap, in terms of screen size | `value` |
 | `minimapoutline` | width of the dark outline around blips on the minimap, which a player's low health, burning, bleeding or other status effect tints, 0 = no outline | `value` |
@@ -72,6 +74,8 @@ Menus, the HUD and the field of view.
 | `minimapweaponnames` | which weapons on the minimap are labelled, when minimapnames has 4, as minimapweapons | `bitfield` |
 | `minimapstreak` | sweep a line of light across blips on the minimap as it sweeps across their players, objectives and weapons | `boolean` |
 | `minimapelevation` | how far above or below you a player must be for their blip on the minimap to get a tick pointing up or down, 0 = never | `distance` |
+| `minimapplayerdot` | size of the dot in each player's blip on the minimap, in their body colour, as a share of the blip, 0 = none | `value` |
+| `minimapplayerdotoutline` | width of the ring around the dot in each player's blip on the minimap, in their accent colour | `value` |
 | `bearingblipsize` | size of player blips on the bearing bar, in terms of screen size | `value` |
 | `bearingblipsizelarge` | size of objective blips on the bearing bar, in terms of screen size | `value` |
 | `bearingoutline` | width of the dark outline around blips on the bearing bar, which a player's low health, burning, bleeding or other status effect tints, 0 = no outline | `value` |
@@ -85,6 +89,8 @@ Menus, the HUD and the field of view.
 | `bearingweaponnames` | which weapons on the bearing bar are labelled, when bearingnames has 4, as bearingweapons | `bitfield` |
 | `bearingstreak` | sweep a line of light across blips on the bearing bar as it sweeps across their players, objectives and weapons | `boolean` |
 | `bearingelevation` | how far above or below you a player must be for their blip on the bearing bar to get a tick pointing up or down, 0 = never | `distance` |
+| `bearingplayerdot` | size of the dot in each player's blip on the bearing bar, in their body colour, as a share of the blip, 0 = none | `value` |
+| `bearingplayerdotoutline` | width of the ring around the dot in each player's blip on the bearing bar, in their accent colour | `value` |
 | `showhud` | toggle heads up display visibility | `boolean` |
 | `autoscores` | 1 = when dead, 2 = also in spectv, 3 = and in waittv too | `value` |
 | `scoresdelay` | otherwise use respawn delay | `milliseconds` |
