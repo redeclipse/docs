@@ -40,6 +40,8 @@ Menus, the HUD and the field of view.
 | `showconsole` | display console messages in the hud without opening the console, will prevent lines from fading;<br>0 = off, 1 = only while editing, 2 = always | `value` |
 | `clearconsole` | clears the selected console output;<br>-1: all<br>0: debug<br>1: event<br>2: frag<br>3: chat | `console-index` |
 | `showminimap` | toggle minimap visibility | `boolean` |
+| `hudblend` | how solid the hud's information is: text, icons and bars, multiplied into their pulses and fades | `value` |
+| `hudbackblend` | how solid the dark backings behind the hud's information are | `value` |
 | `hudoutline` | width of the dark edge around icons on the hud that have outline copies, 0 = none, drawn as they are | `value` |
 | `hudstreak` | sweep a line of light across your icon, objective icons and a weapon you pick up, as it sweeps across what they stand for | `boolean` |
 | `radarblipsize` | size player blips are drawn on the radar, in terms of screen size, their shapes about two thirds of it, leaving room for the outline | `value` |
