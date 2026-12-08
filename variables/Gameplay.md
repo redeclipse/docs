@@ -132,51 +132,72 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<actor>weapondeploy` | weapon selected on spawn and used by AI when deploying, -1 = none | `value` |
 | `<actor>spawndelayedit` | time in milliseconds before respawn in edit mode | `milliseconds` |
 | `<actor>aiavoidteam` | AI avoids waypoints in front of friendly actors whose aim is within this dot product, 0 = off | `value` |
-| `<ai>aifloatheight` | height above its target spot that a floating AI flies at | `distance` |
-| `<ai>aifloatduck` | distance a floating AI drops to get past an obstruction | `distance` |
-| `<ai>aipitchangle` | how far above or below its view the way on must lie before a floating or swimming AI rises or sinks with jump or crouch | `degrees` |
-| `<ai>aiyawscale` | multiplier of the AI's yaw turning speed | `value` |
-| `<ai>ailostswitch` | how long an AI off the waypoints walks towards one before trying another | `milliseconds` |
-| `<ai>ailosttime` | how long an AI off the waypoints tries to get back before giving up and dying | `milliseconds` |
-| `<ai>aiturnslow` | the fastest a skill 0 AI turns its view | `degrees per second` |
-| `<ai>aiturnfast` | the fastest a skill 100 AI turns its view | `degrees per second` |
-| `<ai>aiturnsettleslow` | how long a skill 0 AI takes to settle its view on a nearby point | `milliseconds` |
-| `<ai>aiturnsettlefast` | how long a skill 100 AI takes to settle its view on a nearby point | `milliseconds` |
-| `<ai>aiturndampslow` | how steadily a skill 0 AI's view comes to rest, overshooting below 1 | `value` |
-| `<ai>aiturndampfast` | how steadily a skill 100 AI's view comes to rest, overshooting below 1 | `value` |
-| `<ai>aiturntrackslow` | how much of a moving target's sweep across its view a skill 0 AI matches, rather than chasing it from behind | `value` |
-| `<ai>aiturntrackfast` | how much of a moving target's sweep across its view a skill 100 AI matches, rather than chasing it from behind | `value` |
-| `<ai>aireactslow` | how long a skill 0 AI takes to start turning to an enemy it has just seen, or to a noise or a hit | `milliseconds` |
-| `<ai>aireactfast` | how long a skill 100 AI takes to start turning to an enemy it has just seen, or to a noise or a hit | `milliseconds` |
-| `<ai>aireactforget` | how long an enemy is out of sight before an AI has to react to it afresh | `milliseconds` |
-| `<ai>aiwanderscale` | how far an AI's aim wanders around its target, multiplying the weapon's aiskew | `value` |
-| `<ai>aiwanderrate` | how quickly an AI's aim wanders around its target | `value` |
-| `<ai>ailookahead` | how far along its route a walking AI looks, at eye height | `distance` |
-| `<ai>aiglanceslow` | how often, on average, a skill 0 AI glances aside while it walks, 0 = never | `milliseconds` |
-| `<ai>aiglancefast` | how often, on average, a skill 100 AI glances aside while it walks, 0 = never | `milliseconds` |
-| `<ai>aiglancetime` | how long, on average, a glance aside lasts | `milliseconds` |
-| `<ai>ailookscan` | how long, on average, an AI standing or defending watches one way before looking another | `milliseconds` |
-| `<ai>aihearrange` | how far away a skill 100 AI turns to enemy gunfire and movement it hears, half this at skill 0 | `distance` |
+| `<ai>aiaggressionmax` | the most aggressive an AI's personality can be, from 0 = cautious to 1 = aggressive | `value` |
+| `<ai>aiaggressionmin` | the least aggressive an AI's personality can be, from 0 = cautious to 1 = aggressive | `value` |
 | `<ai>aialerttime` | how long an AI keeps looking towards a noise, a hit or where it last saw an enemy | `milliseconds` |
-| `<ai>aiconewide` | how far off a skill 0 AI's aim may be when it fires, as a fraction of its view | `value` |
+| `<ai>aichasetime` | how long an AI that has lost track of the enemy it chases searches where it last knew them to be, more for an aggressive one | `milliseconds` |
 | `<ai>aiconenarrow` | how far off a skill 100 AI's aim may be when it fires, as a fraction of its view | `value` |
 | `<ai>aiconesettle` | how much of that an AI no longer allows itself once it has tracked its target for aiconetime | `value` |
 | `<ai>aiconetime` | how long an AI tracks its target before its aim is as settled as it gets | `milliseconds` |
-| `<ai>aitargetvisible` | multiplier of how far away an AI treats an enemy it can see | `value` |
-| `<ai>aitargetrevenge` | multiplier of how far away an AI treats an enemy dominating it | `value` |
+| `<ai>aiconewide` | how far off a skill 0 AI's aim may be when it fires, as a fraction of its view | `value` |
+| `<ai>aicoverrange` | how far a retreating AI looks for cover its enemy can't see, 0 = never retreat | `distance` |
+| `<ai>aicovertime` | the longest a retreating AI stays in cover waiting to recover | `milliseconds` |
+| `<ai>aidodgeangle` | how close to an AI a visible enemy must aim while firing for the AI to count as shot at | `degrees` |
+| `<ai>aidodgefast` | the shortest time between a skill 100 AI's dodges when it is shot at, 0 = never dodge | `milliseconds` |
+| `<ai>aidodgeslow` | the shortest time between a skill 0 AI's dodges when it is shot at, 0 = never dodge | `milliseconds` |
+| `<ai>aifloatduck` | distance a floating AI drops to get past an obstruction | `distance` |
+| `<ai>aifloatheight` | height above its target spot that a floating AI flies at | `distance` |
+| `<ai>aifollowfast` | how long a skill 100 AI keeps following an enemy's last seen movement with its aim after losing sight of it | `milliseconds` |
+| `<ai>aifollowslow` | how long a skill 0 AI keeps following an enemy's last seen movement with its aim after losing sight of it | `milliseconds` |
+| `<ai>aiglancefast` | how often, on average, a skill 100 AI glances aside while it walks, 0 = never | `milliseconds` |
+| `<ai>aiglanceslow` | how often, on average, a skill 0 AI glances aside while it walks, 0 = never | `milliseconds` |
+| `<ai>aiglancetime` | how long, on average, a glance aside lasts | `milliseconds` |
+| `<ai>aihackchance` | one in this many chance of a qualifying hit hacking an enemy actor, 0 = off | `value` |
+| `<ai>aihacktype` | firing actions of aihackweap that can hack an enemy actor (bitwise OR) | `primary secondary primary-flak secondary-flak` |
+| `<ai>aihackweap` | weapon that can hack an enemy actor | `value` |
+| `<ai>aihearrange` | how far away a skill 100 AI turns to enemy gunfire and movement it hears, half this at skill 0 | `distance` |
+| `<ai>aileadfast` | how long a skill 100 AI takes to judge how an enemy is moving when leading its shots | `milliseconds` |
+| `<ai>aileadslow` | how long a skill 0 AI takes to judge how an enemy is moving when leading its shots | `milliseconds` |
+| `<ai>ailookahead` | how far along its route a walking AI looks, at eye height | `distance` |
+| `<ai>ailookscan` | how long, on average, an AI standing or defending watches one way before looking another | `milliseconds` |
+| `<ai>ailostswitch` | how long an AI off the waypoints walks towards one before trying another | `milliseconds` |
+| `<ai>ailosttime` | how long an AI off the waypoints tries to get back before giving up and dying | `milliseconds` |
+| `<ai>aipitchangle` | how far above or below its view the way on must lie before a floating or swimming AI rises or sinks with jump or crouch | `degrees` |
+| `<ai>aipitchscale` | multiplier of the AI's pitch turning speed | `value` |
+| `<ai>airangemax` | the furthest an AI's personality likes to fight, as a fraction of its weapon's useful range | `value` |
+| `<ai>airangemin` | the closest an AI's personality likes to fight, as a fraction of its weapon's useful range | `value` |
+| `<ai>aireactfast` | how long a skill 100 AI takes to start turning to an enemy it has just seen, or to a noise or a hit | `milliseconds` |
+| `<ai>aireactforget` | how long an enemy is out of sight before an AI has to react to it afresh | `milliseconds` |
+| `<ai>aireactslow` | how long a skill 0 AI takes to start turning to an enemy it has just seen, or to a noise or a hit | `milliseconds` |
+| `<ai>airetreathigh` | health, as a fraction of the most, below which the most cautious skill 100 AI losing a fight retreats to cover, less at lower skill | `value` |
+| `<ai>airetreatlow` | health, as a fraction of the most, below which the most aggressive skill 100 AI losing a fight retreats to cover, less at lower skill | `value` |
+| `<ai>aisightmax` | how far a skill 100 AI can see, never beyond the fog | `distance` |
+| `<ai>aisightmin` | how far a skill 0 AI can see, never beyond the fog | `distance` |
+| `<ai>aisteer` | how far along its route a walking AI steers towards, cutting corners where the way is clear, 0 = from waypoint to waypoint | `distance` |
+| `<ai>aistrafemax` | the most an AI's personality moves side to side while fighting, multiplying how often it does | `value` |
+| `<ai>aistrafemin` | the least an AI's personality moves side to side while fighting, multiplying how often it does | `value` |
+| `<ai>aistrafetime` | how long an AI fighting at range steps one way before it thinks about stepping the other, 0 = never | `milliseconds` |
+| `<ai>aitargetcarrier` | multiplier of how far away an AI treats an enemy carrying an objective | `value` |
 | `<ai>aitargethurt` | multiplier of how far away an AI treats the enemy that last hurt it within aitargethurttime | `value` |
 | `<ai>aitargethurttime` | how long an AI remembers who last hurt it when choosing whom to fight | `milliseconds` |
-| `<ai>aitargetcarrier` | multiplier of how far away an AI treats an enemy carrying an objective | `value` |
+| `<ai>aitargetrevenge` | multiplier of how far away an AI treats an enemy dominating it | `value` |
+| `<ai>aitargetvisible` | multiplier of how far away an AI treats an enemy it can see | `value` |
 | `<ai>aitargetweak` | multiplier of how far away an AI treats an enemy at half health or less | `value` |
-| `<ai>aistrafetime` | how long an AI fighting at range steps one way before it thinks about stepping the other, 0 = never | `milliseconds` |
-| `<ai>aisightmin` | how far a skill 0 AI can see, never beyond the fog | `distance` |
-| `<ai>aisightmax` | how far a skill 100 AI can see, never beyond the fog | `distance` |
-| `<ai>aiviewmin` | how wide a skill 0 AI's view is | `degrees` |
+| `<ai>aiturndampfast` | how steadily a skill 100 AI's view comes to rest, overshooting below 1 | `value` |
+| `<ai>aiturndampslow` | how steadily a skill 0 AI's view comes to rest, overshooting below 1 | `value` |
+| `<ai>aiturnfast` | the fastest a skill 100 AI turns its view | `degrees per second` |
+| `<ai>aiturnsettlefast` | how long a skill 100 AI takes to settle its view on a nearby point | `milliseconds` |
+| `<ai>aiturnsettleslow` | how long a skill 0 AI takes to settle its view on a nearby point | `milliseconds` |
+| `<ai>aiturnslow` | the fastest a skill 0 AI turns its view | `degrees per second` |
+| `<ai>aiturntrackfast` | how much of a moving target's sweep across its view a skill 100 AI matches, rather than chasing it from behind | `value` |
+| `<ai>aiturntrackslow` | how much of a moving target's sweep across its view a skill 0 AI matches, rather than chasing it from behind | `value` |
 | `<ai>aiviewmax` | how wide a skill 100 AI's view is | `degrees` |
-| `<ai>aipitchscale` | multiplier of the AI's pitch turning speed | `value` |
-| `<ai>aihackchance` | one in this many chance of a qualifying hit hacking an enemy actor, 0 = off | `value` |
-| `<ai>aihackweap` | weapon that can hack an enemy actor | `value` |
-| `<ai>aihacktype` | firing actions of aihackweap that can hack an enemy actor (bitwise OR) | `primary secondary primary-flak secondary-flak` |
+| `<ai>aiviewmin` | how wide a skill 0 AI's view is | `degrees` |
+| `<ai>aiwanderrate` | how quickly an AI's aim wanders around its target | `value` |
+| `<ai>aiwanderscale` | how far an AI's aim wanders around its target, multiplying the weapon's aiskew | `value` |
+| `<ai>aiwatchmax` | the most watchful an AI's personality can be, multiplying how often it glances and looks around | `value` |
+| `<ai>aiwatchmin` | the least watchful an AI's personality can be, multiplying how often it glances and looks around | `value` |
+| `<ai>aiyawscale` | multiplier of the AI's yaw turning speed | `value` |
 | `<actor>vname` | generic name for system messages | `string` |
 | `<actor>spawngrenades` | spawn with grenades;<br>0 = never, 1 = all but instagib/speedrun, 2 = always | `value` |
 | `<actor>spawnmines` | spawn with mines;<br>0 = never, 1 = all but instagib/speedrun, 2 = always | `value` |
@@ -357,7 +378,7 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `botfemalevanities` | list of vanity items for female bots | `list` |
 | `botmalemixers` | list of mixers for male bots | `list` |
 | `botfemalemixers` | list of mixers for female bots | `list` |
-| `botcolourseed` | random bot properties determined by colour as a seed (bitwise OR) | `skill name model loadout` |
+| `botcolourseed` | random bot properties determined by colour as a seed (bitwise OR) | `skill name model loadout personality` |
 | `botrandomcase` | bots randomise the case of the first letter of their name if rnd(botrandomcase) > 0 | `value` |
 | `enemylimit` | maximum number of enemies | `value` |
 | `prizegrenade` | relative chance of a random prize being a grenade | `value` |
