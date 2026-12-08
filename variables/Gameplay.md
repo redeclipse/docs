@@ -134,8 +134,12 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<actor>aiavoidteam` | AI avoids waypoints in front of friendly actors whose aim is within this dot product, 0 = off | `value` |
 | `<ai>aiaggressionmax` | the most aggressive an AI's personality can be, from 0 = cautious to 1 = aggressive | `value` |
 | `<ai>aiaggressionmin` | the least aggressive an AI's personality can be, from 0 = cautious to 1 = aggressive | `value` |
+| `<ai>aiagilitymax` | the most agile an AI's personality can be, multiplying how often it dodges, uses parkour and throws grenades | `value` |
+| `<ai>aiagilitymin` | the least agile an AI's personality can be, multiplying how often it dodges, uses parkour and throws grenades | `value` |
 | `<ai>aialerttime` | how long an AI keeps looking towards a noise, a hit or where it last saw an enemy | `milliseconds` |
-| `<ai>aichasetime` | how long an AI that has lost track of the enemy it chases searches where it last knew them to be, more for an aggressive one | `milliseconds` |
+| `<ai>aichasetime` | how long an AI that has lost track of the enemy it chases searches where it last knew them to be, more for a patient one | `milliseconds` |
+| `<ai>aicomposuremax` | the most composed an AI's personality can be, from 0 = aim drifting up to twice as far and settling slower when hurt or shot at, to 1 = unshaken | `value` |
+| `<ai>aicomposuremin` | the least composed an AI's personality can be, from 0 = aim drifting up to twice as far and settling slower when hurt or shot at, to 1 = unshaken | `value` |
 | `<ai>aiconenarrow` | how far off a skill 100 AI's aim may be when it fires, as a fraction of its view | `value` |
 | `<ai>aiconesettle` | how much of that an AI no longer allows itself once it has tracked its target for aiconetime | `value` |
 | `<ai>aiconetime` | how long an AI tracks its target before its aim is as settled as it gets | `milliseconds` |
@@ -145,6 +149,8 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<ai>aidodgeangle` | how close to an AI a visible enemy must aim while firing for the AI to count as shot at | `degrees` |
 | `<ai>aidodgefast` | the shortest time between a skill 100 AI's dodges when it is shot at, 0 = never dodge | `milliseconds` |
 | `<ai>aidodgeslow` | the shortest time between a skill 0 AI's dodges when it is shot at, 0 = never dodge | `milliseconds` |
+| `<ai>aiflickmax` | the most an AI's personality flicks its aim, from 0 = a smooth tracker to 1 = a fast flicker that overshoots more | `value` |
+| `<ai>aiflickmin` | the least an AI's personality flicks its aim, from 0 = a smooth tracker to 1 = a fast flicker that overshoots more | `value` |
 | `<ai>aifloatduck` | distance a floating AI drops to get past an obstruction | `distance` |
 | `<ai>aifloatheight` | height above its target spot that a floating AI flies at | `distance` |
 | `<ai>aifollowfast` | how long a skill 100 AI keeps following an enemy's last seen movement with its aim after losing sight of it | `milliseconds` |
@@ -162,6 +168,10 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<ai>ailookscan` | how long, on average, an AI standing or defending watches one way before looking another | `milliseconds` |
 | `<ai>ailostswitch` | how long an AI off the waypoints walks towards one before trying another | `milliseconds` |
 | `<ai>ailosttime` | how long an AI off the waypoints tries to get back before giving up and dying | `milliseconds` |
+| `<ai>aiobjectivemax` | the most an AI's personality is drawn to objectives over chasing enemies, dividing aigoalobjective and shortening aihunttime the more it is | `value` |
+| `<ai>aiobjectivemin` | the least an AI's personality is drawn to objectives over chasing enemies, dividing aigoalobjective and shortening aihunttime the more it is | `value` |
+| `<ai>aipatiencemax` | the most patient an AI's personality can be, multiplying how long it waits in cover, watches one way and searches for an enemy it lost | `value` |
+| `<ai>aipatiencemin` | the least patient an AI's personality can be, multiplying how long it waits in cover, watches one way and searches for an enemy it lost | `value` |
 | `<ai>aipitchangle` | how far above or below its view the way on must lie before a floating or swimming AI rises or sinks with jump or crouch | `degrees` |
 | `<ai>aipitchscale` | multiplier of the AI's pitch turning speed | `value` |
 | `<ai>airangemax` | the furthest an AI's personality likes to fight, as a fraction of its weapon's useful range | `value` |
@@ -171,6 +181,8 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<ai>aireactslow` | how long a skill 0 AI takes to start turning to an enemy it has just seen, or to a noise or a hit | `milliseconds` |
 | `<ai>airetreathigh` | health, as a fraction of the most, below which the most cautious skill 100 AI losing a fight retreats to cover, less at lower skill | `value` |
 | `<ai>airetreatlow` | health, as a fraction of the most, below which the most aggressive skill 100 AI losing a fight retreats to cover, less at lower skill | `value` |
+| `<ai>aiscavengemax` | the most an AI's personality goes out of its way for weapons, dividing the aigoal weights for them | `value` |
+| `<ai>aiscavengemin` | the least an AI's personality goes out of its way for weapons, dividing the aigoal weights for them | `value` |
 | `<ai>aisightmax` | how far a skill 100 AI can see, never beyond the fog | `distance` |
 | `<ai>aisightmin` | how far a skill 0 AI can see, never beyond the fog | `distance` |
 | `<ai>aisteer` | how far along its route a walking AI steers towards, cutting corners where the way is clear, 0 = from waypoint to waypoint | `distance` |
@@ -183,6 +195,9 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<ai>aitargetrevenge` | multiplier of how far away an AI treats an enemy dominating it | `value` |
 | `<ai>aitargetvisible` | multiplier of how far away an AI treats an enemy it can see | `value` |
 | `<ai>aitargetweak` | multiplier of how far away an AI treats an enemy at half health or less | `value` |
+| `<ai>aiteamworkmax` | the most an AI's personality looks after its team, escorting team mates and joining their fights | `value` |
+| `<ai>aiteamworkmin` | the least an AI's personality looks after its team, escorting team mates and joining their fights | `value` |
+| `<ai>aithrowtime` | how long, on average, an AI waits between throwing grenades or laying mines, less for an agile and aggressive one, 0 = never | `milliseconds` |
 | `<ai>aiturndampfast` | how steadily a skill 100 AI's view comes to rest, overshooting below 1 | `value` |
 | `<ai>aiturndampslow` | how steadily a skill 0 AI's view comes to rest, overshooting below 1 | `value` |
 | `<ai>aiturnfast` | the fastest a skill 100 AI turns its view | `degrees per second` |
