@@ -183,6 +183,8 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<ai>aipitchscale` | multiplier of the AI's pitch turning speed | `value` |
 | `<ai>airangemax` | the furthest an AI's personality likes to fight, as a fraction of its weapon's useful range | `value` |
 | `<ai>airangemin` | the closest an AI's personality likes to fight, as a fraction of its weapon's useful range | `value` |
+| `<ai>aireactangle` | how close to where an AI is aiming an enemy it knows of must appear for it to react quickly | `degrees` |
+| `<ai>aireactexpect` | the share of its usual reaction time an AI takes when an enemy it knows of appears close to where it is already aiming | `value` |
 | `<ai>aireactfast` | how long a skill 100 AI takes to start turning to an enemy it has just seen, or to a noise or a hit | `milliseconds` |
 | `<ai>aireactforget` | how long an enemy is out of sight before an AI has to react to it afresh | `milliseconds` |
 | `<ai>aireactslow` | how long a skill 0 AI takes to start turning to an enemy it has just seen, or to a noise or a hit | `milliseconds` |
