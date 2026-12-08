@@ -149,6 +149,7 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<ai>aidodgeangle` | how close to an AI a visible enemy must aim while firing for the AI to count as shot at | `degrees` |
 | `<ai>aidodgefast` | the shortest time between a skill 100 AI's dodges when it is shot at, 0 = never dodge | `milliseconds` |
 | `<ai>aidodgeslow` | the shortest time between a skill 0 AI's dodges when it is shot at, 0 = never dodge | `milliseconds` |
+| `<ai>aifidgettime` | how often, on average, an AI waiting with nothing to do hops, crouches or looks at a team mate, more often for an agile one, 0 = never | `milliseconds` |
 | `<ai>aiflickmax` | the most an AI's personality flicks its aim, from 0 = a smooth tracker to 1 = a fast flicker that overshoots more | `value` |
 | `<ai>aiflickmin` | the least an AI's personality flicks its aim, from 0 = a smooth tracker to 1 = a fast flicker that overshoots more | `value` |
 | `<ai>aifloatduck` | distance a floating AI drops to get past an obstruction | `distance` |
@@ -161,6 +162,8 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<ai>aihackchance` | one in this many chance of a qualifying hit hacking an enemy actor, 0 = off | `value` |
 | `<ai>aihacktype` | firing actions of aihackweap that can hack an enemy actor (bitwise OR) | `primary secondary primary-flak secondary-flak` |
 | `<ai>aihackweap` | weapon that can hack an enemy actor | `value` |
+| `<ai>aiheadmax` | how far above where its skill puts it an AI's personality can aim, as a fraction of the way from the body's middle at skill 0 to the head at skill 100 | `value` |
+| `<ai>aiheadmin` | how far below where its skill puts it an AI's personality can aim, as a fraction of the way from the body's middle at skill 0 to the head at skill 100 | `value` |
 | `<ai>aihearrange` | how far away a skill 100 AI turns to enemy gunfire and movement it hears, half this at skill 0 | `distance` |
 | `<ai>aileadfast` | how long a skill 100 AI takes to judge how an enemy is moving when leading its shots | `milliseconds` |
 | `<ai>aileadslow` | how long a skill 0 AI takes to judge how an enemy is moving when leading its shots | `milliseconds` |
@@ -168,8 +171,12 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<ai>ailookscan` | how long, on average, an AI standing or defending watches one way before looking another | `milliseconds` |
 | `<ai>ailostswitch` | how long an AI off the waypoints walks towards one before trying another | `milliseconds` |
 | `<ai>ailosttime` | how long an AI off the waypoints tries to get back before giving up and dying | `milliseconds` |
+| `<ai>aimoodstep` | how far each kill or death swings an AI's mood, from -1 on a bad run to 1 on a good one | `value` |
+| `<ai>aimoodsway` | how far a full mood swings an AI's aggression and composure, bolder and steadier on a good run, and on a bad run reckless when it lacks composure or cautious when it has it | `value` |
+| `<ai>aimoodtime` | how long an AI's mood takes to fade most of the way back to calm | `milliseconds` |
 | `<ai>aiobjectivemax` | the most an AI's personality is drawn to objectives over chasing enemies, dividing aigoalobjective and shortening aihunttime the more it is | `value` |
 | `<ai>aiobjectivemin` | the least an AI's personality is drawn to objectives over chasing enemies, dividing aigoalobjective and shortening aihunttime the more it is | `value` |
+| `<ai>aipanic` | the chance a skill 0 AI jumps in panic when it is shot at, less the more skilled, none at skill 100 | `value` |
 | `<ai>aipatiencemax` | the most patient an AI's personality can be, multiplying how long it waits in cover, watches one way and searches for an enemy it lost | `value` |
 | `<ai>aipatiencemin` | the least patient an AI's personality can be, multiplying how long it waits in cover, watches one way and searches for an enemy it lost | `value` |
 | `<ai>aipitchangle` | how far above or below its view the way on must lie before a floating or swimming AI rises or sinks with jump or crouch | `degrees` |
@@ -185,6 +192,8 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<ai>aiscavengemin` | the least an AI's personality goes out of its way for weapons, dividing the aigoal weights for them | `value` |
 | `<ai>aisightmax` | how far a skill 100 AI can see, never beyond the fog | `distance` |
 | `<ai>aisightmin` | how far a skill 0 AI can see, never beyond the fog | `distance` |
+| `<ai>aispawnlookfast` | how long a skill 100 AI looks around after spawning before it sets off | `milliseconds` |
+| `<ai>aispawnlookslow` | how long a skill 0 AI looks around after spawning before it sets off | `milliseconds` |
 | `<ai>aisteer` | how far along its route a walking AI steers towards, cutting corners where the way is clear, 0 = from waypoint to waypoint | `distance` |
 | `<ai>aistrafemax` | the most an AI's personality moves side to side while fighting, multiplying how often it does | `value` |
 | `<ai>aistrafemin` | the least an AI's personality moves side to side while fighting, multiplying how often it does | `value` |
@@ -383,10 +392,6 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `botbalancescale` | multiply the bot balance by this much | `value` |
 | `botbalanceduel` | bot balancing method in duel;<br>-1 = always use numplayers, 0 = don't balance, 1 or more = fill to at least this many players | `value` |
 | `botbalancesurvivor` | bot balancing method in survivor;<br>-1 = always use numplayers, 0 = don't balance, 1 or more = fill to at least this many players | `value` |
-| `botskillfrags` | adjust bot skill by this much for each frag they have | `value` |
-| `botskilldeaths` | adjust bot skill by this much for each death they have | `value` |
-| `coopskillfrags` | adjust bot skill by this much for each frag they have in coop | `value` |
-| `coopskilldeaths` | adjust bot skill by this much for each death they have in coop | `value` |
 | `botmalenames` | list of names for male bots | `list` |
 | `botfemalenames` | list of names for female bots | `list` |
 | `botmalevanities` | list of vanity items for male bots | `list` |
