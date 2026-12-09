@@ -98,6 +98,11 @@ Menus, the HUD and the field of view.
 | `bearingplayerdot` | size of the dot in each player's blip on the bearing bar, in their body colour, as a share of the blip, 0 = none | `value` |
 | `bearingplayerdotoutline` | width of the ring around the dot in each player's blip on the bearing bar, in their accent colour | `value` |
 | `showhud` | toggle heads up display visibility | `boolean` |
+| `spectvpace` | how quickly SpecTV cuts between shots and changes who it watches;<br>1 = calm, 2 = normal, 3 = busy | `value` |
+| `spectvsmooth` | how gently SpecTV turns, moves and zooms, as a multiple of its usual settling times; higher is gentler but slower to keep up | `value` |
+| `spectvfollowself` | while you wait to respawn, SpecTV shows your killer, then your team;<br>0 = off, 1 = not in duel or survivor, 2 = always | `value` |
+| `spectvfollow` | keeps this player as the one SpecTV watches, or lets SpecTV choose again when given none | `cn` |
+| `spectvfollowing` | the player SpecTV keeps watching, -1 when SpecTV chooses | `cn` |
 | `autoscores` | 1 = when dead, 2 = also in spectv, 3 = and in waittv too | `value` |
 | `scoresdelay` | otherwise use respawn delay | `milliseconds` |
 | `showlaptimes` | 0 = off, 1 = only player, 2 = +humans, 3 = +bots | `value` |
@@ -109,9 +114,7 @@ Menus, the HUD and the field of view.
 | `clearpostfx` | clears all post-processing effects | - |
 | `followdead` | 0 = never, 1 = in all but duel/survivor, 2 = always | `value` |
 | `specmode` | 0 = float, 1 = tv | `value` |
-| `waitmode` | 0 = float, 1 = tv in duel/survivor, 2 = tv always | `value` |
-| `spectvrotate` | rotate style,  0 = absolute angle, 0 = scaled, gt 0 = scaled with max angle | `value` |
-| `spectvdead` | 0 = never, 1 = in all but duel/survivor, 2 = always | `value` |
+| `waitmode` | camera while waiting to respawn;<br>0 = float, 1 = tv | `value` |
 | `deathcamstyle` | 0 = no follow, 1 = follow attacker, 2 = follow self | `value` |
 | `zoomdefault` | -1 = last used, else defines default level | `value` |
 | `zoomscroll` | 0 = stop at min/max, 1 = go to opposite end | `value` |

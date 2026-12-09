@@ -62,8 +62,6 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `duelmaxqueued` | number of players that can be queued for duel. 0 = any number of players | - |
 | `survivormaxqueued` | number of players that can be queued for survivor. 0 = any number of players | - |
 | `followaiming` | determines aim direction when following a player | `[aim in thirdperson] [aim in first person]` |
-| `spectvfirstperson` | determines aim direction of spectv;<br>0 = aim in direction followed player is facing, 1 = aim in direction determined by spectv when dead, 2 = always aim in direction | `value` |
-| `spectvthirdperson` | determines aim direction of spectv;<br>0 = aim in direction followed player is facing, 1 = aim in direction determined by spectv when dead, 2 = always aim in direction | `value` |
 | `previousmaps` | list of previously played maps | - |
 | `maphistory` | remember this many maps that can't be voted again if votelock is set | `value` |
 | `intermmode` | determines camera style in intermission;<br>0 = float, 1 = tv | `value` |
