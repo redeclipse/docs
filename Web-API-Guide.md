@@ -7,7 +7,7 @@ This guide covers what you can call and what comes back. How it is built inside 
 - **The master server** is `play.redeclipse.net`, port **28888**, for HTTP and HTTPS alike. It lists every public server, pushes changes to that list live, and relays requests to game servers.
 - **Game servers** each run their own copy of the API on a port of their own. The master's list tells you which port (`webport`).
 - **Every route is below `/api/v1`.** The rest of each server's address space is left for web pages, such as the master's [bounce links](#join-links-and-bounce-links).
-- **Most sites only need the master.** A browser page on https can't reach a game server that has no CA-signed certificate, and most don't have one. The master's relay reaches every server holding a link to it, over https, with one code path.
+- **Most sites only need the master.** A browser page on https can't reach a game server that has no CA-signed certificate, and most don't have one. The master's relay reaches every listed server holding a link to it, over https, with one code path.
 - **Reading is open to everyone.** Anything above that, such as moderation, needs a token and an encrypted connection.
 - **The master holds the Matchmaking queue,** where people with an account wait for enough others to play with, and sends them to a server together. See [The Matchmaking queue](#the-matchmaking-queue).
 - **People can stay signed in for weeks** through a remembered sign-in on the master, which gets them a session on any server that takes one, without your site keeping their private key. See [Remembered sign-ins](#remembered-sign-ins).
@@ -70,7 +70,7 @@ live.onmessage = (e) =>
 | Way | URL | When to use it |
 |---|---|---|
 | Master | `https://play.redeclipse.net:28888/api/v1/...` | The server list and its live updates |
-| Relay | `https://play.redeclipse.net:28888/relay/<host>/<port>/api/v1/...` | Any game server, from a browser |
+| Relay | `https://play.redeclipse.net:28888/relay/<host>/<port>/api/v1/...` | Any listed game server, from a browser |
 | Direct | `https://<host>:<webport>/api/v1/...` | Tools, bots and servers with a CA-signed certificate |
 
 ### Direct connections
@@ -90,7 +90,7 @@ What the relay passes on:
 - **Request headers:** only `Content-Type`, `Accept`, `Origin` and `If-None-Match`. `Authorization` is passed on only when the server's relay level is 2, you reached the master over https and the server's link to the master is encrypted. Otherwise it's dropped, and the server sees an anonymous request. The same goes for `?token=` on a relayed Event feed.
 - **The master's own tokens** are never passed on. A session on the master or a remembered sign-in is for the master, so a request carrying one reaches the server as anonymous. Use a session [from the master for that server](#sessions-from-an-account) instead.
 - **Request bodies:** text only, such as JSON or a form.
-- **Response headers:** only `Content-Type`, `ETag`, `Cache-Control`, `Allow`, `WWW-Authenticate` and `Retry-After`. The master adds `X-Content-Type-Options: nosniff` and `Content-Security-Policy: sandbox allow-scripts allow-forms allow-popups`, so anything a server returns is sandboxed away from the master's origin.
+- **Response headers:** only `Content-Type`, `ETag`, `Cache-Control`, `Allow`, `WWW-Authenticate` and `Retry-After`, and `WWW-Authenticate` only when it asks for a `Bearer` token, so a browser never shows a password prompt on the master's name. The master adds `X-Content-Type-Options: nosniff` and `Content-Security-Policy: sandbox allow-scripts allow-forms allow-popups`, so anything a server returns is sandboxed away from the master's origin.
 - **Caching:** anonymous `GET`s that succeed are cached for 2 seconds per server, path and query string. Polling more often than that gets the same answer back.
 
 Errors that come from the relay itself rather than from the server:
@@ -98,7 +98,7 @@ Errors that come from the relay itself rather than from the server:
 | Status | Meaning |
 |---|---|
 | 403 | The server's relay level is 0 |
-| 404 | No server with that host and port holds a link to the master |
+| 404 | No listed server with that host and port holds a link to the master. A server is listed once it answers the master's ping, so a new one isn't reachable until then |
 | 414 | The path is over 511 characters |
 | 502 | The master lost its link to the server |
 | 503 | The server's relay bandwidth is used up for now; retry after `Retry-After` (1 second) |
@@ -286,7 +286,7 @@ Errors:
 |---|---|
 | 401 | `unknown or expired token`: the sign-in ended, so sign in again. A cookie that ended is cleared |
 | 403 | The server's link to the master isn't encrypted, or the server has no certificate and its relay level is under 2, so the session couldn't be used anywhere |
-| 404 | No such server holds a link to the master |
+| 404 | No such listed server holds a link to the master |
 | 429 | Too many failed attempts, or more than 8 sessions waiting on servers for one sign-in |
 | 501 | `this server doesn't support sessions from the master`: an older server, which can't be signed in on |
 
