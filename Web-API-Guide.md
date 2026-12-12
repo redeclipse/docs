@@ -83,7 +83,9 @@ A game server's entry in the master's list has a `webport` when its API is on, a
 
 ### The relay
 
-`/relay/<host>/<port>/<path>` asks that server for `/<path>` exactly as given, query string included. `<host>` is the `host` from the list and `<port>` is its game `port`. They are separate path segments because an IPv6 address has colons of its own. Requests and the Event feed both work.
+`/relay/<host>/<port>/api/v1/<path>` asks that server for `/api/v1/<path>` exactly as given, query string included. `<host>` is the `host` from the list and `<port>` is its game `port`. They are separate path segments because an IPv6 address has colons of its own. Requests and the Event feed both work.
+
+The relay carries only the Web API. A server's own pages, such as `/` or the pages its operator adds, are reached at the server's own address, never through the master.
 
 What the relay passes on:
 
@@ -91,6 +93,7 @@ What the relay passes on:
 - **The master's own tokens** are never passed on. A session on the master or a remembered sign-in is for the master, so a request carrying one reaches the server as anonymous. Use a session [from the master for that server](#sessions-from-an-account) instead.
 - **Request bodies:** text only, such as JSON or a form.
 - **Response headers:** only `Content-Type`, `ETag`, `Cache-Control`, `Allow`, `WWW-Authenticate` and `Retry-After`, and `WWW-Authenticate` only when it asks for a `Bearer` token, so a browser never shows a password prompt on the master's name. The master adds `X-Content-Type-Options: nosniff` and `Content-Security-Policy: sandbox allow-scripts allow-forms allow-popups`, so anything a server returns is sandboxed away from the master's origin.
+- **Response types:** only `application/json`, `text/plain` and `image/png`, or an answer with no body, such as a `304`. Anything else, HTML or a script among them, is replaced with the relay's own `502`, so nothing a server sends can show as a page on the master's address.
 - **Caching:** anonymous `GET`s that succeed are cached for 2 seconds per server, path and query string. Polling more often than that gets the same answer back.
 
 Errors that come from the relay itself rather than from the server:
@@ -99,8 +102,9 @@ Errors that come from the relay itself rather than from the server:
 |---|---|
 | 403 | The server's relay level is 0 |
 | 404 | No listed server with that host and port holds a link to the master. A server is listed once it answers the master's ping, so a new one isn't reachable until then |
+| 404 | The path isn't below `/api/v1`. The request never reaches the server |
 | 414 | The path is over 511 characters |
-| 502 | The master lost its link to the server |
+| 502 | The master lost its link to the server, or the server answered with a type the relay doesn't carry |
 | 503 | The server's relay bandwidth is used up for now; retry after `Retry-After` (1 second) |
 | 504 | The server didn't answer within 30 seconds |
 
@@ -111,6 +115,7 @@ Errors that come from the relay itself rather than from the server:
 - Request and response bodies are UTF-8 JSON. `POST` routes also accept `application/x-www-form-urlencoded`, and a few fields can go in the query string.
 - Numbers that are counts, ids and scores are integers. `time`, `ends` and `stateends` are unix times in seconds.
 - Names of things (privileges, teams, states, weapons) are plain strings, listed under [Reference](#reference).
+- Every answer carries `X-Content-Type-Options: nosniff` and a `Content-Security-Policy` that runs nothing, so read answers with `fetch` and never load one as a page or a `<script>`.
 
 ### Text markup
 
