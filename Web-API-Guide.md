@@ -1096,6 +1096,7 @@ The master notes what peers do there that Master shield may weigh: what happened
 | `linkrefused` | A link wasn't opened: `detail` is `full`, `origin` (a web page's) or `duplicates` (too many from the address) | `detail` |
 | `signinfail` | A sign-in through a server failed: `what` is `RATE`, `LIMIT`, `NOTFOUND`, `CHANGED`, `LEGACY` or `BADKEY`, and the address is the server's, whose players' sign-ins it passes on | `port`, `what`, `name` (the account), `detail` `server` for its own |
 | `websigninfail` | A sign-in on the Web API failed: `what` is `TOKEN`, `NOTFOUND`, `CHANGED` or `BADKEY` | `what`, `name` or `path` |
+| `decoy` | A request for a decoy: a path set with `shielddecoy <path> [detail]` in the master's `secrets.cfg`, which answers every method exactly as a path with no route does, or an `httproute` whose body calls `shieldtrip [detail]` | `what` (method), `path`, `name` (its User-Agent), `detail` |
 
 #### Server accounts
 
