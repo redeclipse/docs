@@ -1062,15 +1062,38 @@ The master has no console, so its administrators manage it here, signed in with 
 | `GET /api/v1/signin/admin/controls` | The master's own control entries, which it sends to every linked server: `{"controls": [{"id", "type", "address", "reason"}]}`, with `source` (`player` for an administrator's, `automatic` for Master shield's), `by` (the administrator's handle) and `added` (a Unix time) when the master knows them, and `expires` (a Unix time) and `left` (seconds) for one that lapses. The master removes an entry once it expires, and linked servers get the list again without it |
 | `POST /api/v1/signin/admin/controls` | `{"type": "ban", "address": "1.2.3", "reason": "...", "duration": 7200}` adds one. `type` is `allow`, `ban`, `mute`, `limit`, `except` or `trust`; `address` is up to four numbers, fewer for a range; `duration` is optional, in seconds, at least 60, and without it (or with 0) the entry stays until it is removed |
 | `DELETE /api/v1/signin/admin/controls/<id>` | Removes one |
-| `GET /api/v1/signin/admin/shield` | Master shield, at the master's `mastershieldlock` (administrator by default): `{"settings": {"shielddryrun", "shieldbanlimit", "shieldmodulatorlimit", "shieldbanshare", "shieldbantime", "shieldbanmax"}, "modulators": [{"id", "name", "link", "enabled", "body"}]}`. An `id` lasts until the master restarts or rehashes |
+| `GET /api/v1/signin/admin/shield` | Master shield, at the master's `mastershieldlock` (administrator by default): `{"settings": {"shielddryrun", "shieldbanlimit", "shieldmodulatorlimit", "shieldbanshare", "shieldbantime", "shieldbanmax", "shieldevents"}, "modulators": [{"id", "name", "link", "enabled", "body"}]}`. An `id` lasts until the master restarts or rehashes |
 | `PATCH /api/v1/signin/admin/shield` | Any of the settings, such as `{"shielddryrun": 0}`; answers as `GET` |
 | `POST /api/v1/signin/admin/shield/modulators` | `{"name": "Map Escape Exploit", "link": "...", "body": "...", "enabled": true}` adds a Shield modulator (201). Its name is up to 64 characters of plain text, no two alike; its optional link is the GitHub issue or security advisory it answers; its body is CubeScript run in the Sandbox using `shieldinfo <field>`, `shieldplayer [index] [field]`, `shieldvar [name]` and `shieldcontrol <type> [ip]` (alongside Sandbox helpers `ipmatch`, `strregex`/`strcaseregex`, `strprefix`/`strsuffix`/`strcaseprefix`/`strcasesuffix`, `strstr`, `strmatch`, etc.), and its result is nothing, `ban [duration] <reason>` or `flag <note>`. A duration is one number and a unit, `s`, `m`, `h`, `d` or `w`, such as `2h`, at least a minute and at most `shieldbanmax` days; without one a ban lasts `shieldbantime` days. A body that runs more than 800000 steps on one server is stopped, and the modulator is turned off with an Admin notice |
 | `PATCH /api/v1/signin/admin/shield/modulators/<id>` | Any of `name`, `link`, `body` and `enabled` |
 | `DELETE /api/v1/signin/admin/shield/modulators/<id>` | Removes one |
 | `POST /api/v1/signin/admin/shield/test` | `{"body": "..."}` runs a body on every listed server without acting on what it says: `{"tested", "results": [{"host", "port", "desc", "map", "action", "text"}]}`, with `duration` in seconds when the body gave one, `action` being `ban`, `flag` or `bad` for a result that's neither. A body that runs more than 800000 steps on a server gets 400 naming the server |
+| `GET /api/v1/signin/admin/shield/events` | The last 2048 Peer events, newest first: `{"events": [{"id", "kind", "ip", "time", "listed"}], "last"}`, each with `port`, `status`, `what`, `path`, `name`, `detail` and `target` when it has them (see Peer events below). `?since=<id>` gives only those after it, `?kind=` one kind, `?ip=` one address and `?limit=` how many (100 by default). They are kept in memory only, and the master notes none while `shieldevents` is 0 |
 | `POST /api/v1/signin/admin/mail` | `{"to": "<address>"}` sends a test email, to check the master's mail settings (202) |
 
 An account's flags are one letter, its standing: `u` player, `s` supporter, `m` moderator, `a` administrator, `d` developer, `c` founder. The master keeps only the highest of any it's given, reading `o` as `m`. A server account's are one letter for its level: `b` Basic, `u` Featured or `m` Official, anything else being read as `b`; giving one takes a standing above the level's, `m` counting as moderator.
+
+#### Peer events
+
+The master notes what peers do there that Master shield may weigh: what happened, never how bad it is. `listed` says whether the address had a listed server then, and `target` what an address a peer named is: `public`, `special` (an IANA special-purpose block, such as loopback, private networks, shared address space or multicast), `name` (not four numbers) or `self` (the peer's own).
+
+| Kind | When | Fields |
+| --- | --- | --- |
+| `httpmissing` | A request for a path with no route (404) | `what` (method), `path`, `detail` `token` when one was sent |
+| `httpmethod` | A route's path with a method it doesn't take (405) | `what`, `path` |
+| `httpdenied` | A route refused for its privilege, https or too many failures (401, 403 or 429) | `status`, `what`, `path` |
+| `tokenfail` | A token the master didn't know or that had expired | `what`, `path` |
+| `relaymiss` | The relay, or its Event feed, asked for a server it doesn't carry | `what` (method, or `feed`), `path`, `name` (the address and port as typed), `target` |
+| `relayrefused` | The relay refused a request to a server it carries (403, 404 or 414) | `status`, `what`, `path` |
+| `tcphttp` | HTTP on the master's own port | `what` (the first word), `path` |
+| `tcpunknown` | A command the master doesn't know on its own port or the link | `what`, `detail` (`server` or `link` when it came from one) |
+| `claimmismatch` | A server said its address is not the one it connected from | `port`, `name` (what it said), `target` |
+| `pingfailed` | A server didn't answer its pings, so wasn't listed | `port`, `name` (its description), `detail` (version and branch) |
+| `register` | A server registered | `port`, `detail` (version and branch) |
+| `oldversion` | A server too old for the master registered | `port`, `detail` |
+| `linkrefused` | A link wasn't opened: `detail` is `full`, `origin` (a web page's) or `duplicates` (too many from the address) | `detail` |
+| `signinfail` | A sign-in through a server failed: `what` is `RATE`, `LIMIT`, `NOTFOUND`, `CHANGED`, `LEGACY` or `BADKEY`, and the address is the server's, whose players' sign-ins it passes on | `port`, `what`, `name` (the account), `detail` `server` for its own |
+| `websigninfail` | A sign-in on the Web API failed: `what` is `TOKEN`, `NOTFOUND`, `CHANGED` or `BADKEY` | `what`, `name` or `path` |
 
 #### Server accounts
 
