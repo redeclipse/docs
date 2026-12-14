@@ -148,6 +148,7 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<ai>aidodgeblunder` | the chance a skill 0 AI dodges or flees without checking where it lands, such as off a ledge or into lava, scaled down steeply with skill (none at 101) and up to 2.5 times when it is hurt and lacks composure | `value` |
 | `<ai>aidodgefast` | the shortest time between a skill 100 AI's dodges when it is shot at, 0 = never dodge | `milliseconds` |
 | `<ai>aidodgeslow` | the shortest time between a skill 0 AI's dodges when it is shot at, 0 = never dodge | `milliseconds` |
+| `<ai>aidriftscale` | how far an AI's aim slips behind a target crossing its view while it keeps firing, multiplying the weapon's aidrift | `value` |
 | `<ai>aifidgettime` | how often, on average, an AI waiting with nothing to do hops (but not while taking or guarding an objective), crouches or looks at a team mate, more often for an agile one, 0 = never | `milliseconds` |
 | `<ai>aiflickmax` | the most an AI's personality flicks its aim, from 0 = a smooth tracker to 1 = a fast flicker that overshoots more | `value` |
 | `<ai>aiflickmin` | the least an AI's personality flicks its aim, from 0 = a smooth tracker to 1 = a fast flicker that overshoots more | `value` |
