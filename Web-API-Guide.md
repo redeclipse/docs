@@ -135,7 +135,7 @@ Every error has a JSON body of the form `{"error": "what went wrong"}`, with a m
 |---|---|
 | 400 | The request is malformed or a field is missing or invalid |
 | 401 | The route needs more than Player and you sent no token (`WWW-Authenticate: Bearer`), or your token is unknown or its session expired (`unknown or expired token`), so sign in again |
-| 403 | Your Privilege is too low, the route needs an encrypted connection, the origin isn't allowed, or your address is banned |
+| 403 | Your Privilege is too low, the route needs an encrypted connection, or the origin isn't allowed; through the relay, also that your address is banned there |
 | 404 | No such route, player or entry; for a route, the error names the method and path it couldn't match |
 | 405 | The path exists but not for that method; the error names the request and the methods it takes, which `Allow` lists too |
 | 408 | The request took too long to arrive |
@@ -146,6 +146,8 @@ Every error has a JSON body of the form `{"error": "what went wrong"}`, with a m
 | 431 | Too many headers, or a header line that is too long |
 | 503 | The server isn't connected to the master, so it can't check a sign-in |
 | 504 | An answer the server waited on, such as a sign-in, took over 30 seconds |
+
+An address that is banned, or blocked from the master, gets no answer at all: its connection is closed as soon as it opens, before TLS, and one already open is closed at its next request.
 
 ### CORS
 
