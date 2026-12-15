@@ -165,8 +165,8 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<ai>aiheadmax` | how far above where its skill puts it an AI's personality can aim, as a fraction of the way from the body's middle at skill 0 to the head at skill 100; shots that take a while to arrive go for the body's middle, and blasts wider than the target for its feet | `value` |
 | `<ai>aiheadmin` | how far below where its skill puts it an AI's personality can aim, as a fraction of the way from the body's middle at skill 0 to the head at skill 100; shots that take a while to arrive go for the body's middle, and blasts wider than the target for its feet | `value` |
 | `<ai>aihearrange` | how far away a skill 100 AI turns to enemy gunfire and movement it hears, half this at skill 0 | `distance` |
-| `<ai>aileadbiasmax` | how much more than it should a skill 0 AI's personality can lead its shots, as a fraction of the right lead, down to a quarter of this at skill 100 and none at 101 | `value` |
-| `<ai>aileadbiasmin` | how much less than it should a skill 0 AI's personality can lead its shots, as a fraction of the right lead, down to a quarter of this at skill 100 and none at 101 | `value` |
+| `<ai>aileadbiasmax` | how much more than it should a skill 0 AI's personality can lead its shots, as a fraction of the right lead, down to half of this at skill 100 and none at 101 | `value` |
+| `<ai>aileadbiasmin` | how much less than it should a skill 0 AI's personality can lead its shots, as a fraction of the right lead, down to half of this at skill 100 and none at 101 | `value` |
 | `<ai>aileadfast` | how long a skill 100 AI takes to judge how an enemy is moving when leading its shots | `milliseconds` |
 | `<ai>aileadslow` | how long a skill 0 AI takes to judge how an enemy is moving when leading its shots | `milliseconds` |
 | `<ai>ailookahead` | how far along its route a walking AI looks, at eye height | `distance` |
