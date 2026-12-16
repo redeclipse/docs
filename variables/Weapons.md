@@ -124,7 +124,7 @@ Every weapon's settings, one set for each weapon named by its prefix, such as pi
 | `<weapon>spreadcrouch[1\|2]` | spread added for each firing action while crouching | `value` |
 | `<weapon>spreadzoom[1\|2]` | spread added for each firing action while zoomed in | `value` |
 | `<weapon>spreadinair[1\|2]` | spread added for each firing action while midair, on top of the other spread modifiers | `value` |
-| `<weapon>aileadvel[1\|2]` | multiplier of how far AI leads a moving target, which is by as far as it moves while the shot is in flight; 1 leads it exactly, before the actor's own lead bias | `value` |
+| `<weapon>aileadscale[1\|2]` | multiplier of how far AI leads a moving target, which is by as far as it moves while the shot is in flight; 1 leads it exactly, before the actor's own lead bias | `value` |
 | `<weapon>fragcond[1\|2]` | determines when flak uses fragoffset and fragskew rather than fragspread (bitwise OR) | `[always] [hit a player] [stuck to a player] [stuck to anything]` |
 | `<weapon>fragtimedelay[1\|2]` | delay before the first flak projectile from this firing action is launched | `milliseconds` |
 | `<weapon>fragtimeiter[1\|2]` | extra delay added for each successive flak projectile from this firing action | `milliseconds` |
