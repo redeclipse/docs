@@ -167,6 +167,8 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<ai>aihearrange` | how far away a skill 100 AI turns to enemy gunfire and movement it hears, half this at skill 0 | `distance` |
 | `<ai>aileadbiasmax` | how much more than it should a skill 0 AI's personality can lead its shots, as a fraction of the right lead, down to half of this at skill 100 and none at 101 | `value` |
 | `<ai>aileadbiasmin` | how much less than it should a skill 0 AI's personality can lead its shots, as a fraction of the right lead, down to half of this at skill 100 and none at 101 | `value` |
+| `<ai>aileaderrorfast` | how far over or under the right lead a skill 100 AI may guess, as a fraction of it, guessing afresh for each new enemy and each time the enemy changes course | `value` |
+| `<ai>aileaderrorslow` | how far over or under the right lead a skill 0 AI may guess, as a fraction of it, guessing afresh for each new enemy and each time the enemy changes course | `value` |
 | `<ai>aileadfast` | how long a skill 100 AI takes to judge how an enemy is moving when leading its shots | `milliseconds` |
 | `<ai>aileadslow` | how long a skill 0 AI takes to judge how an enemy is moving when leading its shots | `milliseconds` |
 | `<ai>ailookahead` | how far along its route a walking AI looks, at eye height | `distance` |
