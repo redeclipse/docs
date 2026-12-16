@@ -389,6 +389,8 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `itemdropminspeed` | minimum speed of dropped items | `value` |
 | `itemdropspreadxy` | horizontal angle between items dropped at the same time | `degrees` |
 | `itemdropspreadz` | vertical angle between items dropped at the same time | `degrees` |
+| `aiweaprangedodge` | how long a target takes to see a shot coming and start getting out of its way, limiting how far bots fire slow shots | `milliseconds` |
+| `aiweaprangespread` | how many bodies wide a weapon's spread may grow before bots count a target as out of its range, when only about one shot in four lands | `value` |
 | `aihunttime` | how long bots chase or escort in objective modes before re-evaluating | `milliseconds` |
 | `aigoalweapon` | how far away bots without a loadout weapon with ammo treat one they want, as a multiplier of its distance | `value` |
 | `aigoalrestock` | how far away armed bots treat a loadout weapon they want back, as a multiplier of its distance | `value` |
