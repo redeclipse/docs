@@ -73,7 +73,7 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `autoadmin` | determines if authorities claim status by default | `value` |
 | `aihostnum` | multiply number of bots hosted by this much for the bot hosting decision | `value` |
 | `aihostping` | multiply host ping by this much for the bot hosting decision | `value` |
-| `aihostshift` | require this difference before shifting bot hosts | `value` |
+| `aihostshift` | require this difference before shifting bot hosts, never less than aihostnum in effect | `value` |
 | `airefreshdelay` | delay imposed before the AI manager reorganises their setup | `milliseconds` |
 | `modelockfilter` | determines the modes which are allowed to be used as dictated by modelock,<br>convenient to set using a sum of bit shifted mode (&lt;&lt; 1 $G_*) vars,<br>example: (\| (&lt;&lt; 1$G_EDITING) (&lt;&lt; 1$G_DEATHMATCH)) | - |
 | `mutslockfilter` | determines the mutators which are allowed to be used as dictated by modelock,<br>convenient to set using a sum of $G_M_* vars | - |
