@@ -138,15 +138,15 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<ai>aichasetime` | how long an AI that has lost track of the enemy it chases searches where it last knew them to be, more for a patient one | `milliseconds` |
 | `<ai>aicomposuremax` | the most composed an AI's personality can be, from 0 = aim drifting up to twice as far and settling slower when hurt or shot at, to 1 = unshaken | `value` |
 | `<ai>aicomposuremin` | the least composed an AI's personality can be, from 0 = aim drifting up to twice as far and settling slower when hurt or shot at, to 1 = unshaken | `value` |
-| `<ai>aiconenarrow` | how far off a skill 100 AI's aim may be when it fires a weapon that fires quickly, as a fraction of its view; one slower than aidisciplinedelay waits until its aim is on the target's body instead | `value` |
+| `<ai>aiconenarrow` | how far off a skill 100 AI's aim may be when it fires a weapon that fires quickly, as a fraction of its view; one with at least aidisciplinedelay between shots waits until its aim is on the target's body instead | `value` |
 | `<ai>aiconesettle` | how much of that an AI no longer allows itself once it has tracked its target for aiconetime | `value` |
 | `<ai>aiconetime` | how long an AI tracks its target before its aim is as settled as it gets | `milliseconds` |
-| `<ai>aiconewide` | how far off a skill 0 AI's aim may be when it fires a weapon that fires quickly, as a fraction of its view; one slower than aidisciplinedelay waits until its aim is on the target's body instead | `value` |
+| `<ai>aiconewide` | how far off a skill 0 AI's aim may be when it fires a weapon that fires quickly, as a fraction of its view; one with at least aidisciplinedelay between shots waits until its aim is on the target's body instead | `value` |
 | `<ai>aicoverrange` | how far a retreating AI looks for cover its enemy can't see, 0 = never retreat | `distance` |
 | `<ai>aicovertime` | the longest a retreating AI stays in cover waiting to recover | `milliseconds` |
 | `<ai>aidisciplinedelay` | time between shots from which an AI waits until its aim, or its shot's spread, is on the target's body before firing, rather than firing inside its aim cone | `milliseconds` |
-| `<ai>aidisciplinenarrow` | how many body widths off its target a skill 100 AI may still fire a weapon slower than aidisciplinedelay | `value` |
-| `<ai>aidisciplinewide` | how many body widths off its target a skill 0 AI may still fire a weapon slower than aidisciplinedelay | `value` |
+| `<ai>aidisciplinenarrow` | how many body widths off its target a skill 100 AI may still fire a weapon with at least aidisciplinedelay between shots | `value` |
+| `<ai>aidisciplinewide` | how many body widths off its target a skill 0 AI may still fire a weapon with at least aidisciplinedelay between shots | `value` |
 | `<ai>aidodgeangle` | how close to an AI a visible enemy must aim while firing for the AI to count as shot at | `degrees` |
 | `<ai>aidodgeblunder` | the chance a skill 0 AI dodges or flees without checking where it lands, such as off a ledge or into lava, scaled down steeply with skill (none at 101) and up to 2.5 times when it is hurt and lacks composure | `value` |
 | `<ai>aidodgefast` | the shortest time between a skill 100 AI's dodges when it is shot at, 0 = never dodge | `milliseconds` |
