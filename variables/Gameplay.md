@@ -154,6 +154,8 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<ai>aidriftscale` | how far an AI's aim slips behind a target crossing its view while it keeps firing, multiplying the weapon's aidrift | `value` |
 | `<ai>aierrorfloor` | the share of a skill 0 AI's lead bias and tracking drift that a skill 100 one keeps, none at 101 | `value` |
 | `<ai>aifidgettime` | how often, on average, an AI waiting with nothing to do hops (but not while taking or guarding an objective), crouches or looks at a team mate, more often for an agile one, 0 = never | `milliseconds` |
+| `<ai>aifleemargin` | time to spare an AI allows itself to get clear of the blast of a grenade or armed roller about to go off | `milliseconds` |
+| `<ai>aifleereact` | how long a skill 0 AI takes to notice it must run from the blast of a grenade or armed roller about to go off, down to a hundredth of this at skill 100 and none at 101 | `milliseconds` |
 | `<ai>aiflickmax` | the most an AI's personality flicks its aim, from 0 = a smooth tracker to 1 = a fast flicker that overshoots more | `value` |
 | `<ai>aiflickmin` | the least an AI's personality flicks its aim, from 0 = a smooth tracker to 1 = a fast flicker that overshoots more | `value` |
 | `<ai>aifloatduck` | distance a floating AI drops to get past an obstruction | `distance` |
@@ -391,6 +393,8 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `itemdropspreadz` | vertical angle between items dropped at the same time | `degrees` |
 | `aiweaprangedodge` | how long a target takes to see a shot coming and start getting out of its way, limiting how far bots fire slow shots | `milliseconds` |
 | `aiweaprangespread` | how many bodies wide a weapon's spread may grow before bots count a target as out of its range, when only about one shot in four lands | `value` |
+| `aifleeradius` | live explosives with a smaller blast than this are not worth bots running from | `distance` |
+| `aitimeout` | how long a stuck bot, blocked or making no progress towards its next waypoint, waits before each harder step to get unstuck, from finding another way to, in the end, killing itself to respawn; each step waits this much longer than the last | `milliseconds` |
 | `aihunttime` | how long bots chase or escort in objective modes before re-evaluating | `milliseconds` |
 | `aigoalweapon` | how far away bots without a loadout weapon with ammo treat one they want, as a multiplier of its distance | `value` |
 | `aigoalrestock` | how far away armed bots treat a loadout weapon they want back, as a multiplier of its distance | `value` |
