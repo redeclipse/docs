@@ -142,7 +142,7 @@ Every error has a JSON body of the form `{"error": "what went wrong"}`, with a m
 | 409 | The action can't apply, such as banning a player with no address |
 | 413 | The body is over 1 MB |
 | 426 | `/events` was asked for without a WebSocket upgrade, which the error names |
-| 429 | Too many failed sign-ins from your address, or too many messages to `POST /say`; retry after `Retry-After` |
+| 429 | Too many failed sign-ins from your address, or too many messages to `POST /say`; retry after `Retry-After`. On a server behind a reverse proxy, also `too many connections open from this address`, when your address holds as many Event feeds and waiting requests as the server's `httpmaxperaddr` (16 by default), which closes the connection |
 | 431 | Too many headers, or a header line that is too long |
 | 503 | The server isn't connected to the master, so it can't check a sign-in |
 | 504 | An answer the server waited on, such as a sign-in, took over 30 seconds |
