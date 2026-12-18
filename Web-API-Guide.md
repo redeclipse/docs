@@ -306,7 +306,7 @@ Errors:
 Each unknown token, wrong answer or expired session counts as a failure, **even on public routes**. So drop a token once it stops working rather than resending it.
 
 - An address with 10 failures within a minute gets 429 for the rest of that minute.
-- An address that hits that limit 3 times within an hour is banned from the server, game included, for the server's usual ban time (4 hours by default).
+- Failures from the Web API never lead to a ban, as any web page can make a visitor's browser send tokens. Only wrong passwords given in the game count towards one: an address that hits the limit with them 3 times within an hour is banned from the server, game included, for the server's usual ban time (4 hours by default).
 - Through the relay, this counts your visitor's address, not the master's.
 - On the master's `/api/v1/signin`, an unknown token or cookie and a wrong answer count the same way and give 429 for the rest of the minute, but never a ban.
 
