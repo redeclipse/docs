@@ -1126,6 +1126,7 @@ The owner puts the `serverauthkey` line in `secrets.cfg` in the server's home fo
 | TLS handshakes per address | 30 every 10 s |
 | Messages to the master's sockets and a server's Event feed | 4 KB |
 | Relayed bandwidth per server | 256 KB/s (shared by everyone using that server's relay) |
+| Relayed bandwidth per address | 64 KB/s of each server's relay, so one address can't take it all. One feed sign-in a second from each socket doesn't count against it |
 | Session idle lifetime | 30 min |
 | Remembered sign-ins | 26 weeks, 13 unused; 4 and 2 for moderators and above; 10 per account |
 
