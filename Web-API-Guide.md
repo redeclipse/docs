@@ -834,7 +834,7 @@ The live list sends these messages:
 - **When a server appears or changes:** `{"event": "add" | "update", "time": ..., "server": {...}}`, with one entry as in the list.
 - **When a server goes:** `{"event": "remove", "host": "...", "port": ...}`.
 
-Changes are checked once a second. All you can say to it is about the Matchmaking queue, below; anything else is ignored. A token, as `?token=` on the URL, is read as the socket opens and sets, for as long as it stays open, which account the socket queues as and what it sees of the queue. A session on the master, [from a remembered sign-in](#sessions-from-a-remembered-sign-in), is one.
+Changes are checked once a second. All you can say to it is about the Matchmaking queue, below; anything else is ignored. A token, as `?token=` on the URL, is read as the socket opens and sets which account the socket queues as and what it sees of the queue. An open socket keeps its session in use, so it doesn't lapse; once the session ends, as when its sign-in signs out, or the privilege it stands for changes, the socket gets what the token gives now, and a new `snapshot` and `queue` event as that sees them. A session on the master, [from a remembered sign-in](#sessions-from-a-remembered-sign-in), is one.
 
 `/api/v1/servers/live`, its old path, is the same socket and stays for older games and pages. Use `/api/v1/live` in anything new.
 
