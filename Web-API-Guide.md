@@ -105,7 +105,7 @@ Errors that come from the relay itself rather than from the server:
 | 404 | The path isn't below `/api/v1`. The request never reaches the server |
 | 414 | The path is over 511 characters |
 | 502 | The master lost its link to the server, or the server answered with a type the relay doesn't carry |
-| 503 | The server's relay bandwidth is used up for now; retry after `Retry-After` (1 second) |
+| 503 | The server's relay bandwidth, or your address's share of it, is used up for now; retry after `Retry-After` (1 second) |
 | 504 | The server didn't answer within 30 seconds |
 
 ## Conventions
