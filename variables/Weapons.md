@@ -276,7 +276,7 @@ Every weapon's settings, one set for each weapon named by its prefix, such as pi
 | Variable / Command | Description | Arguments / Fields |
 | :--- | :--- | :--- |
 | `<weapon>[flak]residual[1\|2]` | determines the residual effects of a projectile from each firing action (bitwise OR) | `burns bleeds shocks corrodes` |
-| `<weapon>[flak]residualundo[1\|2]` | determines if a projectile from each firing action will extinguish a residual effect | `burn bleed shock corrode` |
+| `<weapon>[flak]residualundo[1\|2]` | determines if a projectile from each firing action will extinguish a residual effect, which it also does on team mates teamdamage keeps its shots from, with no other effect on them | `burn bleed shock corrode` |
 | `<weapon>[flak]bleeddamage[1\|2]` | determines damage caused by bleed residual (if enabled) (note that player health is 1000) | `value` |
 | `<weapon>[flak]bleeddelay[1\|2]` | determines time between damage caused by bleed residual (if enabled) in milliseconds | `value` |
 | `<weapon>[flak]bleedtime[1\|2]` | determines duration of damage caused by bleed residual (if enabled) in milliseconds | `value` |
