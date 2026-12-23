@@ -93,7 +93,7 @@ Editing maps: entities, the map's settings, its lighting and sky, textures and m
 | `mapsoundinfo` | returns number of mapsound slots used in the current map when supplied index = -1, otherwise returns path to the sound on the slot provided by the index | `index` |
 | `remmapsound` | removes the map sound slot at index, sound entities on it playing nothing and those on a later slot moving down with it; note that this can't be undone | `index` |
 | `clearmapsounds` | removes every map sound slot, sound entities playing nothing; note that this can't be undone | - |
-| `resetmapsounds` | replaces the map sound slots with those the file adds, each sound entity moving to the new slot for its file, or playing nothing when there is none; note that this can't be undone | `file` |
+| `resetmapsounds` | replaces the map sound slots with those the file adds, each sound entity moving to the new slot for its file, one with the same settings first, or playing nothing when there is none; note that this can't be undone | `file` |
 | `mapsoundcull` | removes the map sound slots no sound entity plays, sound entities moving with the slots that remain; note that this can't be undone | - |
 
 ## Shapes
