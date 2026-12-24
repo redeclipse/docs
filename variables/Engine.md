@@ -5,6 +5,8 @@ The engine's own settings, and the values it reports.
 | Variable / Command | Description | Arguments / Fields |
 | :--- | :--- | :--- |
 | `maxfps` | caps the maximum framerate at the given value; note that vsync will cap at monitor refresh if enabled | `value` |
+| `assetstats` | shows what the game's assets take in GPU and system memory, how long the map took to load, and the most loading has held up a frame since; also prints how each load spent its time as it ends; not saved | `boolean` |
+| `assetreport` | prints everything `assetstats` knows to the console: memory by what it's for and by when it was loaded, the time each step of the last load took, and the loading and frame times since | - |
 | `vsync` | toggles vertical synchronization (frame pacing to monitor refresh rate) | `boolean` |
 | `screenres` | sets the gameplay render resolution | `x y` |
 | `screenh` | sets the number of vertical pixels onscreen | `value` |
