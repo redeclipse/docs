@@ -132,4 +132,4 @@ See [Linking Entities](Entities.md#linking-entities) for which entity types can 
 | `1`–`9`, `0` + wheel | Adjust attributes 1–10 |
 | `.` | Edit entity attributes directly (`entset`) |
 
-The keys of entity actions can be changed in the [Editor bindings](Interface.md#editor-bindings) Tool panel.
+The keys of entity actions can be changed in the [Editor bindings](Interface.md#editor-bindings) Tool panel. The others (`Backspace`, `1`–`9`, `0` and `.`) are set in the console with `editbind`.

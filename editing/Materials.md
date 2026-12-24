@@ -212,4 +212,4 @@ Values are per [`hurtdamage`](../variables/Editing.md#materials) / [`hurtresidua
 | `Ctrl+M` | Toggle the material volume overlay (legacy `M`) |
 | `KP1`–`KP9` | Apply `air`, `alpha`, `water`, `lava`, `clip`, `noclip`, `aiclip`, `death`, `ladder` directly (`config/setup.cfg`) |
 
-The keys of the material actions can be changed in the [Editor bindings](Interface.md#editor-bindings) Tool panel.
+The keys of the material actions (`F7`, `M`, `Ctrl+M`) can be changed in the [Editor bindings](Interface.md#editor-bindings) Tool panel. The keypad shortcuts (`KP1`–`KP9`) are set in the console with `editbind`.

@@ -25,7 +25,7 @@ Two flat horizontal cloud layers (**Layer 1** uses `cloud*` variables; **Layer 2
 
 ### Cloud layer 1
 
-- **Texture**: pick a cloud layer image.
+- Cloud layer image picker: pick a cloud layer image.
 - **Blend**: layer opacity.
 - **Fade**: edge fade strength.
 - **Render**: **Worldspace** (rendered as part of the map) or **Skybox** (rendered inside the skybox).
@@ -48,7 +48,7 @@ Same controls as [Cloud layer 1](#cloud-layer-1) for the second layer.
 
 ### Cloud box
 
-- **Texture**: pick a cubemap cloud box.
+- Cloud box picker: pick a cubemap cloud box.
 - **Blend**: opacity.
 - **Clip**: vertical cut-off.
 - **Yaw**, **Pitch**, **Roll**: static rotation in degrees.
@@ -166,7 +166,7 @@ Controls the sun disk drawn by the atmosphere (disabled when **Enable** is off):
 - **Refract small**, **Refract medium**, **Refract large**: distortion strength at three frequencies.
 - **Scale X**, **Scale Y**: haze pattern scale.
 - **Scroll X**, **Scroll Y**: haze animation scroll speed.
-- **Texture**: noise image used for distortion.
+- Noise image picker: noise image used for distortion.
 - **Margin**: edge margin.
 
 ## Wind
