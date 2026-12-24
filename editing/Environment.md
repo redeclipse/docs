@@ -207,7 +207,7 @@ Buttons below the list (all offline only except where noted):
 
 Reverb zones referenced by `soundenv` entities.
 
-- **Fade time**: speed at which sound environments fade as the player moves between them (`mapsoundfadespeed`).
+- **Fade time**: fade duration in seconds as the player moves between sound environments, inverted from `mapsoundfadespeed` (`0.001 / mapsoundfadespeed`; default `0.001` = `1.0s`, higher fade time fades more slowly).
 
 List of sound environment definitions:
 

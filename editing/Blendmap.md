@@ -14,7 +14,7 @@ Click the toolbar's **Blendmap paint** button to open the **Blendmap paint** Too
 
 - Left click (or hold and drag): paint with the selected brush onto the aimed surface.
 - `Shift` + wheel: step **Scale** by 0.125 while painting.
-- `Shift` + left click (or **Rotate brush**): turn the brush a quarter turn.
+- `Shift` + left click (or **Rotate brush**): turn the brush a quarter turn. In cursor mode, `Shift` + right click also rotates it; in mouse look, right click rotates it on its own.
 - Press `P` until **Off** (or close the Tool panel when **Turn painting off when this panel closes** is enabled) to stop painting.
 
 ## The Blendmap paint Tool panel
@@ -54,6 +54,6 @@ Click the toolbar's **Blendmap paint** button to open the **Blendmap paint** Too
 | Key | Action |
 | :--- | :--- |
 | `P` | Cycle **Paint mode** |
-| `Shift` + left click | Rotate brush a quarter turn |
+| `Shift` + left click | Rotate brush a quarter turn (also `Shift` + right click in cursor mode, or right click in mouse look) |
 | `Shift` + wheel | Step brush scale by 0.125 |
 | `F8` | Recalculate geometry, normals, cubemaps and blending (legacy `F4`) |

@@ -23,7 +23,7 @@ Expand **Advanced** for stair smoothing and collision surface normal thresholds:
 
 Shown in a table with **Default** and **Alternate** columns for map variants ([`forcemapvariant`](../variables/General.md#maps)):
 
-- **Height**: Z height below which players die (`deathplane` / `deathplanealt`).
+- **Height**: fraction of the world height (`0` to `1` of `worldsize`) below which players die and shots are removed (`deathplane` / `deathplanealt`).
 
 ## Keys
 

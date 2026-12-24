@@ -169,6 +169,7 @@ Two players placing new entities at the same moment can each take the same slot,
 | `Ctrl+Z` | Undo (legacy `Z`) |
 | `Ctrl+Shift+Z` | Redo (legacy `O`) |
 | `Backspace` | Delete the selected entities, else empty the selected cubes |
+| `Delete` | Delete the selected entities |
 | `H` | Heightmap mode |
 | `K` + wheel | Heightmap brush |
 | `Shift+F4` | Shapes Tool panel |

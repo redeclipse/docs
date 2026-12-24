@@ -16,7 +16,7 @@ Below the map preview thumbnail:
 ## Gameplay
 
 - **Number of players**: recommended player count (`numplayers`).
-- **Team auto-swap**: swap teams at half time — **Don't swap**, **Swap on CTF/DAC/BB** or **Swap on all team modes** (`mapbalance`).
+- **Team auto-swap**: swap teams at half time — **Don't swap** (`0`), **Swap on CTF/DAC/BB** (`1`, affinity modes) or **Swap on all team modes** (`2`, modes with team spawns; `3` forces swapping in the console) (`mapbalance`).
 
 ## Map variant
 

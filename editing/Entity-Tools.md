@@ -54,7 +54,7 @@ Mode switches beneath the buttons:
 With a compatible entity selection, a live viewport preview of the active entity (`<type> #<index>`) appears above:
 
 - **Position**: X, Y, Z coordinates (or move offset when **Incremental** is on).
-- The entity type's dedicated editor (all 23 types have one under `config/ui/tool/ents/`: `light`, `lightfx`, `mapmodel`, `envmap`, `particles`, `sound`, `soundenv`, `decal`, `wind`, `rail`, `camera`, `mapui`, `playerstart`, `weapon`, `teleport`, `actor`, `trigger`, `pusher`, `physics`, `worldcol`, `affinity`, `checkpoint` and `route`).
+- The entity type's dedicated editor (all 23 types have one: `light`, `lightfx`, `mapmodel`, `envmap`, `particles`, `sound`, `soundenv`, `decal`, `wind`, `rail`, `camera`, `mapui`, `playerstart`, `weapon`, `teleport`, `actor`, `trigger`, `pusher`, `physics`, `worldcol`, `affinity`, `checkpoint` and `route`).
 - Hold `1`–`9` (or `0` for attribute 10) + wheel to step attributes 1–10 directly, or press `.` to edit via [`entset`](../variables/Editing.md).
 - Common groups shared across types include **Palette** (**Type**, **Id**, **Enforce**), **Variant** (**Map variant** and **FX Level** 1–3; see [Fxlevels](Fxlevels.md)), **Game mode** / **Game mutators** (with **Normal** / **Inverted**), and **Flags**.
 

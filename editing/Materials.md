@@ -8,7 +8,6 @@ Keys here are the default bind preset's. Where the legacy preset differs, it is 
 - `Ctrl+M` (legacy `M`): toggle the material volume overlay ([`showmat`](../variables/Editing.md#materials)). Click **Materials** under the selection box to choose whether **Substances**, **Clips** and **Other** are shown.
 - `F7`: open the **Material volumes** Tool panel in its dock (see [Tool panels](Interface.md#tool-panels)).
 - Console: [`editmat`](../variables/Editing.md#materials) `<type> [filtermat] [filterstyle]`, or the shorthand command for each material below.
-- Keypad shortcuts in `config/setup.cfg`: `KP1` air, `KP2` alpha, `KP3` water, `KP4` lava, `KP5` clip, `KP6` noclip, `KP7` aiclip, `KP8` death, `KP9` ladder.
 
 | Command | Name | Variants | Effect |
 | :--- | :--- | :--- | :--- |
@@ -211,5 +210,6 @@ Values are per [`hurtdamage`](../variables/Editing.md#materials) / [`hurtresidua
 | `F7` | Open or close the Material volumes Tool panel |
 | `M` | Set material volume pie menu (legacy `Ctrl+M`) |
 | `Ctrl+M` | Toggle the material volume overlay (legacy `M`) |
+| `KP1`–`KP9` | Apply `air`, `alpha`, `water`, `lava`, `clip`, `noclip`, `aiclip`, `death`, `ladder` directly (`config/setup.cfg`) |
 
 The keys of the material actions can be changed in the [Editor bindings](Interface.md#editor-bindings) Tool panel.
