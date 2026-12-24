@@ -55,8 +55,8 @@ A push that would bend a cube out of shape is left out, or only the part that ke
 
 Both turn the contents of the selection around the axis of its selected side, and turn and flip the selected entities with them.
 
-- `R` + wheel: rotate the selection a quarter turn per notch ([`rotate`](../variables/Editing.md)). A selection that isn't square is made square first, taking in more cubes on its shorter side.
-- `Ctrl+X`: flip the selection, mirroring it across its selected side ([`flip`](../variables/Editing.md)). Legacy `X`.
+- `R` + wheel: rotate the selection a quarter turn per notch ([`rotate`](../variables/Editing.md)). A selection that isn't square is made square first, taking in more cubes on its shorter side. The toolbar's **Rotate 90°** button and the **Edit** menu do a single quarter turn.
+- `Ctrl+X`: flip the selection, mirroring it across its selected side ([`flip`](../variables/Editing.md)). Legacy `X`. The toolbar's **Flip** button and the **Edit** menu do the same.
 
 ## Copy and paste
 
@@ -87,7 +87,7 @@ An undo step covers every change made to the same selection in a row. Each notch
 
 ## Deleting
 
-- `Backspace`: delete the selected entities, or with none selected, empty the selected cubes.
+- `Backspace`: delete the selected entities, or with none selected, empty the selected cubes. The toolbar's **Delete** button and the **Edit** menu do the same.
 - `Delete`: delete the selected entities.
 
 ## Heightmaps
