@@ -66,7 +66,7 @@ The engine's own settings, and the values it reports.
 | `findimagecolour` | returns the average colour listed for an image, as changed by any commands in front of its name, or -1 if it isn't listed | `image` |
 | `imagecolourline` | prints and copies to the clipboard the `imagecolour` line for an image as it is now, for the `colours.cfg` of its content pack | `file` |
 | `imagecolourcheck` | prints which images of a content pack, or all of them, aren't listed with `imagecolour`, have changed since or are gone, returning how many, or -1 if there are no images there | `[pack]` |
-| `imagecolourwrite` | writes the `colours.cfg` of a content pack, or of each that is out of date, to the colours folder in your home folder, to copy over the pack's own | `[pack]` |
+| `imagecolourwrite` | writes the `colours.cfg` of a content pack, or of each that is out of date, to the colours folder in your home folder, to copy over the pack's own, returning 1 if every image could be listed; maps/ never has one | `[pack]` |
 | `imagecolourwarn` | prints the `imagecolour` line for each image loaded that isn't listed or has changed since | `boolean` |
 
 ## Engine values
