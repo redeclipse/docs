@@ -22,7 +22,7 @@ At the bottom:
 
 ## Operations
 
-- **Grayscale** (`gray`): convert the image to greyscale.
+- **Grayscale** (`grey`): convert the image to greyscale.
 - **Multiply & Add** (`mad`): **Multiply** colour (up to 10) and **Add** colour (-1 to 10).
 - **Colourify** (`colourify`): tint based on luminance with **Colour**.
 - **Colour mask** (`colourmask`): interpolate between **Colour 1** and **Colour 2** using the alpha channel (warns if missing alpha).
