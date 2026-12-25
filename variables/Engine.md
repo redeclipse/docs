@@ -30,6 +30,7 @@ The engine's own settings, and the values it reports.
 | `aniso` | sets level of anisotropic filtering (usually in powers of 2) | `value` |
 | `gscale` | sets engine render scale (percent of native resolution) | `value` |
 | `texreduce` | factor by which to reduce the resolution of level textures by | `value` |
+| `texcompress` | how large a texture must be, in pixels along its longer side, before it is compressed to save video memory; 0 keeps every texture uncompressed, and applies when textures are next loaded | `value` |
 | `maxtexsize` | maximum resolution to which textures can be loaded into the game at | `value` |
 | `envmapsize` | resolution (as a power of 2) for the environment maps on a level | `value` |
 | `softparticles` | toggles smoothing of particle effects and weapon glows | `boolean` |
