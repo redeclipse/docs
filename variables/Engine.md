@@ -65,7 +65,7 @@ The engine's own settings, and the values it reports.
 | `imagecolour` | lists the average colour (0xRRGGBB) of an image, for showing in its place while it loads, with a checksum of its file to tell when it has changed since; alpha is the average, and only given for an image with any transparency; each content pack lists its own in `colours.cfg` | `file colour checksum [alpha]` |
 | `findimagecolour` | returns the average colour listed for an image, as changed by any commands in front of its name, or -1 if it isn't listed | `image` |
 | `imagecolourline` | prints and copies to the clipboard the `imagecolour` line for an image as it is now, for the `colours.cfg` of its content pack | `file` |
-| `imagecolourcheck` | prints which images of a content pack, or all of them, aren't listed with `imagecolour`, have changed since or are gone, returning how many | `[pack]` |
+| `imagecolourcheck` | prints which images of a content pack, or all of them, aren't listed with `imagecolour`, have changed since or are gone, returning how many, or -1 if there are no images there | `[pack]` |
 | `imagecolourwrite` | writes the `colours.cfg` of a content pack, or of each that is out of date, to the colours folder in your home folder, to copy over the pack's own | `[pack]` |
 | `imagecolourwarn` | prints the `imagecolour` line for each image loaded that isn't listed or has changed since | `boolean` |
 
