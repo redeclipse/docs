@@ -37,7 +37,6 @@ At the bottom:
 - **Premultiplied alpha** (`premul`): premultiply RGB by alpha (warns if missing alpha).
 - **Alpha gradient** (`agrad`): alpha fade from **X begin**, **Y begin** to **X end**, **Y end** (0–1).
 - **Blend with** (`blend`): blend with another **Texture** using a **Mask** image.
-- **Use DDS** (`dds`): load a `.dds` version when available.
 - **Force no compression** (`nocompress`): keep the texture uncompressed in memory.
 - **Animation** (`anim`): sprite sheet animation with **Frame delay** (ms), **Horizontal count**, **Vertical count**, **Max frame count**, **Frame skip** and **Animation repeat** (**Forward** or **Ping-pong**).
 - **Make RGBA** (`rgba`): ensure the image has an alpha channel.
