@@ -71,7 +71,7 @@ The five buttons under the selection box switch view modes; each is lit while it
   - **Outline depth test**: outline only the surfaces in view ([`dtoutline`](../variables/Editing.md#edit-view)).
   - **Colour**: the outline's colour ([`outlinecolour`](../variables/Editing.md#edit-view)).
 - **Fullbright**: every surface lit evenly ([`fullbright`](../variables/Editing.md#edit-view)), `B`.
-- **No textures**: blank geometry, textures drawn plain white ([`blankgeom`](../variables/Editing.md#edit-view)).
+- **No textures**: plain geometry, each texture drawn as its average colour ([`blankgeom`](../variables/Editing.md#edit-view)).
 - **Physics layers**: show physics layers ([`showphyslayers`](../variables/Editing.md#materials)), `Ctrl+P`.
 - **Materials**: click for the Material volume overlay popup. `Ctrl+M` (legacy `M`) turns the overlay on and off without it.
   - **Enable overlay**: show material volumes ([`showmat`](../variables/Editing.md#materials)).
