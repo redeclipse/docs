@@ -108,7 +108,7 @@ Select two or more entities and use:
 
 - `L`: **Chain-link entities** (`entlink`) in selection order.
 - `Shift+L`: **Star-link entities** (`entlink 1`) from the active entity to the others.
-- **Link** → **Unlink entities** (`entunlink`): remove links between selected entities.
+- **Link** → **Unlink entities** (`entunlink`): remove every link to and from the selected entities, including those with entities that aren't selected.
 - **Linked** (`selentlinks`): select entities linked to the current selection.
 
 See [Linking Entities](Entities.md#linking-entities) for which entity types can link together and what each link does.
