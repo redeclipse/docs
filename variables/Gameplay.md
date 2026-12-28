@@ -170,6 +170,8 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<ai>aiheadmax` | how far above where its skill puts it an AI's personality can aim, as a fraction of the way from the body's middle at skill 0 to the head at skill 100; blasts wider than the target go for its feet | `value` |
 | `<ai>aiheadmin` | how far below where its skill puts it an AI's personality can aim, as a fraction of the way from the body's middle at skill 0 to the head at skill 100; blasts wider than the target go for its feet | `value` |
 | `<ai>aihearrange` | how far away a skill 100 AI turns to enemy gunfire and movement it hears, half this at skill 0 | `distance` |
+| `<ai>aijudgefast` | how long a skill 100 AI takes to realise its weapon doesn't reach an enemy in sight, firing it anyway until then | `milliseconds` |
+| `<ai>aijudgeslow` | how long a skill 0 AI takes to realise its weapon doesn't reach an enemy in sight, firing it anyway until then | `milliseconds` |
 | `<ai>aileadbiasmax` | how much more than it should a skill 0 AI's personality can lead its shots, as a fraction of the right lead, down to aierrorfloor of this at skill 100 and none at 101 | `value` |
 | `<ai>aileadbiasmin` | how much less than it should a skill 0 AI's personality can lead its shots, as a fraction of the right lead, down to aierrorfloor of this at skill 100 and none at 101 | `value` |
 | `<ai>aileadfast` | how long a skill 100 AI takes to judge how an enemy is moving when leading its shots | `milliseconds` |
