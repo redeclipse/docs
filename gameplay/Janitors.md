@@ -12,7 +12,6 @@ Destroy it and it drops the prize for you, which is one of these:
 - [Shock Mine](Weapon-Mine.md)
 - [Rocket Launcher](Weapon-Rocket.md)
 - [Heavy Minigun](Weapon-Minigun.md)
-- [Jet Chainsaw](Weapon-Jetsaw.md)
 - [Eclipse Rod](Weapon-Eclipse.md)
 
 Grenades and mines turn up twice as often as each of the others.
@@ -26,4 +25,4 @@ After 100 pieces a janitor is full. It's bigger again, slower still, smokes and 
 Each hit with the [Electro Zapper](Weapon-Zapper.md) has a small chance (1 in 100) to hack a janitor. It then follows and protects you, and fights even without a prize, but never attacks you or your team.
 
 ## Server settings
-Servers can change how many janitors there are, how much they collect, what they give and how they move. See the `janitor` variables in [Modes](../variables/Modes.md).
+Servers can change how many janitors there are, how much they collect, what they give and how they move. See the `janitor` variables in [Modes](../variables/Modes.md). A janitor never gives a weapon that is disabled or not allowed in the current mode, and picks a random one instead.
