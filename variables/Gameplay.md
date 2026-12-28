@@ -172,6 +172,9 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<ai>aihearrange` | how far away a skill 100 AI turns to enemy gunfire and movement it hears, half this at skill 0 | `distance` |
 | `<ai>aijudgefast` | how long a skill 100 AI takes to realise its weapon doesn't reach an enemy in sight, firing it anyway until then | `milliseconds` |
 | `<ai>aijudgeslow` | how long a skill 0 AI takes to realise its weapon doesn't reach an enemy in sight, firing it anyway until then | `milliseconds` |
+| `<ai>aikick` | how likely an AI touching an enemy is to think of hopping up to kick them, more so when bold or its weapon is no use there and less the less skilled, 0 = only kick when already in the air | `value` |
+| `<ai>aikickfast` | the shortest time between a skill 100 AI's kicks | `milliseconds` |
+| `<ai>aikickslow` | the shortest time between a skill 0 AI's kicks | `milliseconds` |
 | `<ai>aileadbiasmax` | how much more than it should a skill 0 AI's personality can lead its shots, as a fraction of the right lead, down to aierrorfloor of this at skill 100 and none at 101 | `value` |
 | `<ai>aileadbiasmin` | how much less than it should a skill 0 AI's personality can lead its shots, as a fraction of the right lead, down to aierrorfloor of this at skill 100 and none at 101 | `value` |
 | `<ai>aileadfast` | how long a skill 100 AI takes to judge how an enemy is moving when leading its shots | `milliseconds` |
