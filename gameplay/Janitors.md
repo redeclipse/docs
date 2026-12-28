@@ -17,7 +17,7 @@ Destroy it and it drops the prize for you, which is one of these:
 
 Grenades and mines turn up twice as often as each of the others.
 
-A janitor has 250 health, a quarter of a player's, and never regenerates it, so any damage you do lasts. One with a prize shoots back at whoever attacks it with an [Electro Zapper](Weapon-Zapper.md), at a quarter of the usual damage. One without a prize doesn't fight back, and drops nothing but the junk it was carrying.
+A janitor has 25 health, a quarter of a player's, and never regenerates it, so any damage you do lasts. One with a prize shoots back at whoever attacks it with an [Electro Zapper](Weapon-Zapper.md), at a quarter of the usual damage. One without a prize doesn't fight back, and drops nothing but the junk it was carrying.
 
 ## Full janitors
 After 100 pieces a janitor is full. It's bigger again, slower still, smokes and strains, and stops collecting. It flies back to where it first appeared and empties itself there, and its prize is lost. If it can't get there, it eventually empties itself where it is. Destroy it before then and you still get the prize.
