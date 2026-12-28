@@ -114,6 +114,7 @@ Additional mutators which can only be enabled in specific game modes.
 #### Guides
 - [Weapons Guide](Weapons-Guide.md) - The weapons, their loadouts and how each one plays.
 - [Parkour Guide](Parkour-Guide.md) - The impulse system, and the moves you can chain together.
+- [Janitors](Janitors.md) - The machines that clean up the map, and how to get a prize from one.
 - [Scoring System](Scoring-System.md) - How points are gained and lost, and the bonuses for streaks and sprees.
 - [Status Effects](Status-Effects.md) - Buffs, and the shock, burn, bleed and corrode ailments.
 

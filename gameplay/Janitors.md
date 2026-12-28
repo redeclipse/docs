@@ -1,0 +1,29 @@
+Janitors are flying machines that clean up the map. They belong to no team and leave you alone unless you attack one that has a prize, or cross one that another player has hacked. A match has about one for every three players, up to eight.
+
+## Collecting junk
+A janitor sucks up the junk that a fight leaves on the floor within about 8 metres: gibs, debris, empty shell casings, lost vanities and dropped items. While it's sucking something up you hear its suction and see the dust whirl into it.
+
+## Prizes
+After 50 pieces of junk, a janitor has found a prize. You can tell by its glow and its alarm, and because it's bigger, wobbles, sputters and throws out scraps. The load also makes it fly at half its usual speed. It carries on collecting, so you have some time to get to it.
+
+Destroy it and it drops the prize for you, which is one of these:
+
+- [Frag Grenade](Weapon-Grenade.md)
+- [Shock Mine](Weapon-Mine.md)
+- [Rocket Launcher](Weapon-Rocket.md)
+- [Heavy Minigun](Weapon-Minigun.md)
+- [Jet Chainsaw](Weapon-Jetsaw.md)
+- [Eclipse Rod](Weapon-Eclipse.md)
+
+Grenades and mines turn up twice as often as each of the others.
+
+A janitor has 250 health, a quarter of a player's, and never regenerates it, so any damage you do lasts. One with a prize shoots back at whoever attacks it with an [Electro Zapper](Weapon-Zapper.md), at a quarter of the usual damage. One without a prize doesn't fight back, and drops nothing but the junk it was carrying.
+
+## Full janitors
+After 100 pieces a janitor is full. It's bigger again, slower still, smokes and strains, and stops collecting. It flies back to where it first appeared and empties itself there, and its prize is lost. If it gets stuck on the way, it empties itself where it is. Destroy it before then and you still get the prize.
+
+## Hacking
+Each hit with the [Electro Zapper](Weapon-Zapper.md) has a small chance (1 in 100) to hack a janitor. It then follows and protects you, and fights even without a prize, but never attacks you or your team.
+
+## Server settings
+Servers can change how many janitors there are, how much they collect, what they give and how they move. See the `janitor` variables in [Modes](../variables/Modes.md).
