@@ -132,7 +132,7 @@ Settings for each mode, and the aliases that pick a mode and its mutators.
 | `janitorghost` | janitors are ghosts until their prize is ready | `bool` |
 | `janitorready` | pieces of junk a janitor must collect before it has a prize | `value` |
 | `janitorcollect` | pieces of junk a janitor collects before it is full and goes home to empty itself, losing any prize;<br>0 = never | `value` |
-| `janitorfulltime` | time after which a full janitor that isn't home yet empties itself where it is;<br>0 = never | `milliseconds` |
+| `janitorfulltime` | time after which a full janitor that is stuck on its way home empties itself where it is;<br>0 = never | `milliseconds` |
 | `janitorfullspeed` | movement speed multiplier for a full janitor, in place of janitorspeedprize | `value` |
 | `janitorprizescale` | size multiplier for a janitor with a prize | `value` |
 | `janitorfullscale` | size multiplier for a full janitor | `value` |
