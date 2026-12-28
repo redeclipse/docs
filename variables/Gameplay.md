@@ -203,6 +203,7 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<ai>aireleasefast` | how long a skill 100 AI keeps firing a weapon with less than aidisciplinedelay between shots once it is no longer on its target | `milliseconds` |
 | `<ai>aireleaseslow` | how long a skill 0 AI keeps firing a weapon with less than aidisciplinedelay between shots once it is no longer on its target | `milliseconds` |
 | `<ai>airetreathealth` | health, as a fraction of the most, below which a skill 100 AI losing a fight decides whether to retreat to cover or stand its ground, less at lower skill | `value` |
+| `<ai>airevenge` | how desperate an AI is for revenge on an enemy dominating it; one short of skill or composure charges in, stands its ground and fires wildly, while a skilled and composed one searches for them longer and aims with more care, 0 = no more than for anyone else | `value` |
 | `<ai>aiscavengemax` | the most an AI's personality goes out of its way for weapons, dividing the aigoal weights for them | `value` |
 | `<ai>aiscavengemin` | the least an AI's personality goes out of its way for weapons, dividing the aigoal weights for them | `value` |
 | `<ai>aiseefast` | how far behind an enemy's real movement a skill 100 AI sees it, none at 101 | `milliseconds` |
