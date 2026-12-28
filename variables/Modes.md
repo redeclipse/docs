@@ -130,8 +130,12 @@ Settings for each mode, and the aliases that pick a mode and its mutators.
 | `janitorlimit` | maximum number of janitors | `value` |
 | `janitorprize` | prize janitors give;<br>-1 = random, 0 = none, 1 = grenade, 2 = mine, 3 = rocket, 4 = minigun, 5 = jetsaw, 6 = eclipse | `value` |
 | `janitorghost` | janitors are ghosts until their prize is ready | `bool` |
-| `janitorready` | amount of junk a janitor must collect before it has a prize | `value` |
-| `janitorcollect` | amount of junk a janitor collects before dumping it | `value` |
+| `janitorready` | pieces of junk a janitor must collect before it has a prize | `value` |
+| `janitorcollect` | pieces of junk a janitor collects before it is full and goes home to empty itself, losing any prize;<br>0 = never | `value` |
+| `janitorfulltime` | time after which a full janitor that isn't home yet empties itself where it is;<br>0 = never | `milliseconds` |
+| `janitorfullspeed` | movement speed multiplier for a full janitor, in place of janitorspeedprize | `value` |
+| `janitorprizescale` | size multiplier for a janitor with a prize | `value` |
+| `janitorfullscale` | size multiplier for a full janitor | `value` |
 | `janitorbalance` | number of janitors is the current balance times this | `value` |
 | `janitorjunktime` | fraction of their lifetime after which shell casings and vanities become junk | `value` |
 | `janitorjunkitems` | fraction of their lifetime after which dropped items become junk | `value` |
