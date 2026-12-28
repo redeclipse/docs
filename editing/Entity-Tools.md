@@ -111,6 +111,8 @@ Select two or more entities and use:
 - **Link** → **Unlink entities** (`entunlink`): remove every link to and from the selected entities, including those with entities that aren't selected.
 - **Linked** (`selentlinks`): select entities linked to the current selection.
 
+Linking and unlinking can be undone, and undoing a delete brings back the links the entities had, both to and from them. A link to an entity that has since been deleted isn't restored.
+
 See [Linking Entities](Entities.md#linking-entities) for which entity types can link together and what each link does.
 
 ## Keys
