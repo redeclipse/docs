@@ -1,4 +1,4 @@
-In most games, all players are equipped with a pistol and two loadout weapons that can be chosen in the Player Setup menu. Furthermore, explosive items (grenades and mines) and super weapons (Rocket Launcher, Heavy Minigun, Jet Chainsaw, and Eclipse Rod) can be collected on the map to bolster your arsenal, while the Claw Attack replaces standard loadouts in mutators such as Instagib and Kaboom.
+In most games, all players are equipped with a pistol and two loadout weapons that can be chosen in the Player Setup menu. Furthermore, explosive items (grenades and mines) and super weapons (Rocket Launcher, Heavy Minigun, Jet Chainsaw, and Eclipse Rod) can be collected on the map to bolster your arsenal, while the Claw Attack replaces standard loadouts in mutators such as Instagib and Kaboom. There are no super weapons in Duel and Survivor.
 
 Click on one of these weapons to read more about them in detail, or continue onwards for more general information:
 
