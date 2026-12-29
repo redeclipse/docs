@@ -430,7 +430,7 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `aienemymemoryskill` | how much longer than aienemymemory for each point of a bot's skill | `milliseconds` |
 | `aipursuememory` | how long a bot pursuing an enemy keeps after them once they're out of sight, before aipursuememoryskill | `milliseconds` |
 | `aipursuememoryskill` | how much longer than aipursuememory for each point of a bot's skill | `milliseconds` |
-| `aienemyswitch` | how long a bot takes to consider a new enemy, for each point of skill short of 111 | `milliseconds` |
+| `aienemyswitch` | how long after choosing an enemy a bot still looks for a better one, for each point of skill short of 111 | `milliseconds` |
 | `aiitemgoalslow` | wait between a bot's goals to fetch an item at skill 0 | `milliseconds` |
 | `aiitemgoalfast` | wait between a bot's goals to fetch an item at skill 100 | `milliseconds` |
 | `ailookpaintime` | how recently a bot must be hit to look round for who did it | `milliseconds` |

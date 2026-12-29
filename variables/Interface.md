@@ -191,7 +191,7 @@ Menus, the HUD and the field of view.
 | `gibrelativity` | determines the factor by which player velocity is transfered to giblets (body parts) upon death | `value` |
 | `gibliquidcoast` | determines the speed at which giblets (body parts) can coast through liquids | `value` |
 | `playerjoltvel` | launch speed that peaks at a full jolt, in units of the spring's angular frequency | `value` |
-| `lightningstep` | length of each segment of a lightning bolt | `distance` |
+| `lightningstep` | length of each segment of a lightning bolt, which has at most 64 | `distance` |
 | `damagedivisor` | damage and health values are displayed divided by this value | `value` |
 | `damageinteger` | determines if health and damage values are displayed as integers;<br>0 = display as floats, 1 = display rounded to next integer | `value` |
 | `hudsize` | sets the size of the entire hud as a whole, this includes both consoles, menus, inventory, etc | `value` |
@@ -271,7 +271,7 @@ SpecTV's director weighs who to watch and which Shot to cut to with these. They 
 | `spectvaimleadmax` | the furthest ahead of a Subject SpecTV aims | `distance` |
 | `spectvinterestmultitime` | how soon after the last a kill counts towards spectvinterestmultikill | `milliseconds` |
 | `spectvinterestengagedist` | how near an enemy counts for spectvinterestengaged | `distance` |
-| `spectvinteresttopspeed` | the speed that earns spectvinterestspeed in full | `value` |
+| `spectvinteresttopspeed` | the speed that earns spectvinterestspeed in full, half of which counts an Objective as moving | `value` |
 | `spectvinterestconvergemax` | the most players counted for spectvinterestconverge | `value` |
 | `spectvinterestconvergedist` | how near a loose Objective players must be to count for spectvinterestconverge | `distance` |
 | `spectvsubjectfoetime` | a player traded damage with this recently is the Subject's opponent | `milliseconds` |
