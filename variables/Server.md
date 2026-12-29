@@ -140,6 +140,27 @@ Running a server: its settings, the privileges needed for each action, moderatio
 | `botoverridelock` | determines who may override bots aiming at them on another team;<br>0 = off, 1 = player, 2 = supporter, 3 = moderator, 4 = administrator, 5 = developer, 6 = founder, 7 = nobody | `value` |
 | `botoverrideffalock` | determines who may command bots in free-for-all games;<br>0 = off, 1 = player, 2 = supporter, 3 = moderator, 4 = administrator, 5 = developer, 6 = founder, 7 = nobody | `value` |
 
+## Master settings
+
+| Variable / Command | Description | Arguments / Fields |
+| :--- | :--- | :--- |
+| `masterpollmisses` | polls in a row a server can leave unanswered before its polled status is dropped | `value` |
+| `masterfileprunedays` | how far back past masterfilebackups old dated copies are looked for to remove | `days` |
+| `accountlinktime` | how long linking an account to Steam or Discord can take | `seconds` |
+| `mailmaxqueue` | the most mail waiting to be sent, past which more is refused | `value` |
+| `mailretrymax` | the longest wait between tries to send mail | `seconds` |
+| `masterqueuetime` | how long an entry in the Matchmaking queue lasts from joining | `seconds` |
+| `masterhistorydefaultdays` | days of player history sent when a request doesn't say how many | `days` |
+| `masternoticekeep` | Admin notices kept for administrators who were away | `value` |
+| `mastershieldeventkeep` | Peer events kept for administrators to look back over | `value` |
+| `mastersigninchaltime` | how long a sign-in's challenge lasts | `milliseconds` |
+| `mastersigninexchangetime` | how long a server has to answer the master about a sign-in | `milliseconds` |
+| `masterclienttime` | how long a connection to the master that isn't a server's can stay idle | `milliseconds` |
+| `masterservertime` | how long a server stays listed without registering again; servers register every masterinterval, 5 minutes by default | `milliseconds` |
+| `masterauthtime` | how long an authentication challenge lasts | `milliseconds` |
+| `accountdisplaywait` | how long before the owner of an account can change its display name again | `seconds` |
+| `masterfilesavedelay` | the least time between saves of the master's files as they change | `milliseconds` |
+
 ## IRC
 
 IRC connections are plain text unless `irctls` is turned on for them. Without TLS, the server password (`ircpass` or the passkey given to `ircaddrelay`), `ircauth`, `ircauthcommand` and channel passkeys can be read by anyone on the path to the IRC server, and the console warns of it on each connection, so turn TLS on wherever the server offers it.

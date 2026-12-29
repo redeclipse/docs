@@ -893,7 +893,7 @@ Every entry belongs to an **account**, and queuing needs one: there is one entry
 
 So a player who joins without signing in to the server isn't seen there. The game signs in by itself once its auth.cfg holds the account's key.
 
-Every entry lasts **60 minutes** from when it last joined or was renewed, wherever from, whether or not any socket stays open. A renewal adds 30 minutes, up to 90 from now. An entry also ends when its account is deleted.
+Every entry lasts **60 minutes** (the master's `masterqueuetime`) from when it last joined or was renewed, wherever from, whether or not any socket stays open. A renewal adds 30 minutes, up to 90 from now. An entry also ends when its account is deleted.
 
 #### GET /api/v1/queue
 
@@ -1018,7 +1018,7 @@ These are below `/api/v1/signin`, so they take a [remembered sign-in](#remembere
 | Route | Does |
 |---|---|
 | `GET /api/v1/signin/account` | `{"handle", "flags", "email", "steamid", "discord", "displayname"}`, and `newemail` while a change waits |
-| `PATCH /api/v1/signin/account` | `{"displayname": "<name>"}` sets the display name, once an hour (429 sooner). `""` clears it |
+| `PATCH /api/v1/signin/account` | `{"displayname": "<name>"}` sets the display name, once an hour (429 sooner), or as often as the master's `accountdisplaywait` allows. `""` clears it |
 | `POST /api/v1/signin/account/email` | `{"email": "<address>"}` answers 202 whether or not `<address>` already has an account: when free, it mails `<address>` a link to `/account/email#<token>`; when already taken, it notifies `<address>` privately instead; either way, the old address is told with a link to `/account/email-cancel#<token>` that stops it |
 | `DELETE /api/v1/signin/account` | `{"confirm": "<handle>"}` deletes the account and drops its pending links and server-account invitations (204). Its handle is then free to register again. Accounts at moderator and above are removed by an administrator instead (403) |
 
