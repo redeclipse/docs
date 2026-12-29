@@ -220,8 +220,17 @@ Add `alt` to the end of these for the alternate map variant (`mapvariant 2`). An
 | `spincloudsroll[alt]` | sets the x axis rotation speed of the cloudbox, in degrees per second | `value` |
 | `spinenvlayer[alt]` | sets the rotation speed of the env layer, in degrees per second | `value` |
 | `ambientscale[alt]` | sets the brightness factor for the ambient colour | `value` |
+| `skylightscale[alt]` | sets the brightness factor for the skylight colour | `value` |
+| `csmnearplane[alt]` | distance from the camera at which the sun starts casting shadows | `distance` |
+| `csmfarplane[alt]` | distance from the camera up to which the sun casts shadows; higher reaches further but makes shadows coarser | `distance` |
+| `alphashadow` | which lights cast coloured shadows through transparent geometry:<br>0 = none<br>1 = the sun, and lights set to cast them<br>2 = all lights | `value` |
+| `alphashadowscale[alt]` | how strongly transparent geometry colours the shadows it casts | `value` |
+| `volcolour[alt]` | sets the colour of volumetric lights | `colour` |
+| `volscale[alt]` | sets the brightness of volumetric lights, 0 = none | `value` |
 | `gidist[alt]` | sets the global illumination distance for the map | `value` |
 | `giscale[alt]` | sets the global illumination scale for the map | `value` |
+| `rhnearplane[alt]` | distance from the camera at which global illumination starts | `distance` |
+| `rhfarplane[alt]` | distance from the camera up to which global illumination is worked out; higher reaches further but makes it coarser | `distance` |
 | `aodark[alt]` | sets the darkness of ambient obscurance (corner darkening)<br>for the map | `value` |
 | `aomin[alt]` | sets the floor for ambient obscurance darkness (1 = no AO) | `value` |
 | `aoradius[alt]` | sets the radius for ambient obscurance disk area | `value` |

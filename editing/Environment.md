@@ -127,7 +127,20 @@ Controls the sun disk drawn by the atmosphere (disabled when **Enable** is off):
 ### Ambient
 
 - **Skylight**: sky lighting colour for global illumination and ambient shading.
+- **Skylight scale**: brightness of the skylight colour (`skylightscale`).
 - **Ambient**: base ambient light colour.
+- **Ambient scale**: brightness of the ambient colour (`ambientscale`).
+
+### Shadows
+
+- **Near distance**, **Far distance**: distances from the camera between which the sun casts shadows (`csmnearplane`, `csmfarplane`). A higher far distance reaches further but makes shadows coarser.
+- **Colour strength**: how strongly transparent geometry colours the shadows it casts (`alphashadowscale`).
+- **Coloured**: which lights cast coloured shadows through transparent geometry: **Off**, **Sun** (and lights set to cast them) or **All lights** (`alphashadow`, shared across map variants).
+
+### Volumetric lights
+
+- **Colour**: tint of volumetric lights (`volcolour`).
+- **Scale**: brightness of volumetric lights, `0` for none (`volscale`).
 
 ### HDR
 
@@ -147,6 +160,7 @@ Controls the sun disk drawn by the atmosphere (disabled when **Enable** is off):
 - **Scale**: overall GI bounce brightness multiplier.
 - **Skylight**: skylight illumination strength inside GI.
 - **Distance**: bounce distance.
+- **Near range**, **Far range**: distances from the camera between which global illumination is worked out (`rhnearplane`, `rhfarplane`). A higher far range reaches further but makes it coarser.
 
 ### Ambient occlusion
 
