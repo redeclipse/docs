@@ -52,7 +52,8 @@ Many environment, material and deathplane variables have a matching `alt` varian
 Expand **Advanced** for:
 
 - **Normal smoothing**: **Angle** (`lerpangle`), **Subdivision** (`lerpsubdiv`) and **Min. grid** (`lerpsubdivsize`).
-- **Other**: **Water LOD** (`waterlod`), **Max. grid merge size** (`maxmerge`), **Sky texture on geometry** (**Transparent** or **Sky**, `skytexture`) and **Sky-textured geometry shadow** (`skyshadow`).
+- **Environment maps**: **Radius** of `envmap` entities that don't set their own (`envmapradius`) and **Shape** of the area each covers, **Sphere** or **Box** (`envmapbb`).
+- **Other**: **Water LOD** (`waterlod`), **Max. grid merge size** (`maxmerge`), **Min. face clip size** (smallest cube whose faces are cut away where other cubes cover them, `minface`), **View distance scale** (how far can be seen as a multiple of the size of the map, `farplanescale`), **Sky texture on geometry** (**Transparent** or **Sky**, `skytexture`) and **Sky-textured geometry shadow** (`skyshadow`), the last two with an **(Alternate)** control for that map variant.
 
 ## Map actions
 

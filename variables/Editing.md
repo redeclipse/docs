@@ -77,6 +77,8 @@ Editing maps: entities, the map's settings, its lighting and sky, textures and m
 | `lerpsubdiv` | number of sampling points for linear interpolation,<br>as a power of two | `value` |
 | `lerpsubdivsize` | minimum grid power the linear interpolation will divide | `value` |
 | `maxmerge` | maximum gridpower the remipper can use to simplify geometry | `value` |
+| `minface` | smallest cube, as a grid power, whose faces are cut away where other cubes cover them, 0 = none are | `value` |
+| `farplanescale` | how far can be seen, as a multiple of the size of the map | `value` |
 | `entitysurf` | toggles movement of camera with movement of selected entities | `boolean` |
 | `selectionsurf` | toggles movement of camera with the movement of selection face | `boolean` |
 | `allfaces` | toggles texturing of all six faces of geometry cubes (1)<br>or just the selected face (0) | `boolean` |
@@ -173,6 +175,8 @@ Add `alt` to the end of these for the alternate map variant (`mapvariant 2`). An
 | :--- | :--- | :--- |
 | `envlayer[alt]` | sets the level's env layer to the specified file | `path` |
 | `skycolour[alt]` | changes the colour of the skybox | `hexcolour` |
+| `skytexture[alt]` | draws the sky texture on geometry instead of leaving it transparent | `boolean` |
+| `skyshadow[alt]` | toggles whether sky-textured geometry casts shadows | `boolean` |
 | `skyoverbrightmin[alt]` | brightness of the parts of the skybox darker than skyoverbrightthreshold | `value` |
 | `skyoverbrightthreshold[alt]` | how bright a part of the skybox must be, 0 to 1, before it is brightened towards skyoverbright | `value` |
 | `skybox[alt]` | loads a set of 6 images into the level's skybox associated by name from the specified basepath;<br>e.g. "skyboxes/gradient" will load gradient_{up,dn,lf,rt,bk,ft}.{png,jpg} | `basepath` |
