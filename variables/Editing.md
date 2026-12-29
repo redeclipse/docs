@@ -245,6 +245,10 @@ Add `alt` to the end of these for the alternate map variant (`mapvariant 2`). An
 | `windyaw[alt]` | sets yaw angle (horizontal orientation) of the global wind | `angle` |
 | `windspeed[alt]` | sets the strength of the global wind | `value` |
 | `windinterval[alt]` | sets the period interval of the global wind | `milliseconds` |
+| `windimpulsedecay[alt]` | how many times its length an impulse of wind, such as an explosion's, takes to die away | `value` |
+| `winddynentscale[alt]` | how much moving players and objects stir the wind | `value` |
+| `windattenscale[alt]` | how quickly a wind emitter's wind weakens with distance | `value` |
+| `windspeedmax[alt]` | the fastest a wind emitter or moving object can blow | `value` |
 | `windanimdistbias` | adds to windanimdist on this map, so wind animations are drawn further away | `value` |
 
 ## Edit view
