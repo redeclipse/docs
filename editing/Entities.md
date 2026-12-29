@@ -91,7 +91,7 @@ A map model, i.e. a polygon mesh rendered as md3/md5/obj/iqm which you collide a
 
 Two attributes set the timing of a mapmodel linked to a [trigger](#trigger), such as a door, in milliseconds, where `-1` is none:
 
-- `duration`: how long it takes to open or close, where `0` uses the trigger's `duration`, or the map's `triggerduration` if that isn't set either.
+- `duration`: how long it takes to open or close, where `0` uses the trigger's `duration`, or the map's `triggerduration` if that isn't set either. Its animation speeds up or slows down to fit, unless a [rail](#rail) sets one.
 - `wait`: how long after it starts to open or close before its collision goes or comes back, where `0` uses the map's `triggerwait`. Give a slow door a longer `wait`, or players can walk through it while it still looks shut.
 
 ## Map UI
