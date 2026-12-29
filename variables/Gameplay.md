@@ -424,6 +424,72 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `aifleeradius` | live explosives with a smaller blast than this are not worth bots running from | `distance` |
 | `aitimeout` | how long a stuck bot, blocked or making no progress towards its next waypoint, waits before each harder step to get unstuck, from finding another way to, in the end, killing itself to respawn; each step waits this much longer than the last | `milliseconds` |
 | `aihunttime` | how long bots chase or escort in objective modes before re-evaluating | `milliseconds` |
+| `aistresspaintime` | how long being hit adds to a bot's stress | `milliseconds` |
+| `aistresspain` | how much stress being hit adds to a bot | `value` |
+| `aienemymemory` | how long a bot sticks with an enemy that has gone out of sight, before aienemymemoryskill | `milliseconds` |
+| `aienemymemoryskill` | how much longer than aienemymemory for each point of a bot's skill | `milliseconds` |
+| `aipursuememory` | how long a bot pursuing an enemy keeps after them once they're out of sight, before aipursuememoryskill | `milliseconds` |
+| `aipursuememoryskill` | how much longer than aipursuememory for each point of a bot's skill | `milliseconds` |
+| `aienemyswitch` | how long a bot takes to consider a new enemy, for each point of skill short of 111 | `milliseconds` |
+| `aiitemgoalslow` | wait between a bot's goals to fetch an item at skill 0 | `milliseconds` |
+| `aiitemgoalfast` | wait between a bot's goals to fetch an item at skill 100 | `milliseconds` |
+| `ailookpaintime` | how recently a bot must be hit to look round for who did it | `milliseconds` |
+| `ailookshottime` | how recent an enemy's shot must be for a bot to turn towards it | `milliseconds` |
+| `aikickunskilled` | the share of the usual chance to kick an actor has at skill 0 | `value` |
+| `aithrowfighting` | how recently an enemy must be seen for a bot to count as fighting when it thinks of throwing a grenade or mine | `milliseconds` |
+| `aithrowmemory` | how long after losing sight of an enemy a bot still throws a grenade to where they were | `milliseconds` |
+| `aithrowpress` | how long a bot holds a throw before giving up | `milliseconds` |
+| `aitoolpress` | how long a bot holds the attack of a weapon used as a tool before giving up | `milliseconds` |
+| `aiwatercheck` | how often a burning bot looks for water | `milliseconds` |
+| `aibackupcheck` | how often a bot looks for team mates to back up, plus up to as long again | `milliseconds` |
+| `aibackupbusy` | how recently seeing an enemy keeps a bot from backing up others | `milliseconds` |
+| `aibackupmemory` | how recently a team mate must have fought to be backed up | `milliseconds` |
+| `aiidleturn` | how often a bot with nowhere to go turns | `milliseconds` |
+| `aiswitchdelay` | how long a bot waits to change to a better weapon at skill 0 | `milliseconds` |
+| `aiswitchdelayskill` | how much sooner than aiswitchdelay for each point of a bot's skill | `milliseconds` |
+| `aitopupchance` | percent chance a bot at skill 0 reloads after a fight, rising by half a percent for each point of skill | `value` |
+| `dropkickchancemin` | percent chance of dropkicking at each check at skill 0 | `value` |
+| `dropkickchancemax` | percent chance of dropkicking at each check at skill 100 | `value` |
+| `aigoalroutes` | how many of a bot's best goals it weighs by their routes | `value` |
+| `aigoalfails` | how many goals it can't find a way to a bot tries before it settles for what it has, so a pile of them can't stall a frame | `value` |
+| `ailostlooks` | how many of the closest waypoints a bot off the waypoints looks for | `value` |
+| `aithrowwait` | how long a bot keeps trying to get a planned grenade or mine into its hand and thrown before giving up | `milliseconds` |
+| `aicoverretry` | how long a bot that found no cover waits before looking again | `milliseconds` |
+| `aisteertime` | how long a bot keeps the point it steers for before checking the way again, while heading for the same waypoint | `milliseconds` |
+| `aisettletime` | how long an actor waits beside someone standing where it was headed before taking itself to have arrived | `milliseconds` |
+| `aiitemstart` | how long after play starts bots take every weapon to be waiting, as players know they all spawn then | `milliseconds` |
+| `aidashreach` | about how far a dash or a running jump carries an actor before it's running again, which is how far ahead it checks the floor before one | `distance` |
+| `ailandstep` | how far apart the spots are along a dash, step or shortcut that an actor checks the floor under | `distance` |
+| `ailanddrop` | the furthest drop onto safe floor an actor will dash, jump or step off | `distance` |
+| `aitoolcheck` | how often a bot looks for a purpose to use a weapon as a tool for | `milliseconds` |
+| `aitoolwait` | how long a bot keeps trying to bring a weapon as a tool to bear before giving up | `milliseconds` |
+| `aishovereach` | about how far a tool's push carries someone, which is how far a bot checks the floor behind them | `distance` |
+| `aidousewall` | how close a wall must be for a bot in the air to bounce a tool off it back at itself | `distance` |
+| `aiclosecheck` | how often a bot holding a weapon as a tool tries again to close in on an enemy past its reach | `milliseconds` |
+| `aiclearahead` | how many seconds of flight away a bot watches an incoming projectile it could clear | `seconds` |
+| `aistickysafe` | how many times the radius of its blast, or the shot's, a stuck explosive must be from the bot's side before the bot sets it off | `value` |
+| `aiwatertries` | how many of the nearest deep enough waypoints a burning bot weighs by their routes | `value` |
+| `aikicktime` | how long after hopping up an actor keeps trying to land the kick | `milliseconds` |
+| `aikickpress` | how long an actor holds jump for the hop before a kick if it doesn't leave the floor sooner | `milliseconds` |
+| `aiclimbup` | how far up an actor looks to climb a ladder | `degrees` |
+| `aiclimbhold` | how far up an actor looks to hold on to a ladder while climbing down or getting off, clear of level so an overshoot doesn't let go | `degrees` |
+| `aiclimbaim` | how far up an enemy must be for an actor on a ladder to aim at them | `degrees` |
+| `aidriftangle` | how far its keys may move an actor off its way before it checks the floor along where they take it | `degrees` |
+| `dropkickair` | least time a dropkick is in the air before it can come down | `milliseconds` |
+| `dropkickangle` | how far off its aim an enemy can be for an actor to dropkick, or for a dropkick to be coming their way | `degrees` |
+| `dropkickcheck` | how often an actor in reach thinks about dropkicking | `milliseconds` |
+| `dropkickmax` | a dropkick still in the air after this long is over | `milliseconds` |
+| `dropkickstuck` | an actor with no room to get up after a dropkick for this long is lost | `milliseconds` |
+| `dropkickturn` | degrees a second an actor turns while it winds up a dropkick | `value` |
+| `aisightfloor` | least distance fog can cut a bot's sight to | `distance` |
+| `aisweepmax` | most degrees a second a target crossing the view adds to how far off a correction of a bot's aim lands | `value` |
+| `aisweepsettle` | the share of aisweepmax gone once the target has kept its course for aisweeptime | `value` |
+| `aisweeptime` | how long a target must keep its course for a bot to settle on it, see aisweepsettle | `milliseconds` |
+| `aiseengap` | how long out of sight before what a bot saw of an enemy no longer counts | `milliseconds` |
+| `aiavoiddelay` | how often the list of things bots steer clear of is rebuilt | `milliseconds` |
+| `aileadmax` | most seconds of flight a bot leads a target by, so a slow shot doesn't send its aim far off | `seconds` |
+| `aileadsolve` | passes a bot makes at solving where a moving target and its shot meet | `value` |
+| `aileadmove` | speed below which a target counts as standing still when a bot judges its lead | `value` |
 | `aigoalweapon` | how far away bots without a loadout weapon with ammo treat one they want, as a multiplier of its distance | `value` |
 | `aigoalrestock` | how far away armed bots treat a loadout weapon they want back, as a multiplier of its distance | `value` |
 | `aigoaltrident` | multiplier of how far away bots treat the trident they threw, against other weapons they want | `value` |
