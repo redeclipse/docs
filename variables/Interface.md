@@ -37,6 +37,26 @@ Menus, the HUD and the field of view.
 | `clipmaxrings` | most rings a large ammo clip may use before its rounds shrink | `value` |
 | `showfps` | display the frames per second counter on the hud;<br>0 = no display<br>1 = display average fps<br>2 = display average fps and best and worst difference<br>3 = display average fps and fps range<br>4 = display average fps and average/worst frametimes | `value` |
 | `showloadinglogos` | display logos while not in game | `boolean` |
+| `backgroundeclipsey` | height of the eclipse in the menu background, in screen heights down from the middle | `value` |
+| `backgroundeclipsesize` | radius of the eclipsing planet in the menu background, in screen heights | `value` |
+| `backgroundeclipseoffset` | how far the sun peeks over the planet in the menu background, in planet radii | `value` |
+| `backgroundeclipsesun` | size of the sun in the menu background, relative to the planet | `value` |
+| `backgroundhorizonglow` | brightness of the glow along the horizon in the menu background | `value` |
+| `backgroundlift` | how far the menu background is raised to leave room for the lyrics under the figures, in screen heights | `value` |
+| `backgroundeclipseaway` | how far above the top of the screen the eclipse is kept when it's left out, still lighting the menu background, in screen heights | `value` |
+| `backgroundlogogap` | gap between the eclipse and the lettering in the menu background, in planet radii | `value` |
+| `backgroundlogowidth` | width of the lettering in the menu background, in planet radii | `value` |
+| `backgroundlogomiddle` | height of the lettering against the eclipse in the menu background, in planet radii down from its middle | `value` |
+| `backgroundfigurereach` | how far out the outermost figures stand in the menu background, in screen heights | `value` |
+| `backgroundfigurearms` | how far the arms of the outermost figures reach past where they stand in the menu background, in screen heights | `value` |
+| `backgroundfigurespread` | figures in the menu background are squeezed no tighter than this share of their spread before the scene is zoomed out instead | `value` |
+| `backgroundedgemargin` | how far inside the left edge the menu background's figures are kept, in screen heights | `value` |
+| `backgroundmenugap` | how far clear of the menu the background's figures and lettering are kept, in screen heights | `value` |
+| `backgroundmenuleft` | how far across the menu is taken to start until it says where it is, as a share of the screen's width | `value` |
+| `backgroundmenushift` | how much further across than backgroundmenuleft the menu is taken to start, in screen heights | `value` |
+| `backgroundmenuwidth` | how wide the menu is taken to be until it says so, in screen heights | `value` |
+| `backgroundfadein` | how long the live menu background takes to fade in over the still shown while loading | `milliseconds` |
+| `backgroundfadestep` | the most the menu background's fade moves in a frame, so slow first frames can't skip it | `milliseconds` |
 | `showconsole` | display console messages in the hud without opening the console, will prevent lines from fading;<br>0 = off, 1 = only while editing, 2 = always | `value` |
 | `clearconsole` | clears the selected console output;<br>-1: all<br>0: debug<br>1: event<br>2: frag<br>3: chat | `console-index` |
 | `showminimap` | toggle minimap visibility | `boolean` |
