@@ -99,6 +99,16 @@ Not available online; editing calls `editslot` on the material slot.
 
 - **Message**: death message shown when a player dies in this water variant.
 
+### Water shared settings
+
+These apply to every water variant, in both map variants:
+
+- **Waves**: move the water's surface up and down (`vertwater`).
+- **Wave grid**: size of the grid waves are drawn on near the camera, as a power of two; lower is finer and slower (`watersubdiv`).
+- **Caustics scale**: size of the ripples of light under water, `0` for none (`causticscale`).
+- **Caustics contrast**: strength of the ripples of light (`causticcontrast`).
+- **Caustics darkening**: how much the ripples of light darken what is between them (`causticoffset`).
+
 ## Lava
 
 ### Lava surface

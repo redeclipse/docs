@@ -84,6 +84,10 @@ The engine's own settings, and the values it reports.
 | `caustics` | toggles light caustic rendering for water volumes | `boolean` |
 | `waterreflect` | toggles screenspace surface reflection for water volumes | `boolean` |
 | `vertwater` | toggles surface height animation for water volumes | `boolean` |
+| `watersubdiv` | size of the grid water waves are drawn on near the camera, as a power of two;<br>lower is finer and slower | `value` |
+| `causticscale` | size of the ripples of light under water, 0 = none | `value` |
+| `causticcontrast` | strength of the ripples of light under water | `value` |
+| `causticoffset` | how much the ripples of light under water darken what is between them | `value` |
 | `filltjoints` | toggles whether to fix geometry t-joints (often visible as 'sparklies' in geometry); this should almost always be enabled | - |
 | `stains` | toggles bloodstains on map geometry | `boolean` |
 | `maxstaintris` | maximum amount of geometry devoted to blood stains | `value` |
