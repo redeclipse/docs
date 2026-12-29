@@ -7,6 +7,7 @@ Settings for each mode, and the aliases that pick a mode and its mutators.
 | `duelreset` | determines if duel/survivor winner should be sent back to respawn for next round | `value` |
 | `duelclear` | determines if items are reset at the end of each round | `value` |
 | `duelcooloff` | cool off period before duel goes to next round | `milliseconds` |
+| `duelcheckdelay` | how long after a round starts before players who still have not spawned lose their place in it | `milliseconds` |
 | `duelcycle` | determines if players are force-cycled after a certain number of wins (0 = off, 1 = non-team games, 2 = team games, 3 = both) | `value` |
 | `duelcycles` | maximum wins in a row before force-cycling (0 = num team/total players) | `value` |
 | `pointlimit` | number of points required to end the round (and win) in deathmatch modes | `value` |

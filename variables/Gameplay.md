@@ -279,6 +279,7 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `damagescale` | multiply all damage by this much | `value` |
 | `kickpushscale` | multiply kick pushes from weapons by this much | `value` |
 | `kickpushcrouch` | multiply kick pushes from weapons by this much when crouching | `value` |
+| `guardradius` | how much bigger players count as when projectiles and the crosshair are checked against them | `distance` |
 | `kickpushsway` | multiply kick push effect on hud gun sway by this much | `value` |
 | `kickpushzoom` | multiply kick pushes from weapons by this much when zoomed | `value` |
 | `lasthitdelay` | time in milliseconds before a hit no longer is counted as a last hit | `value` |
