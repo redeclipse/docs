@@ -62,6 +62,7 @@ Joining and leaving games, your player, recording movies and demos, and the clie
 | `mapshotretry` | how long before a map preview that couldn't be fetched is tried again | `milliseconds` |
 | `serverhistorydays` | days of player history the server browser asks the master for, 56 being eight of each weekday | `days` |
 | `serverhistoryrefresh` | how often the player history on show is fetched again, as the master's peaks cover 15 minutes | `milliseconds` |
+| `getmapretry` | how long a player missing the map waits before asking the server for it again | `milliseconds` |
 | `setdesc` | sets the description for an alias (you are reading one right now) | `alias description arguments` |
 | `version` | game version for scripts | `version` |
 | `autosavebackups` | make backups;<br>0 = off, 1 = single backup, 2 = named backup, 3/4 = same as 1/2 with move to "backups/" | `value` |

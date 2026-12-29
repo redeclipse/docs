@@ -195,6 +195,17 @@ Menus, the HUD and the field of view.
 | `damagedivisor` | damage and health values are displayed divided by this value | `value` |
 | `damageinteger` | determines if health and damage values are displayed as integers;<br>0 = display as floats, 1 = display rounded to next integer | `value` |
 | `hudsize` | sets the size of the entire hud as a whole, this includes both consoles, menus, inventory, etc | `value` |
+| `irclines` | lines kept for each IRC channel and network | `value` |
+| `textundosteps` | undo steps a text field keeps | `value` |
+| `textundobytes` | the most memory the undo steps of a text field take | `bytes` |
+| `textundogroup` | typing this soon after the last keystroke joins its undo step | `milliseconds` |
+| `textindent` | spaces a tab is worth in a text field | `value` |
+| `textdoubleclick` | the longest time between the clicks of a double or triple click in a text field | `milliseconds` |
+| `docsearchmax` | the most results a search of the Docs shows | `value` |
+| `docsearchsnippet` | characters shown either side of each result in a search of the Docs | `value` |
+| `joinlinktakewait` | how long a starting game waits for one already running to hand over join links | `milliseconds` |
+| `joinlinkreclaim` | how often a game that isn't taking join links tries to, in case the one that was has quit | `milliseconds` |
+| `joinlinktimeout` | how long the game gives a program that opened a join link to say what it wants | `milliseconds` |
 | `zoomsensitivity` | determines aiming/look sensitivity while zoomed in with the rifle | `value` |
 | `sensitivity` | determines scale by which to multiply mouse input for camera orientation ingame | `value` |
 | `yawsensitivity` | determines scale factor for yaw (left/right pan) movement | `value` |
