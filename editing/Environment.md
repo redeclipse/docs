@@ -178,6 +178,13 @@ Controls the sun disk drawn by the atmosphere (disabled when **Enable** is off):
 - **Direction (yaw)**: wind direction in degrees.
 - **Anim. cutoff bias**: distance bias for stopping wind animation (shared across map variants).
 
+### Emitters and movement
+
+- **Impulse decay**: how many times its length an impulse of wind, such as an explosion's, takes to die away (`windimpulsedecay`).
+- **Movement stir**: how much moving players and objects stir the wind (`winddynentscale`).
+- **Emitter falloff**: how quickly a wind emitter's wind weakens with distance (`windattenscale`).
+- **Max. speed**: the fastest a wind emitter or moving object can blow (`windspeedmax`).
+
 ## Grass
 
 Shared across map variants. Per-texture grass settings are in [Textures](Textures.md#grass).
