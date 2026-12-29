@@ -107,7 +107,7 @@ Not available online; editing calls `editslot` on the material slot.
 
 These apply to every water variant, in both map variants:
 
-- **Waves**: move the water's surface up and down (`vertwater`).
+- **Waves**: move the water's surface up and down (`vertwater`). Recalculate the map (`F8`, legacy `F4`) after changing it.
 - **Wave grid**: size of the grid waves are drawn on near the camera, as a power of two; lower is finer and slower (`watersubdiv`).
 - **Caustics scale**: size of the ripples of light under water, `0` for none (`causticscale`).
 - **Caustics contrast**: strength of the ripples of light (`causticcontrast`).

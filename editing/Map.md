@@ -49,7 +49,7 @@ Many environment, material and deathplane variables have a matching `alt` varian
 
 ## Advanced
 
-Expand **Advanced** for:
+Expand **Advanced** for these. Changes to **Normal smoothing**, **Environment maps**, **Max. grid merge size** and **Min. face clip size** show once the map is recalculated (`F8`, legacy `F4`):
 
 - **Normal smoothing**: **Angle** (`lerpangle`), **Subdivision** (`lerpsubdiv`) and **Min. grid** (`lerpsubdivsize`).
 - **Environment maps**: **Radius** of `envmap` entities that don't set their own (`envmapradius`) and **Shape** of the area each covers, **Sphere** or **Box** (`envmapbb`).
