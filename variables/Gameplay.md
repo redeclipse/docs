@@ -482,6 +482,7 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `dropkickstuck` | an actor with no room to get up after a dropkick for this long is lost | `milliseconds` |
 | `dropkickturn` | degrees a second an actor turns while it winds up a dropkick | `value` |
 | `aisightfloor` | least distance fog can cut a bot's sight to | `distance` |
+| `aiavoidteamdist` | how far in front of team mates aiavoidteam looks for waypoints to steer clear of | `distance` |
 | `aisweepmax` | most degrees a second a target crossing the view adds to how far off a correction of a bot's aim lands | `value` |
 | `aisweepsettle` | the share of aisweepmax gone once the target has kept its course for aisweeptime | `value` |
 | `aisweeptime` | how long a target must keep its course for a bot to settle on it, see aisweepsettle | `milliseconds` |
