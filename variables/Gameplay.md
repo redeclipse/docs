@@ -29,6 +29,7 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `itemspawntime` | time in milliseconds before items (re)spawn | `milliseconds` |
 | `itemspawndelay` | time in milliseconds after map start items first spawn | `milliseconds` |
 | `itemspawnstyle` | determines the timing of item spawning at map start;<br>0 = all at once, 1 = staggered, 2 = random, 3 = randomise between both | `value` |
+| `matchtimelimit` | time in minutes before this match ends, back to -1 when the map changes;<br>0 = off, -1 = the time limit of the mode | `time` |
 | `timelimit` | time in minutes before round ends, for modes without an explicit timelimit;<br>0 = off | `time` |
 | `timelimitbomber` | time in minutes before a bomber-ball match ends;<br>0 = off | `time` |
 | `timelimitbomberhold` | time in minutes before a hold bomber-ball match ends;<br>0 = off | `time` |
@@ -80,12 +81,8 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `mutslockfilter` | determines the mutators which are allowed to be used as dictated by modelock,<br>convenient to set using a sum of $G_M_* vars | - |
 | `gamespeed` | percentage of default gameplay speed | `value` |
 | `gamepaused` | pauses the game, automatically unset by server | `value` |
-| `botskillmin` | minimum randomly assigned AI skill level | `value` |
-| `botskillmax` | maximum randomly assigned AI skill level | `value` |
-| `coopskillmin` | minimum randomly assigned AI skill level in coop | `value` |
-| `coopskillmax` | maximum randomly assigned AI skill level in coop | `value` |
-| `enemyskillmin` | minimum randomly assigned skill level for neutral actors in onslaught | `value` |
-| `enemyskillmax` | maximum randomly assigned skill level for neutral actors in onslaught | `value` |
+| `aiskill` | how capable bots and enemies are, each picking its skill from the range its aiskill variables give the tier, but always 101 for aimbot;<br>0 = dummy, 1 = rookie, 2 = regular, 3 = veteran, 4 = elite, 5 = aimbot | `value` |
+| `aibots` | whether ordinary bots play, not counting enemies and janitors, ignored in co-op;<br>0 = no bots, 1 = as many as botlimit, botbalance and botoffset say | `value` |
 | `botlimit` | maximum number of bots allowed, regardless of any other variable/setting | `value` |
 | `botbalance` | determines bot balancing method;<br>-1 = always use numplayers, 0 = don't balance, 1 or more = fill to at least this many players | `value` |
 
@@ -222,6 +219,18 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<ai>aiseeslow` | how far behind an enemy's real movement a skill 0 AI sees it | `milliseconds` |
 | `<ai>aisightmax` | how far a skill 100 AI can see, never beyond the fog | `distance` |
 | `<ai>aisightmin` | how far a skill 0 AI can see, never beyond the fog | `distance` |
+| `<ai>aiskilldummymax` | highest skill an AI gets when aiskill is dummy, before aiskillscale | `value` |
+| `<ai>aiskilldummymin` | lowest skill an AI gets when aiskill is dummy, before aiskillscale | `value` |
+| `<ai>aiskillrookiemax` | highest skill an AI gets when aiskill is rookie, before aiskillscale | `value` |
+| `<ai>aiskillrookiemin` | lowest skill an AI gets when aiskill is rookie, before aiskillscale | `value` |
+| `<ai>aiskillregularmax` | highest skill an AI gets when aiskill is regular, before aiskillscale | `value` |
+| `<ai>aiskillregularmin` | lowest skill an AI gets when aiskill is regular, before aiskillscale | `value` |
+| `<ai>aiskillveteranmax` | highest skill an AI gets when aiskill is veteran, before aiskillscale | `value` |
+| `<ai>aiskillveteranmin` | lowest skill an AI gets when aiskill is veteran, before aiskillscale | `value` |
+| `<ai>aiskillelitemax` | highest skill an AI gets when aiskill is elite, before aiskillscale | `value` |
+| `<ai>aiskillelitemin` | lowest skill an AI gets when aiskill is elite, before aiskillscale | `value` |
+| `<ai>aiskillenemy` | multiplier of the AI's skill on top of aiskillscale when it is an enemy, or a bot in co-op | `value` |
+| `<ai>aiskillscale` | multiplier of the AI's skill, never above 100, and not used when aiskill is aimbot | `value` |
 | `<ai>aispawnlookfast` | how long a skill 100 AI looks around after spawning before it sets off | `milliseconds` |
 | `<ai>aispawnlookslow` | how long a skill 0 AI looks around after spawning before it sets off | `milliseconds` |
 | `<ai>aisteer` | how far along its route a walking AI steers towards, cutting corners where the way is clear, 0 = from waypoint to waypoint | `distance` |

@@ -328,7 +328,7 @@ The paths below leave out `/api/v1`. All `GET` routes also answer `HEAD`.
 | `GET /controls` | player | Bans, mutes and the like |
 | `POST /controls` | player | Kick, or add a ban, mute, limit, allow or except |
 | `DELETE /controls/<id>` | player | Remove a Control entry |
-| `POST /map` | player | Change the map and mode |
+| `POST /map` | player | Change the map and mode, or the AI skill, bots and time limit |
 | `POST /say` | player | Send a message to everyone in the game |
 
 The Privileges listed are the minimum to reach the route. Each action then checks the server's own in-game minimum for it, the same as a player in the game would face. For example, banning needs at least the server's `banlock`.
@@ -367,6 +367,10 @@ Operators can add routes of their own outside `/api`, and those appear in the in
     "mode": "Deathmatch",
     "modeid": 2,
     "mutators": 0,
+    "mapvariant": 1,
+    "aiskill": 2,
+    "aibots": 1,
+    "timelimit": 10,
     "players": 6,
     "spectators": 1,
     "bots": 4,
@@ -395,6 +399,10 @@ Operators can add routes of their own outside `/api`, and those appear in the in
 | `reserved` | Player slots the server is keeping for people the [Matchmaking queue](#the-matchmaking-queue) sent there, which nobody else can play in. Older servers don't send it |
 | `connections` | How many more people can connect right now, to play or watch. Older servers don't send it |
 | `modeid`, `mutators` | The mode's number, and its mutators as bit flags (see [Modes and mutators](#modes-and-mutators)) |
+| `mapvariant` | The map variant being played, 1 for Default or 2 for Alternate. Older servers don't send it |
+| `aiskill` | How capable bots and enemies are (see [AI skills](#ai-skills)). Older servers don't send it |
+| `aibots` | 1 when ordinary bots may play, or 0 when they are turned off, which a Coop match ignores and which leaves Onslaught's enemies in. Older servers don't send it |
+| `timelimit` | How many minutes the match lasts before any overtime, or 0 when it has no time limit. Older servers don't send it |
 | `mastermode` | One of `open`, `veto`, `locked`, `private`, `password` |
 | `state` | A [game state](#game-states) |
 | `timeleft` | Seconds left in the match, or -1 with no time limit |
@@ -549,13 +557,18 @@ Removes the entry. The answer is `{"ok": true}`, or 404 when there is no such en
 ### POST /map
 
 ```json
-{"map": "bloodlust", "mode": 2, "mutators": 0}
+{"map": "bloodlust", "mode": 2, "mutators": 0, "mapvariant": 2, "aiskill": 3, "aibots": 0, "timelimit": 15}
 ```
 
 - `mode` and `mutators` are optional and default to what is playing now.
+- `mapvariant` is the map variant to play: 0 or left out for a random one, 1 for Default, 2 for Alternate. Anything else gets 400. The server's `forcemapvariant` still decides when it is set.
+- `aiskill` (a number or name from [AI skills](#ai-skills)) and `aibots` (0 or 1, or a boolean) are optional and stay as they are when left out. An unknown value gets 400.
+- `timelimit` is optional: how many minutes this one match lasts, up to 1440, or 0 for no time limit. When it is left out, a new match has the time limit of its mode.
+- With any of `aiskill`, `aibots` and `timelimit` but no `map`, they change at once and the match goes on. A time limit the match has already gone past gets 400, as does any in overtime.
+- Bots can't be turned off for a Coop match, which gets 400.
 - They are checked as an in-game vote would be: mutators the server forces are added, combinations that can't go together are fixed, and demo playback is refused.
 - The map changes straight away, with no vote, so it needs the server's `httpmaplock` (moderator by default).
-- The server's vote, mode and map locks still apply, as they do to a forced vote in the game: a recently played map, a locked mode, or a map outside the rotation, gets 403 unless your Privilege meets the lock.
+- The server's vote, mode and map locks still apply, as they do to a forced vote in the game: a recently played map, a locked mode, or a map outside the rotation, gets 403 unless your Privilege meets the lock. So does an AI skill, or turning bots off, that the server's `ailock` keeps from you.
 
 ### POST /say
 
@@ -658,7 +671,7 @@ Players in events are described the same way throughout:
 | `suicide` | `victim`, `weapon`, `weaponname`, `flags` | A player died by their own hand or the world |
 | `chat` | `client`, `text` | Public chat, from the game or `POST /say`; team chat and whispers are never sent |
 | `action` | `client`, `text` | A `/me` action |
-| `map` | `map`, `mode`, `modeid`, `mutators` | A new match started |
+| `map` | `map`, `mode`, `modeid`, `mutators`, `mapvariant`, `aiskill`, `aibots`, `timelimit` | A new match started |
 | `result` | `match` | A match ended with a winner; `match` is as in [GET /matches](#get-matches) |
 | `objectives` | `flags`, `points`, `balls` | The objectives changed, as in [GET /objectives](#get-objectives); compared once a second |
 | `score` | `teams`, `players` | Scores changed |
@@ -728,8 +741,9 @@ For servers linked to the master, `status` is what the server reports about its 
 ```json
 {
     "gameversion": 289, "map": "bloodlust", "maptitle": "Bloodlust", "mapauthor": "someone", "mapcrc": 1324137294,
-    "modeid": 2, "mutators": 0,
+    "modeid": 2, "mutators": 0, "mapvariant": 1,
     "ends": 1762201234, "maxplayers": 16, "playerslots": 16, "reserved": 0, "connections": 4, "mastermode": 0, "gamevars": 0, "gamemods": 0,
+    "aiskill": 2, "aibots": 1, "timelimit": 10,
     "build": [2, 0, 9, 0, 1], "state": 5, "stateends": 1762201234,
     "spectators": 1, "bots": 4,
     "lastmatch": {"ended": 1762200634, "duration": 600, "map": "bloodlust", "maptitle": "Bloodlust", "modeid": 2, "mutators": 0,
@@ -779,7 +793,7 @@ Servers that aren't linked, including older versions of the game, don't report a
 }
 ```
 
-- **Fewer fields.** There is no `spectators` or `bots`, and players have no `cn`, `team` or `spectator`. Spectators are listed as players, as the server doesn't say who is spectating. Players come best score first.
+- **Fewer fields.** There is no `spectators`, `bots`, `mapvariant` or `timelimit`, `aiskill` and `aibots` are there only when the server is new enough to say, and players have no `cn`, `team` or `spectator`. Spectators are listed as players, as the server doesn't say who is spectating. Players come best score first.
 - **Players carry what the game's server browser shows.** That is `name`, `handle` (when signed in), `privilege` and `local`, and two colours as `0xRRGGBB` in a number:
 
 | Field | Meaning |
@@ -1216,6 +1230,19 @@ The game-specific mutators mean something different in each mode:
 | Defend and Control | Quick | King | |
 | Bomber Ball | Hold | Basket | Assault |
 | Speedrun | Lapped | Endurance | Gauntlet |
+
+### AI skills
+
+The `aiskill` of a match, which each bot and enemy picks its own skill by.
+
+| `aiskill` | Name | Usual range of skill |
+|---|---|---|
+| 0 | Dummy | 1 to 35 |
+| 1 | Rookie | 35 to 55 |
+| 2 | Regular | 55 to 75 |
+| 3 | Veteran | 75 to 90 |
+| 4 | Elite | 90 to 100 |
+| 5 | Aimbot | 101 |
 
 ### Weapons
 

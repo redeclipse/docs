@@ -13,7 +13,7 @@ For those mutators specific to certain game modes, see the corresponding [mode p
 ## Coop
 <img src="images/modes/coop.png" width="64px"/>
 
-- Note that there are separate vars for the balancing and skill range of bots in Co-op games. For an extra challenge, adjust `/botskillmin`, `/botskillmax`, `/coopskillmin`, `/coopskillmax`, or `/botlimit`.
+- For more of a challenge, vote for a higher AI skill or use `/voteskill`, from Dummy through Rookie, Regular, Veteran and Elite to Aimbot. Co-op always has bots, even on a server where they are turned off. Server operators can also make bots better or worse in Co-op alone with `/botaiskillenemy`, or change how many there are with `/coopbalance`.
 - In addition to A.I. skill, each weapon has a skew variable according to it's name that affects A.I. accuracy. For example, `/shotgunaiskew1`.
 - Bots may be formidable opponents in Deathmatch games, but the A.I. has problems keeping up with players in more complex modes.
 - To make a Co-op match more interesting, enable the Survivor and/or Vampire Mutators.

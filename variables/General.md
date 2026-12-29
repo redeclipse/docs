@@ -30,7 +30,7 @@ Joining and leaving games, your player, recording movies and demos, and the clie
 | Variable / Command | Description | Arguments / Fields |
 | :--- | :--- | :--- |
 | `mapvariant` | returns the current map variant; 1 for normal and 2 for alt | - |
-| `forcemapvariant` | force selection of a particular variant when loading maps, will change current variant if called when a map is loaded;<br>0 = off, 1 = default, 2 = alternate | `value` |
+| `forcemapvariant` | force selection of a particular variant when loading maps, whatever is voted for, will change current variant if called when a map is loaded;<br>0 = off, 1 = default, 2 = alternate | `value` |
 | `forcetriggerid` | sets the current triggerid; -1 for random | `value` |
 | `getmaptitle` | returns the title of the map file, or its name if it has none | `map` |
 | `getmapauthor` | returns the author of the map file | `map` |
