@@ -18,6 +18,7 @@ Below the map preview thumbnail:
 - **Number of players**: recommended player count (`numplayers`).
 - **Maximum players**: most players the map is meant for, `0` for three times the number of players ([`maxplayers`](../variables/Gameplay.md)).
 - **Team auto-swap**: swap teams at half time — **Don't swap** (`0`), **Swap on CTF/DAC/BB** (`1`, affinity modes) or **Swap on all team modes** (`2`, modes with team spawns; `3` forces swapping in the console) (`mapbalance`).
+- **Route names**, **Route colours**: a name and a hex colour for each speedrun route, in order ([`routenames`, `routecolours`](../variables/Editing.md#map-settings)).
 
 ## Map variant
 
