@@ -190,6 +190,8 @@ Menus, the HUD and the field of view.
 | `gibelasticity` | determines the coefficient of restituition for giblets (body parts) hitting walls or other surfaces | `value` |
 | `gibrelativity` | determines the factor by which player velocity is transfered to giblets (body parts) upon death | `value` |
 | `gibliquidcoast` | determines the speed at which giblets (body parts) can coast through liquids | `value` |
+| `playerjoltvel` | launch speed that peaks at a full jolt, in units of the spring's angular frequency | `value` |
+| `lightningstep` | length of each segment of a lightning bolt | `distance` |
 | `damagedivisor` | damage and health values are displayed divided by this value | `value` |
 | `damageinteger` | determines if health and damage values are displayed as integers;<br>0 = display as floats, 1 = display rounded to next integer | `value` |
 | `hudsize` | sets the size of the entire hud as a whole, this includes both consoles, menus, inventory, etc | `value` |

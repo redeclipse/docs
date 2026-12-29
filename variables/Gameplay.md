@@ -279,6 +279,12 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `damagescale` | multiply all damage by this much | `value` |
 | `kickpushscale` | multiply kick pushes from weapons by this much | `value` |
 | `kickpushcrouch` | multiply kick pushes from weapons by this much when crouching | `value` |
+| `affinityfadetime` | how long a bomb or its goal takes to fade in once it's shown | `milliseconds` |
+| `affinityinterptime` | how long a flag or bomb takes to glide to where it was reset | `milliseconds` |
+| `entityspawntime` | how long an item takes to drop in when it spawns | `milliseconds` |
+| `entityspawnheight` | how far above its place an item starts when it spawns | `distance` |
+| `entityfadetime` | how long an item takes to shrink away once it's taken | `milliseconds` |
+| `playerpaintime` | how long an idle player shows the pain animation after being hurt | `milliseconds` |
 | `guardradius` | how much bigger players count as when projectiles and the crosshair are checked against them | `distance` |
 | `kickpushsway` | multiply kick push effect on hud gun sway by this much | `value` |
 | `kickpushzoom` | multiply kick pushes from weapons by this much when zoomed | `value` |
