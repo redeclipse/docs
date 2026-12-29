@@ -20,6 +20,15 @@ Below the map preview thumbnail:
 - **Team auto-swap**: swap teams at half time — **Don't swap** (`0`), **Swap on CTF/DAC/BB** (`1`, affinity modes) or **Swap on all team modes** (`2`, modes with team spawns; `3` forces swapping in the console) (`mapbalance`).
 - **Route names**, **Route colours**: a name and a hex colour for each speedrun route, in order ([`routenames`, `routecolours`](../variables/Editing.md#map-settings)).
 
+## Obituaries
+
+Death messages, each empty for the usual one. Those of materials are in [Material volumes](Materials.md), and all of them are under [Map obituaries](../variables/Editing.md#map-obituaries).
+
+- **Fell or lost**: falling out of the map, or a lost bot giving up (`obitfall`).
+- **Wrong checkpoint**: reaching a checkpoint out of turn (`obitcheckpoint`).
+- **Deadly object**: touching a model set to kill (`obittouch`).
+- **Crushed**: being crushed by a moving object (`obitcrush`).
+
 ## Map variant
 
 - **Shown map variant**: switch between **Default** and **Alternate** ([`forcemapvariant`](../variables/General.md#maps)).

@@ -386,7 +386,7 @@ Add `alt` to the end of these for the alternate map variant (`mapvariant 2`). An
 | Variable / Command | Description | Arguments / Fields |
 | :--- | :--- | :--- |
 | `obitdeath` | determines death message caused by deathmat<br>(map setting) | `string` |
-| `obitfall` | one of the unused obits<br>(should not see in normal gameplay) | `string` |
+| `obitfall` | determines death message caused by falling out of the map,<br>or by a lost bot giving up (map setting) | `string` |
 | `obithurt` | determines death message caused by entering<br>hurt material (map setting) | `string` |
 | `obitlava` | determines death message caused by entering<br>lava1 (map setting) | `string` |
 | `obitlava2` | determines death message caused by entering<br>lava2 (map setting) | `string` |
@@ -396,6 +396,9 @@ Add `alt` to the end of these for the alternate map variant (`mapvariant 2`). An
 | `obitwater2` | determines death message caused by entering<br>deathmat water2 (map setting) | `string` |
 | `obitwater3` | determines death message caused by entering<br>deathmat water3 (map setting) | `string` |
 | `obitwater4` | determines death message caused by entering<br>deathmat water4 (map setting) | `string` |
+| `obitcheckpoint` | determines death message caused by reaching a<br>checkpoint out of turn (map setting) | `string` |
+| `obittouch` | determines death message caused by touching a<br>model set to kill (map setting) | `string` |
+| `obitcrush` | determines death message caused by being crushed<br>by a moving object (map setting) | `string` |
 
 ## Map values
 
