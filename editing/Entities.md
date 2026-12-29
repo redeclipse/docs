@@ -200,6 +200,20 @@ Times are in milliseconds, where `0` uses the map's setting (see [Map physics](P
 - `wait`: how long before the same player can use the trigger again.
 - `resetscale`: how many times the duration before the trigger resets itself, where `0` uses the map's. A trigger with a `duration` of `-1` resets by the map's duration.
 
+The `type` sets what using the trigger does:
+
+- `toggle`: each use switches what's linked to it, on or off, for everyone.
+- `linked`: a use switches it, and it stays that way until it resets. Using it again puts the reset off.
+- `script`: runs the map's `on_trigger_<id>` alias.
+- `once`: can be used only once in a match, and never resets.
+- `exit`: does nothing to what's linked to it.
+
+The `state` changes how it does that:
+
+- **Inverted**: what's linked to it starts out on, and using the trigger switches it off, such as a door that starts open. Hazards linked to it fire until it's used, instead of only once it has been.
+- **One way**: a `toggle` can't be used again until it has reset.
+- **Persist**: it doesn't reset by itself.
+
 ## Weapon
 
 `/newent weapon`
