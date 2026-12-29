@@ -29,6 +29,14 @@ Death messages, each empty for the usual one. Those of materials are in [Materia
 - **Deadly object**: touching a model set to kill (`obittouch`).
 - **Crushed**: being crushed by a moving object (`obitcrush`).
 
+## Minimap
+
+Click **Redraw minimap** to see changes to these.
+
+- **Height**: height the minimap is seen from, hiding what is above it, `0` for above everything (`minimapheight`).
+- **Colour**: colour of the empty parts of the minimap (`minimapcolour`).
+- **Leave out clipped edges**: leave out edges of the map that are solid or filled with clip material (`minimapclip`).
+
 ## Map variant
 
 - **Shown map variant**: switch between **Default** and **Alternate** ([`forcemapvariant`](../variables/General.md#maps)).

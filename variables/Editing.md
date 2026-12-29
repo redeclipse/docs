@@ -82,6 +82,8 @@ Editing maps: entities, the map's settings, its lighting and sky, textures and m
 | `allfaces` | toggles texturing of all six faces of geometry cubes (1)<br>or just the selected face (0) | `boolean` |
 | `gridpower` | sets the cube size (in powers of 2) of the cursor | `value` |
 | `minimapheight` | sets the height (in power 0 cubes) of the minimap above<br>the bottom of the map | `value` |
+| `minimapcolour` | sets the colour of the empty parts of the minimap | `colour` |
+| `minimapclip` | leaves out edges of the map that are solid or filled with clip material | `boolean` |
 | `remip` | recalculate the geometry of the map to reduce amount of<br>level geometry | - |
 | `recalc` | recalculate prerendered level assets, such as the minimap and environment maps | - |
 | `undo` | undoes the last edit command; may require having operated<br>object in the current field of view<br>Return values:<br>1 = world edit<br>2 = entity edit | - |
