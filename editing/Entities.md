@@ -89,6 +89,11 @@ An entity that can linked to `light` entities, to apply additional effects such 
 
 A map model, i.e. a polygon mesh rendered as md3/md5/obj/iqm which you collide against, cast shadows etc. Mapmodels are useful for interactive objects that may require an animation, or for placing detail within a map for things that cannot be made within the octree. See [Information for v2](../Information-for-v2.md#variants) for palette details.
 
+Two attributes set the timing of a mapmodel linked to a [trigger](#trigger), such as a door, in milliseconds, where `-1` is none:
+
+- `duration`: how long it takes to open or close, where `0` uses the trigger's `duration`, or the map's `triggerduration` if that isn't set either.
+- `wait`: how long after it starts to open or close before its collision goes or comes back, where `0` uses the map's `triggerwait`. Give a slow door a longer `wait`, or players can walk through it while it still looks shut.
+
 ## Map UI
 
 `/newent mapui`
@@ -100,6 +105,8 @@ Renders an in-world UI surface on the map (or proximity/visor display when trigg
 `/newent particles`
 
 Particles allow you to add fire, rain, lasers, snow, etc.
+
+The `duration` attribute is how many milliseconds particles linked to something like a [trigger](#trigger) or [pusher](#pusher) carry on for once it has set them off or switched them off. `0` uses the trigger's `duration`, or the map's `triggerduration` if there isn't one, and `-1` is none.
 
 ## Physics
 
@@ -123,6 +130,11 @@ A pusher entity gives you a push in the direction specified. These can be used f
 - `1` (additional): adds the force directly to current velocity.
 - `2` (redirectional): redirects current velocity into the pusher direction and applies the force.
 - `3` (absolute): replaces current velocity with the pusher direction and force.
+
+Two more attributes set its timing in milliseconds, where `-1` is none:
+
+- `wait`: how long before it pushes the same player again, where `0` uses the map's `triggerwait`. Absolute pushers don't wait.
+- `duration`: how long its push lasts, where `0` uses the map's `pusherduration`. If it links to another pusher, that one only takes over during this time, and bots don't jump until it ends.
 
 ## Rail
 
@@ -148,6 +160,8 @@ Looping map sounds play from the match clock, so every player hears the same par
 
 A map sound fades with distance from full volume at its reference distance, by its attenuation, and is silent from where that falloff reaches the player's `soundmapfloor` (2% of full volume by default): about 800 units away with the default reference distance of 16 and attenuation of 100%, and about 400 at 200%. The **No attenuation** and **No distance** flags turn the falloff off, so those sounds are heard everywhere.
 
+The `duration` attribute is how many milliseconds a looping sound carries on for once the [trigger](#trigger) it's linked to switches it off. `0` uses the trigger's `duration`, or the map's `triggerduration` if that isn't set either, and `-1` is none.
+
 ### Songs and other long sounds
 
 A map sound is normally loaded whole into memory when the map loads, which is wasteful for a long file such as a song (about 32 MB for three minutes of stereo). Mark its slot as streamed and the file is read a little at a time as it plays instead. Set it with the **Streamed** button beside the slot in the [Environment Tool panel's Sound tab](Environment.md#map-sounds), or with the last argument of `mapsound` in the map's config:
@@ -172,11 +186,19 @@ Defines a box-shaped acoustic/reverb zone (`type` environment preset index from 
 
 A teleport entity does exactly what you'd expect. Linking two of these together will act as arrival/destination for a teleport mechanism.
 
+The `wait` attribute is how many milliseconds pass before the same player can use the teleport again, including one they just arrived at. `0` uses the map's `triggerwait` and `-1` is no wait.
+
 ## Trigger
 
 `/newent trigger`
 
 A trigger is used to create events. For example; A proximity trigger will allow you to open a door automatically when a player enters the radius of the trigger entity. Triggers are mostly useful when linked to other entities.
+
+Times are in milliseconds, where `0` uses the map's setting (see [Map physics](Physics.md#triggers)) and `-1` is none:
+
+- `duration`: how long the trigger, and whatever it sets off, takes to run. Linked mapmodels, particles and sounds use it unless they have a `duration` of their own.
+- `wait`: how long before the same player can use the trigger again.
+- `resetscale`: how many times the duration before the trigger resets itself, where `0` uses the map's. A trigger with a `duration` of `-1` resets by the map's duration.
 
 ## Weapon
 
