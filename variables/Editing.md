@@ -171,6 +171,8 @@ Add `alt` to the end of these for the alternate map variant (`mapvariant 2`). An
 | :--- | :--- | :--- |
 | `envlayer[alt]` | sets the level's env layer to the specified file | `path` |
 | `skycolour[alt]` | changes the colour of the skybox | `hexcolour` |
+| `skyoverbrightmin[alt]` | brightness of the parts of the skybox darker than skyoverbrightthreshold | `value` |
+| `skyoverbrightthreshold[alt]` | how bright a part of the skybox must be, 0 to 1, before it is brightened towards skyoverbright | `value` |
 | `skybox[alt]` | loads a set of 6 images into the level's skybox associated by name from the specified basepath;<br>e.g. "skyboxes/gradient" will load gradient_{up,dn,lf,rt,bk,ft}.{png,jpg} | `basepath` |
 | `cloudbox[alt]` | loads a set of 6 images into the level's cloudbox associated<br>by name from the specified basepath;<br>e.g. "skyboxes/gradient"<br>will load gradient_{up,dn,lf,rt,bk,ft}.{png,jpg} | `path` |
 | `cloudlayer[alt]` | sets the level's cloud layer to the specified file | `path` |
@@ -196,6 +198,7 @@ Add `alt` to the end of these for the alternate map variant (`mapvariant 2`). An
 | `fogdomeheight[alt]` | sets the height to which the fogdome is centered | `value` |
 | `fogdomemax[alt]` | sets the maximum opacity of the fogdome | `value` |
 | `fogdomemin[alt]` | sets the minimum opacity of the fogdome | `value` |
+| `fogdomesquare[alt]` | squares the opacity of the fogdome, so it thins out faster where it is not fully opaque | `boolean` |
 | `yawsky[alt]` | set yaw angle (horizontal orientation) of the skybox | `angle` |
 | `pitchsky[alt]` | set pitch angle (y axis orientation) of the skybox | `angle` |
 | `rollsky[alt]` | set yaw angle (x axis orientation) of the skybox | `angle` |
@@ -204,6 +207,8 @@ Add `alt` to the end of these for the alternate map variant (`mapvariant 2`). An
 | `pitchclouds[alt]` | set pitch angle (y axis orientation) of the cloudbox layer | `angle` |
 | `rollclouds[alt]` | set yaw angle (x axis orientation) of the cloudbox layer | `angle` |
 | `yawenvlayer[alt]` | set yaw angle (horizontal orientation) of the env layer | `angle` |
+| `yawcloudcylinderlayer[alt]` | set yaw angle (horizontal orientation) of the first cloud cylinder | `angle` |
+| `yawenvcylinderlayer[alt]` | set yaw angle (horizontal orientation) of the second cloud cylinder | `angle` |
 | `envlayerblend[alt]` | sets the opacity of the env layer | `value` |
 | `envlayercolour[alt]` | sets the colour of the env layer | `colour` |
 | `spinsky[alt]` | sets the z axis rotation speed of the skybox, in degrees per second | `value` |

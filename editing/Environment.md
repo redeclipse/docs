@@ -10,7 +10,9 @@ Settings correspond to variables under [World settings](../variables/Editing.md#
 
 - **Skybox texture**: pick a skybox cubemap from the browser.
 - **Blend**: skybox opacity.
-- **Overbright**: brightness multiplier.
+- **Overbright**: brightness multiplier for the bright parts of the skybox (`skyoverbright`).
+- **Overbright min.**: brightness of the parts darker than the threshold (`skyoverbrightmin`).
+- **Overbright threshold**: how bright a part must be before it is brightened towards **Overbright** (`skyoverbrightthreshold`).
 - **Yaw**, **Pitch**, **Roll**: static rotation in degrees.
 - **Spin yaw**, **Spin pitch**, **Spin roll**: continuous rotation speed.
 - **Colour**: skybox colour multiplier.
@@ -61,7 +63,7 @@ Two cylindrical cloud rings around the horizon (**Layer 1** uses `cloudcylinder*
 
 ### Cloud cylinder 1
 
-Same controls as [Cloud layer 1](#cloud-layer-1) (without **Yaw**), plus:
+Same controls as [Cloud layer 1](#cloud-layer-1), plus:
 
 - **Repeats**: number of texture repeats around the ring.
 - **Distance**: ring distance (0 to 1).
@@ -107,6 +109,7 @@ Controls the sun disk drawn by the atmosphere (disabled when **Enable** is off):
 
 - **Cap**: close the top of the fog dome.
 - **Block clouds**: hide clouds behind the fog dome.
+- **Square opacity**: square the opacity, so the dome thins out faster where it is not fully opaque (`fogdomesquare`).
 - **Height**: dome height (-1 to 1).
 - **Min opacity**, **Max opacity**: minimum and maximum fog dome opacity.
 - **Cut-off**: horizon cut-off.
