@@ -1,6 +1,6 @@
 The Map physics Tool panel adjusts map-wide movement physics, trigger timing and the deathplane height for each map variant. Press `Shift+F7` (or the toolbar's **Map physics** button) to open it in its dock (see [Tool panels](Interface.md#tool-panels)).
 
-Press `Ctrl+P` to toggle the physical layer display (`showphyslayers`), or click **Physics layers** under the selection box. Right click any value to copy, paste or reset it.
+Press `Ctrl+P` to toggle the physical layer display (`showphyslayers`), or click **Physics layers** among the [view toggles](Interface.md#view-toggles). Right click any value to copy, paste or reset it.
 
 ## Movement
 

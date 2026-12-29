@@ -284,6 +284,23 @@ Add `alt` to the end of these for the alternate map variant (`mapvariant 2`). An
 | `outlinecolour` | colour to render the geometry outline with | `colour` |
 | `changeoutline` | changes the outline colour by moving through the<br>outlinecolours list 'index' number of times:<br>Entries:<br>255 255 255 white<br>000 000 000 black<br>000 127 255 teal<br>255 080 080 salmon<br>255 000 255 magenta<br>080 255 080 green<br>255 255 080 yellow<br>off | `index` |
 | `blankgeom` | renders geometry with the average colour of each texture instead of the texture itself if enabled | `boolean` |
+| `editminimap` | while editing, show an overview of the map below the axis view, marking the camera, the selection, entities and other players editing | `boolean` |
+| `editminimappointed` | read-only number of the entity whose mark the cursor is on in the editor's minimap, -1 = none | `value` |
+| `minimapstale` | read-only, whether the map has been edited since the minimap was last drawn | `boolean` |
+| `editminimapredraw` | how long after the last change to the map the editor's minimap is drawn again, 0 = only when asked to | `milliseconds` |
+| `editminimapicons` | how many selected entities can show as icons on the editor's minimap, any more than this are all dots | `count` |
+| `editminimapzoommax` | how far the wheel zooms the editor's minimap in | `value` |
+| `editminimapzoomstep` | how much each turn of the wheel zooms the editor's minimap | `value` |
+| `editminimapdotsize` | size of the dots entities show as on the editor's minimap, as a share of its width | `value` |
+| `editminimapiconsize` | size of selected entities' icons on the editor's minimap, as a share of its width | `value` |
+| `editminimapmarkersize` | size of the arrows for the camera and other players on the editor's minimap, as a share of its width | `value` |
+| `editminimapconesize` | length of the cone showing what the camera sees on the editor's minimap, as a share of its width, 0 = none | `value` |
+| `editminimapentcolour` | colour of entities that aren't selected on the editor's minimap | `colour` |
+| `editminimapselcolour` | colour of selected entities and their links on the editor's minimap | `colour` |
+| `editminimaphovercolour` | colour of hovered entities on the editor's minimap | `colour` |
+| `editminimapcubecolour` | colour of the outline around the selected cubes on the editor's minimap | `colour` |
+| `editminimapcameracolour` | colour of the camera on the editor's minimap | `colour` |
+| `redrawminimap` | draws the minimap again without a loading screen | - |
 | `crosshairdistance` | shows distance to geometry at cursor (in metres) if enabled | `boolean` |
 | `crosshairdistancex` | x offset for crosshair distance readout | `value` |
 | `crosshairdistancey` | y offset for crosshair distance readout | `value` |

@@ -5,7 +5,7 @@ Keys here are the default bind preset's. Where the legacy preset differs, it is 
 ## Applying materials
 
 - `M` (legacy `Ctrl+M`): open the **Set material volume** pie menu under the cursor. Pick a material to apply it to the selection; **Water**, **Lava**, **Fog** and **Glass** open a second pie menu to choose variant `#1` to `#4`.
-- `Ctrl+M` (legacy `M`): toggle the material volume overlay ([`showmat`](../variables/Editing.md#materials)). Click **Materials** under the selection box to choose whether **Substances**, **Clips** and **Other** are shown.
+- `Ctrl+M` (legacy `M`): toggle the material volume overlay ([`showmat`](../variables/Editing.md#materials)). Click **Materials** among the [view toggles](Interface.md#view-toggles) to choose whether **Substances**, **Clips** and **Other** are shown.
 - `F7`: open the **Material volumes** Tool panel in its dock (see [Tool panels](Interface.md#tool-panels)).
 - Console: [`editmat`](../variables/Editing.md#materials) `<type> [filtermat] [filterstyle]`, or the shorthand command for each material below.
 
