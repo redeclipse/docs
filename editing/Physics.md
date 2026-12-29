@@ -24,8 +24,9 @@ Expand **Advanced** for stair smoothing and collision surface normal thresholds:
 These settings apply to every trigger on the map, across both map variants:
 
 - **Duration (ms)**: how long a trigger, and whatever it sets off, takes to run (`triggerduration`).
-- **Wait (ms)**: how long before a trigger can be used again (`triggerwait`).
+- **Wait (ms)**: how long before a trigger, teleport or pusher can be used again (`triggerwait`).
 - **Reset scale**: how many times the duration before a trigger resets itself (`triggerresetscale`).
+- **Push (ms)**: how long a push lasts, during which the next pusher in a chain takes over and bots don't jump (`pusherduration`).
 
 ## Deathplane
 

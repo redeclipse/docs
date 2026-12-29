@@ -153,8 +153,9 @@ Editing maps: entities, the map's settings, its lighting and sky, textures and m
 | `routecolours` | sets the routecolours for speedrun mode (list of hexcolours) | `text` |
 | `mapvarapplytime` | how often other players' changes to map variables that take work to apply are applied while editing | `milliseconds` |
 | `triggerduration` | how long a trigger, and whatever it sets off, takes to run on this map | `milliseconds` |
-| `triggerwait` | how long before a trigger can be used again on this map | `milliseconds` |
+| `triggerwait` | how long before a trigger, teleport or pusher can be used again on this map | `milliseconds` |
 | `triggerresetscale` | how many times triggerduration before a trigger resets itself on this map | `value` |
+| `pusherduration` | how long a push lasts on this map, during which the next pusher in a chain takes over and bots don't jump | `milliseconds` |
 
 ## Visual settings
 
