@@ -141,7 +141,7 @@ Settings for each mode, and the aliases that pick a mode and its mutators.
 | `janitorfullscale` | size multiplier for a full janitor | `value` |
 | `janitorprizefloat` | flying height multiplier for a janitor with a prize | `value` |
 | `janitorfullfloat` | flying height multiplier for a full janitor | `value` |
-| `janitorbalance` | number of janitors is the current balance times this | `value` |
+| `janitorbalance` | number of janitors is the players and bots in the match times this | `value` |
 | `janitorjunktime` | fraction of their lifetime after which shell casings and vanities become junk | `value` |
 | `janitorjunkitems` | fraction of their lifetime after which dropped items become junk | `value` |
 | `janitorjunkdebris` | fraction of their lifetime after which giblets and debris become junk | `value` |
