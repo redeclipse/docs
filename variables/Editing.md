@@ -147,6 +147,9 @@ Editing maps: entities, the map's settings, its lighting and sky, textures and m
 | `newmap` | create new map with the specified gridpower and name | `size, name` |
 | `routenames` | sets the routenames for speedrun mode (list of names) | `text` |
 | `routecolours` | sets the routecolours for speedrun mode (list of hexcolours) | `text` |
+| `triggerduration` | how long a trigger, and whatever it sets off, takes to run on this map | `milliseconds` |
+| `triggerwait` | how long before a trigger can be used again on this map | `milliseconds` |
+| `triggerresetscale` | how many times triggerduration before a trigger resets itself on this map | `value` |
 
 ## Visual settings
 
