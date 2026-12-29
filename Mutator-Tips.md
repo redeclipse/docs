@@ -83,6 +83,7 @@ For those mutators specific to certain game modes, see the corresponding [mode p
 - On some maps there are enemy gun turrets than spawn only when the Onslaught mutator is enabled.
 - More targets to hit make weapons with a wider spread more rewarding to use. Now, where is that rocket?
 - When critically wounded during Onslaught, keep your distance from annoying drones to avoid being picked off quickly.
+- Dancers walk about until they notice you, then run at you and dropkick you for heavy damage. The kick goes straight, so listen for the footsteps and the cry, and step aside. A dancer that has kicked lies on the floor for a second and takes another to get up, which is the time to shoot it.
 - Drone enemies travel at a slower default speed than normal bots, and utilize only 1 weapon (with added A.I. stupidity).
 
 ## Vampire

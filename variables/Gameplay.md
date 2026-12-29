@@ -89,13 +89,13 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `botlimit` | maximum number of bots allowed, regardless of any other variable/setting | `value` |
 | `botbalance` | determines bot balancing method;<br>-1 = always use numplayers, 0 = don't balance, 1 or more = fill to at least this many players | `value` |
 
-`<actor>` is one of: `player`, `bot`, `turret`, `grunt`, `drone`, `roller`, `hazard`, `janitor`.
+`<actor>` is one of: `player`, `bot`, `turret`, `grunt`, `drone`, `roller`, `dancer`, `hazard`, `janitor`.
 
-`<ai>` is one of the actors the AI controls: `bot`, `turret`, `grunt`, `drone`, `roller`, `hazard`, `janitor`.
+`<ai>` is one of the actors the AI controls: `bot`, `turret`, `grunt`, `drone`, `roller`, `dancer`, `hazard`, `janitor`.
 
 | Variable / Command | Description | Arguments / Fields |
 | :--- | :--- | :--- |
-| `<actor>abilities` | allowed actions for `<actor>s`. | `move jump crouch melee primary secondary pushable affinity regen kamikaze living damage ammo float` |
+| `<actor>abilities` | allowed actions for `<actor>s`. | `move jump crouch melee primary secondary pushable affinity regen kamikaze living damage ammo float dropkick` |
 | `<actor>collide` | determines which targets can be attacked | `players bots enemies` |
 | `<actor>teamdamage` | determines which targets can take team damage; shots pass through the others, except to put out a residual effect the shot extinguishes (see residualundo) | `players bots enemies ghosts` |
 | `<actor>health` | spawn health | `value` |
@@ -112,9 +112,17 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<actor>weightextra` | weight added in single weapon modes | `value` |
 | `<actor>buoyancyextra` | buoyancy added in single weapon modes | `value` |
 | `<actor>speedprize` | movement speed multiplier while carrying a prize | `value` |
+| `<actor>walkscale` | multiplier of movement speed while walking rather than running | `value` |
 | `<actor>sprinttime` | time spent running before the actor starts sprinting | `milliseconds` |
 | `<actor>airtolerance` | time after leaving the ground that the actor is still treated as on the floor | `milliseconds` |
 | `<actor>liquidboost` | upward velocity given when surfacing from liquid | `value` |
+| `<actor>dropkickdelay` | least time a dropkicking actor stays on its feet between dropkicks | `milliseconds` |
+| `<actor>dropkickfloor` | time an actor lies on the floor after a dropkick before it gets up, longer if there is no room | `milliseconds` |
+| `<actor>dropkicklift` | upward speed an actor leaves the ground with when it dropkicks | `value` |
+| `<actor>dropkickrange` | distance within which an actor dropkicks its target | `value` |
+| `<actor>dropkickrise` | time an actor takes to get up after a dropkick | `milliseconds` |
+| `<actor>dropkickspeed` | forward speed an actor leaves the ground with when it dropkicks | `value` |
+| `<actor>dropkickwindup` | time between an actor starting a dropkick and leaving the ground, during which it runs on and turns to its target | `milliseconds` |
 | `<actor>evadedelay` | time an actor waits after evading before it can evade again when hit, 0 = never evade | `milliseconds` |
 | `<actor>evadespeed` | speed of the sideways burst an actor makes when it evades | `value` |
 | `<actor>lockdelay` | time an actor warns its target with a beam and a rising tone before it opens fire, 0 = fire without warning | `milliseconds` |
@@ -126,6 +134,7 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<actor>fuseflashtime` | how long each flash of an armed kamikaze actor lasts | `milliseconds` |
 | `<actor>fusepulsefast` | time between an armed kamikaze actor's flashes and beeps as its fuse runs out | `milliseconds` |
 | `<actor>fusepulseslow` | time between an armed kamikaze actor's flashes and beeps when its fuse starts | `milliseconds` |
+| `<actor>hitpush` | multiplier of how hard the shots and kicks of an actor push others | `value` |
 | `<actor>hurtstop` | time an AI actor stops moving after being hurt, 0 = never | `milliseconds` |
 | `<actor>maxcarry` | maximum number of weapons carried | `value` |
 | `<actor>weapondeploy` | weapon selected on spawn and used by AI when deploying, -1 = none | `value` |
@@ -222,6 +231,7 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `<ai>aisweepfast` | how far off a skill 100 AI's correction of its aim lands for each degree a second its target crosses its view, less the longer the target keeps its course, none at 101 | `degrees` |
 | `<ai>aisweepslow` | how far off a skill 0 AI's correction of its aim lands for each degree a second its target crosses its view, less the longer the target keeps its course | `degrees` |
 | `<ai>aitargetcarrier` | multiplier of how far away an AI treats an enemy carrying an objective | `value` |
+| `<ai>aitargetfloored` | scale for how far away an enemy lying on the floor after a dropkick seems when an AI picks a target, lower = preferred more | `scale` |
 | `<ai>aitargethurt` | multiplier of how far away an AI treats the enemy that last hurt it within aitargethurttime | `value` |
 | `<ai>aitargethurttime` | how long an AI remembers who last hurt it when choosing whom to fight | `milliseconds` |
 | `<ai>aitargetrevenge` | multiplier of how far away an AI treats an enemy dominating it | `value` |
@@ -471,6 +481,7 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `obitkilled` | death message for kills that match no other obituary | `string` |
 | `obitsplat` | death message for touching a lethal map model | `string` |
 | `obitsquish` | death message for being crushed by moving geometry | `string` |
+| `obitdropkick` | death message for being killed by a dropkick | `string` |
 | `obitjanitor` | death message for being disposed of as trash by a janitor | `string` |
 
 ## Gameplay values
