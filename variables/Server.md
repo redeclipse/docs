@@ -128,6 +128,15 @@ Running a server: its settings, the privileges needed for each action, moderatio
 | `resetvars` | resets game variables to their defaults; map variables are only reset if all is true | `all` |
 | `savevars` | saves the current game variables to the server's config | - |
 | `resetconfig` | reloads the server configuration | - |
+| `httpsessionreport` | how often a server says in its log that it is refusing sessions past httpsessionmax | `milliseconds` |
+| `httppingcheck` | how often players' pings are sent to viewers of the Event feed who asked for them | `milliseconds` |
+| `snapshotstalls` | times a player may stop sending the map before they're no longer asked to, when others join an edited map | `value` |
+| `serverframestall` | a frame of an online game longer than this is a stall, which is played as a much shorter one | `milliseconds` |
+| `serverstatusinterval` | how often a server prints its status, whose averages are worked out over the same time | `milliseconds` |
+| `servermasterlinkretry` | how long after the web link to the master fails before it is tried again, the plain connection being used meanwhile | `milliseconds` |
+| `servermastertimeout` | how long connecting to the master can take | `milliseconds` |
+| `servermasterretry` | how long between tries to connect to the master | `milliseconds` |
+| `httpcertcheck` | how often the HTTPS certificate's files are checked for a renewed one | `milliseconds` |
 | `botoverridelock` | determines who may override bots aiming at them on another team;<br>0 = off, 1 = player, 2 = supporter, 3 = moderator, 4 = administrator, 5 = developer, 6 = founder, 7 = nobody | `value` |
 | `botoverrideffalock` | determines who may command bots in free-for-all games;<br>0 = off, 1 = player, 2 = supporter, 3 = moderator, 4 = administrator, 5 = developer, 6 = founder, 7 = nobody | `value` |
 
