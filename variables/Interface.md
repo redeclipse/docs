@@ -215,7 +215,7 @@ SpecTV's director weighs who to watch and which Shot to cut to with these. They 
 | `spectvinterestspeed` | interest for a player moving fast, in full at a fast run | `value` |
 | `spectvinterestloose` | interest for an Objective nobody carries, once dropped or thrown | `value` |
 | `spectvinterestloosemoving` | more interest for a loose Objective in flight | `value` |
-| `spectvinterestconverge` | more interest for a loose Objective for each player near it, up to four | `value` |
+| `spectvinterestconverge` | more interest for a loose Objective for each player near it, up to spectvinterestconvergemax | `value` |
 | `spectvsubjectmargin` | a player or Objective must be this many times as interesting as the Subject, plus spectvsubjectlead, to take over | `value` |
 | `spectvsubjectlead` | how much more interesting than spectvsubjectmargin times the Subject a challenger must be to take over | `value` |
 | `spectvsubjectsustain` | how long a challenger must stay more interesting than the Subject to take over | `milliseconds` |
@@ -234,6 +234,51 @@ SpecTV's director weighs who to watch and which Shot to cut to with these. They 
 | `spectvshotrecent` | score taken off a camera used in the last two Shots | `value` |
 | `spectvshotrailsee` | score for each point along its rail a moving Map camera will see the Subject from | `value` |
 | `spectvshotrailhide` | score taken off for each point along its rail a moving Map camera won't see the Subject from | `value` |
+| `spectvdeathview` | how long the death view shows before SpecTV takes over | `milliseconds` |
+| `spectvaimleadmax` | the furthest ahead of a Subject SpecTV aims | `distance` |
+| `spectvinterestmultitime` | how soon after the last a kill counts towards spectvinterestmultikill | `milliseconds` |
+| `spectvinterestengagedist` | how near an enemy counts for spectvinterestengaged | `distance` |
+| `spectvinteresttopspeed` | the speed that earns spectvinterestspeed in full | `value` |
+| `spectvinterestconvergemax` | the most players counted for spectvinterestconverge | `value` |
+| `spectvinterestconvergedist` | how near a loose Objective players must be to count for spectvinterestconverge | `distance` |
+| `spectvsubjectfoetime` | a player traded damage with this recently is the Subject's opponent | `milliseconds` |
+| `spectvsubjectthink` | how often interest, Subjects and opponents are ranked again | `milliseconds` |
+| `spectvgenwallgap` | how far a Generated shot's camera keeps from walls | `distance` |
+| `spectvgentripodgap` | how far from walls a wide shot's camera, which stays put, is placed | `distance` |
+| `spectvgenradius` | the size of a Generated shot's camera, which slides along walls rather than passing into them | `distance` |
+| `spectvgenstep` | how far apart a Generated shot's camera checks its way | `distance` |
+| `spectvgenwidemax` | a wide shot stays put, so has lost the action once it's this far away | `distance` |
+| `spectvgenwidemin` | a wide shot hemmed in closer to the action than this isn't wide | `distance` |
+| `spectvgenroom` | a Generated shot's camera is only placed, and only moves, where it has this much room on every side | `distance` |
+| `spectvgenfullreach` | a chase or shoulder shot pushed in nearer than this share of its distance has no room | `value` |
+| `spectvgensteep` | a wide shot looking down more steeply than this has lost the action below it | `degrees` |
+| `spectvshotretry` | after finding nothing better to cut to, SpecTV looks again no sooner than this | `milliseconds` |
+| `spectvshotcoverpoints` | how many points around the Subject are checked for spectvshotcover | `value` |
+| `spectvshotclutternear` | geometry only clutters a view when it's nearer than this share of the Subject's distance | `value` |
+| `spectvshotjumpnear` | the next Shot never looks from nearer than this to the last, which reads as the camera jumping whichever way it then faces | `distance` |
+| `spectvshotmindist` | the nearest a Map camera can be to the Subject | `distance` |
+| `spectvshotmaxdist` | the furthest a Map camera can be from the Subject, unless it sets its own | `distance` |
+| `spectvshotchecks` | the most cameras tested for sight on one cut, nearest the ideal distance first | `value` |
+| `spectvshotframe` | the share of the view the Subject must be inside to count as framed | `value` |
+| `spectvshotclutterlost` | a Shot is cut this soon once geometry fills its view | `milliseconds` |
+| `spectvshotrailsteps` | how many times over the Shot a Map camera on a rail is judged where it will be, spectvshotrailstep apart | `value` |
+| `spectvshotrailstep` | how far apart in time the spectvshotrailsteps are | `milliseconds` |
+| `spectvshotrailahead` | a Map camera on a rail about to lose the Subject this soon counts as losing them now | `milliseconds` |
+| `spectvzoomhidden` | a Map camera widens back out once a Subject in frame has been behind something this long, rather than zoom in on a wall | `milliseconds` |
+| `spectvpacecalm` | how many times longer Shots and Subjects are held at a calm spectvpace | `value` |
+| `spectvpacebusy` | how many times longer Shots and Subjects are held at a busy spectvpace; below 1 is shorter | `value` |
+| `spectvtourpast` | a Tour's next Shot looks from as far as it can from this many of its last | `value` |
+| `spectvtourrails` | how much a Tour favours a Map camera on a rail, which moves; 1 = no more than others | `value` |
+| `spectvtourobjective` | how much a Tour favours a Shot of an Objective; 1 = no more than others | `value` |
+| `spectvtoursamekind` | in a Tour, a Generated shot of the same kind as the last is worth this much of another | `value` |
+| `spectvtourplaces` | the most places a Tour tries on one cut on a map without cameras, passing over those it found no Shot of | `value` |
+| `spectvtourretry` | after finding no Shot, a Tour looks again no sooner than this | `milliseconds` |
+| `spectvtourrailsteps` | how many times a Tour judges a Map camera on a rail over its Shot, which runs its full length | `value` |
+| `spectvtourpassnear` | a Tour's Map camera on a rail passing nearer than this to what it turns to has to whip round | `distance` |
+| `spectvtourstartgap` | player starts nearer than this to one already listed are the same place to a Tour | `distance` |
+| `spectvtourstartheight` | how far above the floor a Tour looks at a player start | `distance` |
+| `spectvtourviewdist` | how far a Tour's Map camera is judged to look when nothing in particular is in its view | `distance` |
+| `spectvtouropendist` | a Tour's view must see further than this through its middle, or three quarters of the way to what it looks at if that's nearer | `distance` |
 
 ## Field of view
 
