@@ -1,4 +1,4 @@
-The Map physics Tool panel adjusts map-wide movement physics and the deathplane height for each map variant. Press `Shift+F7` (or the toolbar's **Map physics** button) to open it in its dock (see [Tool panels](Interface.md#tool-panels)).
+The Map physics Tool panel adjusts map-wide movement physics, trigger timing and the deathplane height for each map variant. Press `Shift+F7` (or the toolbar's **Map physics** button) to open it in its dock (see [Tool panels](Interface.md#tool-panels)).
 
 Press `Ctrl+P` to toggle the physical layer display (`showphyslayers`), or click **Physics layers** under the selection box. Right click any value to copy, paste or reset it.
 
@@ -18,6 +18,14 @@ Expand **Advanced** for stair smoothing and collision surface normal thresholds:
 - **Floor threshold**: normal threshold for floor collision (`floorz`).
 - **Slope threshold**: normal threshold for slope collision (`slopez`).
 - **Wall threshold**: normal threshold for wall collision (`wallz`).
+
+## Triggers
+
+These settings apply to every trigger on the map, across both map variants:
+
+- **Duration (ms)**: how long a trigger, and whatever it sets off, takes to run (`triggerduration`).
+- **Wait (ms)**: how long before a trigger can be used again (`triggerwait`).
+- **Reset scale**: how many times the duration before a trigger resets itself (`triggerresetscale`).
 
 ## Deathplane
 
