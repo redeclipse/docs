@@ -49,6 +49,10 @@ Each setting below is also a variable under [World settings](../variables/Editin
 - **Specular**: specular reflection strength on the surface.
 - **Reflect ray step**: step distance for screen-space reflection rays.
 
+### Water sides drawn
+
+- **-X**, **+X**, **-Y**, **+Y**, **Top**: which sides of the volumes are drawn (`waterfaces`). The bottom never is.
+
 ### Water deep phase
 
 - **Depth**: depth fog distance beneath the surface.
@@ -120,6 +124,10 @@ These apply to every water variant, in both map variants:
 - **Scroll X**, **Scroll Y**: surface texture scroll speed.
 - **Specular**: surface specular strength.
 
+### Lava sides drawn
+
+- **-X**, **+X**, **-Y**, **+Y**, **Top**: which sides of the volumes are drawn (`lavafaces`). The bottom never is.
+
 ### Lava lavafall
 
 - **Scroll X**, **Scroll Y**: vertical lavafall texture scroll speed.
@@ -182,6 +190,10 @@ Not available online.
 - **Colour**: glass tint.
 - **Refract**: refraction strength.
 - **Specular**: specular highlight strength.
+
+### Glass sides drawn
+
+- **-X**, **+X**, **-Y**, **+Y**, **Top**, **Bottom**: which sides of the volumes are drawn (`glassfaces`).
 
 ### Glass textures
 

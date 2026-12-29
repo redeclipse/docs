@@ -386,6 +386,18 @@ Add `alt` to the end of these for the alternate map variant (`mapvariant 2`). An
 | `hurtcorrodedamage` | hurt's corrode residual (when enabled) damages players this much<br>(note that player HP is out of 1000) | `value` |
 | `hurtcorrodedelay` | hurt's corrode residual (when enabled) damages players this often<br>(in milliseconds) | `value` |
 | `hurtcorrodetime` | hurt's corrode residual (when enabled) lasts this long<br>(in milliseconds) | `value` |
+| `waterfaces[alt]` | sides drawn of water volumes, added together:<br>1 = -x, 2 = +x, 4 = -y, 8 = +y, 32 = top | `value` |
+| `water2faces[alt]` | sides drawn of water2 volumes, added together:<br>1 = -x, 2 = +x, 4 = -y, 8 = +y, 32 = top | `value` |
+| `water3faces[alt]` | sides drawn of water3 volumes, added together:<br>1 = -x, 2 = +x, 4 = -y, 8 = +y, 32 = top | `value` |
+| `water4faces[alt]` | sides drawn of water4 volumes, added together:<br>1 = -x, 2 = +x, 4 = -y, 8 = +y, 32 = top | `value` |
+| `lavafaces[alt]` | sides drawn of lava volumes, added together:<br>1 = -x, 2 = +x, 4 = -y, 8 = +y, 32 = top | `value` |
+| `lava2faces[alt]` | sides drawn of lava2 volumes, added together:<br>1 = -x, 2 = +x, 4 = -y, 8 = +y, 32 = top | `value` |
+| `lava3faces[alt]` | sides drawn of lava3 volumes, added together:<br>1 = -x, 2 = +x, 4 = -y, 8 = +y, 32 = top | `value` |
+| `lava4faces[alt]` | sides drawn of lava4 volumes, added together:<br>1 = -x, 2 = +x, 4 = -y, 8 = +y, 32 = top | `value` |
+| `glassfaces[alt]` | sides drawn of glass volumes, added together:<br>1 = -x, 2 = +x, 4 = -y, 8 = +y, 16 = bottom, 32 = top | `value` |
+| `glass2faces[alt]` | sides drawn of glass2 volumes, added together:<br>1 = -x, 2 = +x, 4 = -y, 8 = +y, 16 = bottom, 32 = top | `value` |
+| `glass3faces[alt]` | sides drawn of glass3 volumes, added together:<br>1 = -x, 2 = +x, 4 = -y, 8 = +y, 16 = bottom, 32 = top | `value` |
+| `glass4faces[alt]` | sides drawn of glass4 volumes, added together:<br>1 = -x, 2 = +x, 4 = -y, 8 = +y, 16 = bottom, 32 = top | `value` |
 
 ## Map obituaries
 
