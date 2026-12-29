@@ -158,9 +158,9 @@ Will play a map-specific sound so long as the player is within the radius. By de
 
 Looping map sounds play from the match clock, so every player hears the same part of them at the same time.
 
-A map sound fades with distance from full volume at its reference distance, by its attenuation, and is silent from where that falloff reaches the player's `soundmapfloor` (2% of full volume by default): about 800 units away with the default reference distance of 16 and attenuation of 100%, and about 400 at 200%. The **No attenuation** and **No distance** flags turn the falloff off, so those sounds are heard everywhere.
+A sound linked to a [trigger](#trigger), pusher, teleport or anything else that can set it off stays silent until then, and plays once each time. Give it a `duration` in milliseconds to loop it for that long instead, from its beginning. Setting it off again while it's looping starts the time over, but a trigger switching back off doesn't. A sound that has already finished plays again when its trigger switches back off, as with a door closing.
 
-The `duration` attribute is how many milliseconds a looping sound carries on for once the [trigger](#trigger) it's linked to switches it off. `0` uses the trigger's `duration`, or the map's `triggerduration` if that isn't set either, and `-1` is none.
+A map sound fades with distance from full volume at its reference distance, by its attenuation, and is silent from where that falloff reaches the player's `soundmapfloor` (2% of full volume by default): about 800 units away with the default reference distance of 16 and attenuation of 100%, and about 400 at 200%. The **No attenuation** and **No distance** flags turn the falloff off, so those sounds are heard everywhere.
 
 ### Songs and other long sounds
 
@@ -186,7 +186,7 @@ Defines a box-shaped acoustic/reverb zone (`type` environment preset index from 
 
 A teleport entity does exactly what you'd expect. Linking two of these together will act as arrival/destination for a teleport mechanism.
 
-The `wait` attribute is how many milliseconds pass before the same player can use the teleport again, including one they just arrived at. `0` uses the map's `triggerwait` and `-1` is no wait.
+The `wait` attribute is how many milliseconds pass before the same player can use the teleport again, including one they just arrived at. `0` uses the map's `triggerwait` and `-1` is no wait, which sends a player back and forth between two teleports linked both ways until they step clear.
 
 ## Trigger
 
@@ -196,7 +196,7 @@ A trigger is used to create events. For example; A proximity trigger will allow 
 
 Times are in milliseconds, where `0` uses the map's setting (see [Map physics](Physics.md#triggers)) and `-1` is none:
 
-- `duration`: how long the trigger, and whatever it sets off, takes to run. Linked mapmodels, particles and sounds use it unless they have a `duration` of their own.
+- `duration`: how long the trigger, and whatever it sets off, takes to run. Linked mapmodels and particles use it unless they have a `duration` of their own.
 - `wait`: how long before the same player can use the trigger again.
 - `resetscale`: how many times the duration before the trigger resets itself, where `0` uses the map's. A trigger with a `duration` of `-1` resets by the map's duration.
 
