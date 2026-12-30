@@ -89,23 +89,44 @@ The five icon buttons at the bottom left, beside the axis view or above it when 
 
 ## Minimap
 
-The whole map from above, always with +Y up, which puts +X to the left. It marks:
+The whole map from above, at the bottom left. +Y is always up, which puts +X to the left; it doesn't turn with the camera. Its `?` button, shown while the cursor is on it, opens this section.
 
-- The camera: a white arrow, with a cone for what it sees.
+### What it shows
+
+- The camera: a white arrow pointing the way you face, with a cone for what you see. It stays at the edge when you are outside the map.
 - The selected cubes: a blue outline to scale.
-- Selected entities: icons, with lines to the entities they link to. When more than 32 are selected ([`editminimapicons`](../variables/Editing.md#edit-view)) they are dots instead.
-- Hovered entities in yellow, and all others as small grey dots.
+- Selected entities: pink icons, with lines to the entities they link to. When more than 32 are selected ([`editminimapicons`](../variables/Editing.md#edit-view)) they are dots instead.
+- Hovered entities in yellow, whether the cursor is on them in the map or on the minimap, and all others as small grey dots.
 - Other players editing: arrows in their colours.
+- Zoomed in, arrows at the edge point to selected cubes and entities that are out of view.
 
-Use it with the mouse:
+Hover an entity's mark for its type and number.
 
-- Click or drag to move the camera there, keeping its height and direction. This never changes the selection.
-- Right-drag to move the camera from where it is, in the direction you drag. The cursor stays put, so you can keep dragging as far as you like. Scroll while holding the button to move up and down. Zoom in for finer moves.
-- Scroll to zoom in. It then follows the camera, and arrows at the edge point to what is selected out of view. It goes back to the whole map when another map loads.
-- Hover a mark for the entity's type and number.
-- The button in its corner, shown while the cursor is on the minimap, redraws the picture. It lights up when the map has changed since the last time. **Minimap redraw delay** in [Editor settings](#editor-settings) does this by itself after each change.
+### Moving the camera
 
-Turn it off with **Editor minimap** in [Editor settings](#editor-settings). The picture's height, colour and edges are in [Map settings](Map.md#minimap).
+None of these change the selection or the direction you face, and walls don't stop you.
+
+- **Click**, or drag with the left button: move the camera to the cursor, at the same height.
+- **Right-drag**: move the camera from where it is, in the direction you drag. The cursor stays put, so you can keep dragging as far as you like.
+- **Right-drag and scroll**: scroll up to rise and down to sink while holding the right button. Each step is a share of the width shown ([`editminimapheightstep`](../variables/Editing.md#edit-view)).
+
+Zoom in for finer moves and height steps.
+
+### Zooming
+
+Scroll without a button held to zoom in and out, up to 32 times ([`editminimapzoommax`](../variables/Editing.md#edit-view)); [`editminimapzoomstep`](../variables/Editing.md#edit-view) sets how much each step zooms. Zoomed in, it follows the camera, stopping at the edges of the map. The picture gets softer the closer you zoom, but the marks stay sharp. It goes back to the whole map when another map loads.
+
+### Redrawing the picture
+
+The marks are always up to date, but the picture behind them is only drawn again when asked to. The redraw button, shown beside `?` while the cursor is on the minimap, lights up when cubes, map models or the blendmap have changed since. Changes to lighting don't light it, so click it to see those.
+
+To have it done for you, set **Minimap redraw delay** in [Editor settings](#editor-settings): the picture is then drawn again that long after the last change.
+
+### Changing how it looks
+
+- **Editor minimap** in [Editor settings](#editor-settings), or **Show or hide the minimap** in the View menu, turns it on and off. The axis view takes its place when it is off.
+- **Height**, **Colour** and **Leave out clipped edges** in [Map settings](Map.md#minimap) change the picture, both here and for players. Set the height to see inside a map with a roof.
+- The sizes and colours of the marks are the [`editminimap` variables](../variables/Editing.md#edit-view).
 
 ## Action search
 
