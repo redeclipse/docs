@@ -100,6 +100,7 @@ The whole map from above, always with +Y up, which puts +X to the left. It marks
 Use it with the mouse:
 
 - Click or drag to move the camera there, keeping its height and direction. This never changes the selection.
+- Right-drag to move the camera from where it is, in the direction you drag. The cursor stays put, so you can keep dragging as far as you like. Zoom in for finer moves.
 - Scroll to zoom in. It then follows the camera, and arrows at the edge point to what is selected out of view. It goes back to the whole map when another map loads.
 - Hover a mark for the entity's type and number.
 - The button in its corner, shown while the cursor is on the minimap, redraws the picture. It lights up when the map has changed since the last time. **Minimap redraw delay** in [Editor settings](#editor-settings) does this by itself after each change.
