@@ -27,6 +27,7 @@ Secondary fire (`500` ms delay, consumes `5` ammo per shot, so a full magazine i
 - Switch to your Pistol or other loadout weapon while rotating across the map so the `-50` speed penalty does not leave you vulnerable.
 - Wait until opponents are close and in the open before you fire, as a single tap spends the whole magazine.
 - Keep turning to the next opponent and pull down against the recoil. Mind your teammates, as you can't stop.
+- Don't stand still firing at a wall, as bullets that bounce back hurt you too.
 - Bounce secondary shrapnel orbs into enclosed rooms before pushing in.
 
 ### Counterplay
