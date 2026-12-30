@@ -89,7 +89,7 @@ The five icon buttons at the bottom left, beside the axis view or above it when 
 
 ## Minimap
 
-The whole map from above, at the bottom left. +Y is always up, which puts +X to the left; it doesn't turn with the camera. Its `?` button, shown while the cursor is on it, opens this section.
+The whole map from above, at the bottom left. +Y is always up, which puts +X to the left; it doesn't turn with the camera. The `?` button in its corner, shown while the cursor is on it, opens this section.
 
 ### What it shows
 
