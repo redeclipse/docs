@@ -83,6 +83,7 @@ The five icon buttons at the bottom left, beside the axis view or above it when 
 - When there is too little room between the docks, the selection box hides and the rest stack in one column, to leave the map in view.
 - Left of it, the [minimap](#minimap).
 - Above the minimap, the axis view: the X (red), Y (green) and Z (blue) axes as the camera sees them. It takes the minimap's place when that is turned off.
+- Chat, above these boxes: recent messages, which fade. Press `Return` to type one; while you do, scroll with the wheel to read back through older messages.
 - Next to the cursor: while pushing cubes or faces, the count of cubes changed.
 - Info bar, bottom right: what an action just did, such as "Undo map edit". How long it stays and whether it chimes are in [Editor settings](#editor-settings).
 - Status line, along the bottom, each value named: **Camera** position, **Yaw** and **Pitch**; **Entities** (and how many are selected) and **Waypoints**; map **Triangles** and **Vertices**, each with how much is drawn; **Extra vertices**; **Particles**; and on the right **FPS** and the **Slowest frame**. **Show extended render status** adds octree nodes, vertex arrays, draw calls and occlusion queries.
