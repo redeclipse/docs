@@ -521,6 +521,7 @@ The rules of a match: health, damage, spawning, items, teams and scoring.
 | `botmalemixers` | list of mixers for male bots | `list` |
 | `botfemalemixers` | list of mixers for female bots | `list` |
 | `botcolourseed` | random bot properties determined by colour as a seed (bitwise OR) | `name skill model loadout personality` |
+| `botlefthanded` | percentage of bots that are left-handed, decided as each one joins | `percent` |
 | `botrandomcase` | bots randomise the case of the first letter of their name if rnd(botrandomcase) > 0 | `value` |
 | `enemylimit` | maximum number of enemies | `value` |
 | `prizegrenade` | relative chance of a random prize being a grenade | `value` |
