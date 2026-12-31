@@ -99,7 +99,9 @@ The **Transform** group of the entities panel has two switches that mirror a map
 - **Flip horizontally**: swaps its left and right.
 - **Flip vertically**: swaps its top and bottom, turning it over where it stands so it still fills the same height.
 
-Both work before its yaw, pitch and roll, and its collision, shadow and bullet marks flip with it. Any writing on a flipped model reads backwards. Models with animations, such as doors that open, aren't flipped yet. A flipped model still spins the way its spin attributes say.
+Both work before its yaw, pitch and roll, and its collision, shadow and bullet marks flip with it. Any writing on a flipped model reads backwards. A flipped model still spins the way its spin attributes say.
+
+Its animations are mirrored too. A door that swings on its left side swings on its right when flipped horizontally, still towards the same face. To keep the hinge where it is and have the door open the other way, flip it and add 180 to its yaw. Flipped vertically, a door that slides up to open slides down instead, and so does a lift.
 
 Its other flags are in the **Flags** group:
 
