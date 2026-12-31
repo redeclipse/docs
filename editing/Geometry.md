@@ -62,7 +62,7 @@ What happens to the entities:
 
 - Flipping mirrors [mapmodels](Entities.md#mapmodel), using their **Flip horizontally** and **Flip vertically** switches. If the writing on one has to stay readable, turn its switch off again afterwards.
 - Flipping turns everything else that faces a direction, such as decals, player starts, pushers, teleports and rails, to face the mirrored way. The picture on a decal isn't mirrored. Particles only move.
-- Rotating turns the same entities when the selected side is the top or bottom. On any other side they move with the selection but keep facing as they were.
+- Rotating turns the same entities when the selected side is the top or bottom. On any other side they move with the selection but keep facing as they were. The boxes of [physics](Entities.md#physics) and [sound environment](Entities.md#sound-env) entities turn on every side.
 - With entities selected and no cubes, they flip or rotate about their own middle and the cubes stay as they are, so a single mapmodel is mirrored or turned where it stands. The side you point at sets the direction.
 - A mapmodel on a [rail](Entities.md#rail) that changes its pitch won't follow the mirrored path exactly after a flip across the top or bottom.
 
