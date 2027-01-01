@@ -193,6 +193,10 @@ Menus, the HUD and the field of view.
 | `nogore` | 0 = gore is present, 1 = no blood | `value` |
 | `gibfade` | determines the time (in milliseconds) for giblets (body parts) to disappear | `value` |
 | `corpsefade` | how long a dead body stays, counted from the death; 0 = until its owner respawns | `milliseconds` |
+| `corpsepushscale` | multiplier of how hard shots and explosions push dead bodies, 0 = not at all | `value` |
+| `ragdolltouch` | how far outside the points of a ragdoll a shot still counts as touching it | `distance` |
+| `ragdollpushrange` | how far from where a ragdoll is pushed the push is half as strong as it is there | `distance` |
+| `ragdollpushmax` | the fastest a push can get a ragdoll moving | `speed` |
 | `gibelasticity` | determines the coefficient of restituition for giblets (body parts) hitting walls or other surfaces | `value` |
 | `gibrelativity` | determines the factor by which player velocity is transfered to giblets (body parts) upon death | `value` |
 | `gibliquidcoast` | determines the speed at which giblets (body parts) can coast through liquids | `value` |
