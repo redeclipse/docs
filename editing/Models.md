@@ -11,7 +11,7 @@ An IQM exporter can be obtained here: [https://github.com/lsalzman/iqm](https://
 Pick the lastest version of the plugin if using blender 3.0+.
 
 ### Configuration
-Exported models are loaded using a config file. If using the obj format, you will need an obj.cfg file. When using IQM, you will need an iqm.cfg file.
+Exported models are loaded using a config file. If using the obj format, you will need an obj.cfg file. When using IQM, you will need an iqm.cfg file. For how to write model configs and worked examples, see [Model Configs](Model-Configs.md); for the full list of model, LOD and ragdoll commands, see [Model Commands](Model-Commands.md).
 
 An example obj.cfg:
 ```
@@ -62,7 +62,7 @@ Models can be loaded into the game in various ways.
 Mapmodels can be loaded into a map during an editing session by running `mmodel path/to/model`. You can then find it at the last index on the mapmodel entity. When saving the map, `mmodel path/to/model` will be automatically amended to the maps own cfg file. You can also manually edit the map config to register mapmodels for use in a map. See [Map model slots](Entity-Tools.md#map-model-slots) for removing, culling and finding entities using a slot.
 
 ### Player Vanities
-Vanities are defined in `vanities/package.cfg`, and need to be exported as IQM as per requiring a bone for positioning.
+Vanities are defined in `vanities/package.cfg` (see [Player vanities](Model-Commands.md#player-vanities) for `vanitytype` and `addvanity`), and need to be exported as IQM as per requiring a bone for positioning.
 
 To line a vanity up on the player, or a weapon in the first person hands, use the [Model Editor](Model-Editor.md): it shows the change as you make it and saves the `mdl*` lines to paste into the config.
 

@@ -12,6 +12,8 @@ Guides for building maps, models and effects inside Red Eclipse's live editor. P
 - **[Entity Tools](Entity-Tools.md)** - Using the Entities Tool panel: snapping, searching, unifying, linking, templates and map model slots.
 - **[Entities](Entities.md)** - Reference of all 23 entity types, their behaviour and linking rules.
 - **[Models](Models.md)** - Importing OBJ and IQM models, mapmodel configs and player vanities.
+- **[Model Configs](Model-Configs.md)** - How model configs work (`iqm.cfg`, `obj.cfg`, `ragdoll.cfg`), mask channels, worked examples and troubleshooting.
+- **[Model Commands](Model-Commands.md)** - Complete reference of every model, LOD, ragdoll and registration command, plus valid animation names.
 - **[Model Editor](Model-Editor.md)** - Lining up vanities, weapons and attachments on a model and its tags.
 - **[Effects](Fx.md)** - General map effects; see also [Particle FX](Fx-Particle.md), [Other FX](Fx-Other.md) and [FX levels](Fxlevels.md).
 - **[Environment](Environment.md)** - Skyboxes, clouds, atmosphere, fog, sunlight, GI, haze, wind, grass animation, map sounds, sound environments and weather.

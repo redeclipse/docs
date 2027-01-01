@@ -73,3 +73,5 @@ Copy the lines you changed into the model's config, over the lines they replace.
 ## See also
 
 - [Models](Models.md) - Importing models and their configs.
+- [Model Configs](Model-Configs.md) - How model configs work and worked examples.
+- [Model Commands](Model-Commands.md) - Complete reference of model config commands.
