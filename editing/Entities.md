@@ -89,6 +89,8 @@ An entity that can linked to `light` entities, to apply additional effects such 
 
 A map model, i.e. a polygon mesh rendered as md3/md5/obj/iqm which you collide against, cast shadows etc. Mapmodels are useful for interactive objects that may require an animation, or for placing detail within a map for things that cannot be made within the octree. See [Map](Map.md) for map variant details.
 
+Map models can reach past the edges of the map, or sit entirely outside it, which is useful for scenery such as a distant skyline. There they are drawn and cast shadows into the map as usual, but players and shots don't collide with them, and light doesn't bounce off those that are entirely outside.
+
 Two attributes set the timing of a mapmodel linked to a [trigger](#trigger), such as a door, in milliseconds, where `-1` is none:
 
 - `duration`: how long it takes to open or close, where `0` uses the trigger's `duration`, or the map's `triggerduration` if that isn't set either. Its animation speeds up or slows down to fit, unless a [rail](#rail) sets one.
