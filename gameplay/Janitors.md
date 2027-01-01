@@ -1,7 +1,7 @@
 Janitors are flying machines that clean up the map. They belong to no team and leave you alone unless you attack one that has a prize, or cross one that another player has hacked. A match has about one for every three players, up to eight.
 
 ## Collecting junk
-A janitor sucks up the junk that a fight leaves on the floor within about 8 metres: gibs, debris, empty shell casings, lost vanities and dropped items. While it's sucking something up you hear its suction and see the dust whirl into it.
+A janitor sucks up the junk that a fight leaves on the floor within about 8 metres: gibs, debris, empty shell casings, lost vanities and dropped items. It also cleans up bodies that have been lying around for 15 seconds: it hovers over one for about a second, the body dissolves, and it counts as one piece. While it's sucking something up you hear its suction and see the dust whirl into it.
 
 ## Prizes
 After 50 pieces of junk, a janitor has found a prize. You can tell by the alarm and glow it gives off every few seconds, and because it's bigger, wobbles, sputters and throws out scraps. The load also makes it fly at half its usual speed. It carries on collecting, so you have some time to get to it.
