@@ -86,7 +86,7 @@ L %t/discord-ipc-0 - - - - app/com.discordapp.Discord/discord-ipc-0
 
 Join the **Matchmaking queue**. Say how small a match you'd play, 2+, 4+, 6+ or 8+, then carry on with whatever you're doing. Once enough people are waiting, everyone is sent to the same server together, and anyone already on that server counts towards the match, so a server with a couple of players on it fills first.
 
-The queue needs a Red Eclipse account, which only takes an email: register one on the Account page of the game's Player menu, or on the [website](https://redeclipse.net/account/register). Your place is your account's, so you can join from one place and leave or renew from another, and everyone can see who's waiting.
+The queue needs a Red Eclipse account, which only takes an email: register one on the Account page of **Player Setup** in the main menu, or on the [website](https://redeclipse.net/account/register). Your place is your account's, so you can join from one place and leave or renew from another, and everyone can see who's waiting.
 
 You can wait from three places, and they all share one queue:
 
@@ -128,7 +128,7 @@ Only use bright colours with good contrast. A value of -1 will take your profile
 
 ## What is the game objective?
 
-This depends on the current [mode and mutators](gameplay/Modes-and-Mutators.md) of the game, which you can look up any time in the help menu (default key: **F1**). Click the large icons in the help menu to learn more about the rules of the current game. These help menus provide detailed information and tips, of which most can also be read on the wiki. There is also a [guide](gameplay/Index.md) for beginners.
+This depends on the current [mode and mutators](gameplay/Modes-and-Mutators.md) of the game, which you can look up any time under **Documentation** in the main menu (**Game modes**, **Weapons** and **Scoring**). There is also a [guide](gameplay/Index.md) for beginners.
 
 ## Why is my player score negative?
 

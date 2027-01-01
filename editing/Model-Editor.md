@@ -8,7 +8,7 @@ The editor can't be used while connected to a server, and connecting puts every 
 
 ## Opening it
 
-Choose **Dev Tools** in the main menu, then **Model Editor**, or type `/modeleditor` in the console. `/modeleditor <model>` opens it on that model, such as `/modeleditor actors/player/male/hwep`.
+Choose **Dev Tools** in the main menu, then **Model Editor**.
 
 The editor remembers what you had on screen (the host model, its attachments and animation, and the save file) for next time.
 

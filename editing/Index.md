@@ -1,4 +1,4 @@
-Guides for building maps, models and effects inside Red Eclipse's live editor. Press `F1` over any Tool panel in edit mode to open its page here.
+Guides for building maps, models and effects inside Red Eclipse's live editor. Click **Help** on the toolbar, click **?** on any Tool panel, or press `F1` while hovering a panel in edit mode to open its page here.
 
 ## Pages
 

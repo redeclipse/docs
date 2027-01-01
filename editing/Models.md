@@ -40,7 +40,7 @@ Within blender:
 
 save your mesh.obj file to the same folder as your obj.cfg
 
-A correctly configured example of a model can be found here; Download this [map](https://github.com/redeclipse/docs/raw/master/editing/monkey-map.rar) and [model](https://github.com/redeclipse/docs/raw/master/editing/monkey-model.rar). Extract the two folders to the root directory of your [local data folder](../FAQ.md#where-do-i-find-screenshots-logs-and-other-user-data). Load the example map in game with by running `map monkey` at the console. You should see Blender's default monkey mesh present within the map.
+A correctly configured example of a model can be found here: download this [map](https://github.com/redeclipse/docs/raw/master/editing/monkey-map.rar) and [model](https://github.com/redeclipse/docs/raw/master/editing/monkey-model.rar). Extract the two folders to the root directory of your [local data folder](../FAQ.md#where-do-i-find-screenshots-logs-and-other-user-data), then open **Dev Tools** → **Map Editor** from the main menu and double-click **monkey** under **Other maps**. You should see Blender's default monkey mesh present within the map.
 
 #### iqm
 This example uses a mesh exported for use as an iqm model.
@@ -59,7 +59,7 @@ You can now export your model to iqm, make sure the mesh and the armature is sel
 Models can be loaded into the game in various ways.
 
 ### Mapmodels
-Mapmodels can be loaded into a map during an editing session by running `mmodel path/to/model`. You can then find it at the last index on the mapmodel entity. When saving the map, `mmodel path/to/model` will be automatically amended to the maps own cfg file. You can also manually edit the map config to register mapmodels for use in a map. See [Map model slots](Entity-Tools.md#map-model-slots) for removing, culling and finding entities using a slot.
+To add a mapmodel to a map during an editing session, click **New** above the map model list in the **Entities** Tool panel (or open **Tools** → **Add a new map model** in the menu bar) and enter the model's path under `models/`. It appears at the end of the map model list on `mapmodel` entities, and saving the map writes its `mmodel` entry to the map's `.cfg` file automatically. You can also register mapmodels directly in the map's `.cfg` file. See [Map model slots](Entity-Tools.md#map-model-slots) for removing, culling and finding entities using a slot.
 
 ### Player Vanities
 Vanities are defined in `vanities/package.cfg` (see [Player vanities](Model-Commands.md#player-vanities) for `vanitytype` and `addvanity`), and need to be exported as IQM as per requiring a bone for positioning.
