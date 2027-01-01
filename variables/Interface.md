@@ -176,6 +176,7 @@ Menus, the HUD and the field of view.
 | `specmode` | 0 = float, 1 = tv | `value` |
 | `waitmode` | camera while waiting to respawn;<br>0 = float, 1 = tv | `value` |
 | `deathcamstyle` | 0 = no follow, 1 = follow attacker, 2 = follow self | `value` |
+| `deathcamfollow` | how long the death camera takes to catch up with your body, or your head once you are blown apart, in milliseconds;<br>0 = stays where you died | `value` |
 | `zoomdefault` | -1 = last used, else defines default level | `value` |
 | `zoomscroll` | 0 = stop at min/max, 1 = go to opposite end | `value` |
 | `showpresence` | 0 = never show join/leave, 1 = show only during game, 2 = show when connecting/disconnecting | `value` |
