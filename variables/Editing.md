@@ -47,6 +47,8 @@ Editing maps: entities, the map's settings, its lighting and sky, textures and m
 | `lodmodelmargin` | sets how much smaller than its switching size a model has to get before it loses detail, as a fraction of that size, so it doesn't flicker between the two | `value` |
 | `mdllod` | sets a simpler version of the model to use beyond this distance at 1080p, and nearer or further at other views | `name distance` |
 | `mdllodpixels` | sets a simpler version of the model to use when it is narrower on screen than this many pixels | `name pixels` |
+| `mdlcullpixels` | sets how many pixels wide scenery has to be on screen to be drawn, 0 for any size | `pixels` |
+| `mdlculldissolve` | sets how much wider than `mdlcullpixels` scenery starts to dissolve, as a fraction of it, 0 to disappear at once | `value` |
 | `modeleditor` | opens the Model Editor, on the given host model when given one | `[model]` |
 | `modeledithost` | sets the Model Editor's host model, kept for next time | `model` |
 | `modeleditattached` | sets the models the Model Editor attaches to its host, as pairs of model and tag, kept for next time | `list` |
