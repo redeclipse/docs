@@ -186,7 +186,7 @@ Menus, the HUD and the field of view.
 | `showrealtime` | toggles display of local real time beneath gameplay time | `boolean` |
 | `deathanim` | 0 = hide player when dead, 1 = old death animation, 2 = ragdolls, 3 = ragdolls, but hide in duel/survivor | `value` |
 | `corpselimit` | how many dead bodies can stay behind after their owners respawn or leave, the oldest going first; 0 = none, so a body goes when its owner respawns | `value` |
-| `deathfade` | 0 = don't fade out dead players, 1 = fade them out | `value` |
+| `deathfade` | whether dead players and their bodies dissolve as they go; 0 = they vanish all at once, 1 = they dissolve | `value` |
 | `bloodsize` | sets the size of blood splatter | `value` |
 | `bloodfade` | determines the time (in milliseconds) for blood stains to disappear | `value` |
 | `bloodscale` | determines the multiplier for blood droplets shed when taking damage | `value` |
