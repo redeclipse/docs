@@ -18,7 +18,7 @@ Affinities are entities that set the positional location of flags, capture point
 These are usually placed with `modes` and `muts` set to the corresponding bitwise value for specific game modes / mutators.
 
 - **id**: the layout the affinity belongs to, like the id of a player start, weapon or actor. A map can hold up to 16 layouts, numbered 1 to 16, and each match plays one of them, picked at random from those the map uses. Entities with an id of 0 are in every layout.
-- **name**: the number of the `point_N` alias that names a [Defend and Control](../gameplay/Defend-Control.md) point, so `mapalias point_2 [Lab]` in the map's cfg names every affinity whose name is 2 "Lab".
+- **name**: the number of the `point_N` alias that names a [Defend and Control](../gameplay/modes/Defend-Control.md) point, so `mapalias point_2 [Lab]` in the map's cfg names every affinity whose name is 2 "Lab".
 
 ## Camera
 
@@ -41,7 +41,7 @@ With nobody to watch, such as on an empty server, SpecTV tours the map with its 
 
 **New** → **Game entities** → **checkpoint**
 
-The `checkpoint` entity is used to track progress in the [Speedrun](../gameplay/Speedrun.md) game mode. When a player dies during Speedrun, they respawn at the last checkpoint.
+The `checkpoint` entity is used to track progress in the [Speedrun](../gameplay/modes/Speedrun.md) game mode. When a player dies during Speedrun, they respawn at the last checkpoint.
 
 ## Decal
 
@@ -75,7 +75,7 @@ The `light` entity is used to add point lights. They can be configured with the 
 | 10 | modes    | Bitmask of game modes where the light appears
 | 11 | muts     | Bitmask of mutators where the light appears
 | 12 | variant  | Determines if the entity appears in both map variants (`0`), normal (`1`), or alternate (`2`)
-| 13 | fxlevel  | Determines if the entity is rendered based on the user's [map effects](Fxlevels.md) setting
+| 13 | fxlevel  | Determines if the entity is rendered based on the user's [map effects](fx/Levels.md) setting
 
 ## Lightfx
 
@@ -87,7 +87,7 @@ An entity that can linked to `light` entities, to apply additional effects such 
 
 **New** → **Environment entities** → **mapmodel**
 
-A map model, i.e. a polygon mesh rendered as md3/md5/obj/iqm which you collide against, cast shadows etc. Mapmodels are useful for interactive objects that may require an animation, or for placing detail within a map for things that cannot be made within the octree. See [Information for v2](../Information-for-v2.md#variants) for palette details.
+A map model, i.e. a polygon mesh rendered as md3/md5/obj/iqm which you collide against, cast shadows etc. Mapmodels are useful for interactive objects that may require an animation, or for placing detail within a map for things that cannot be made within the octree. See [Map](Map.md) for map variant details.
 
 Two attributes set the timing of a mapmodel linked to a [trigger](#trigger), such as a door, in milliseconds, where `-1` is none:
 
@@ -168,7 +168,7 @@ Entities can be linked to a rail, enabling them to move around the map along con
 
 **New** → **Game entities** → **route**
 
-The `route` entities are used to add possible paths that the player can follow to complete a lap in [Speedrun](../gameplay/Speedrun.md) mode.
+The `route` entities are used to add possible paths that the player can follow to complete a lap in [Speedrun](../gameplay/modes/Speedrun.md) mode.
 
 These are easier to place by turning on **Drop route nodes** in the **Route** section of the **Entities** Tool panel, similar to how [waypoints](Waypoints.md) are placed.
 
@@ -240,7 +240,7 @@ The `state` changes how it does that:
 
 **New** → **Game entities** → **weapon**
 
-The `weapon` entity is used to place [weapon](../gameplay/Weapons-Guide.md) spawns within a map.
+The `weapon` entity is used to place [weapon](../gameplay/weapons/Index.md) spawns within a map.
 
 ## Wind
 

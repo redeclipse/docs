@@ -12,7 +12,7 @@ The best way to play Red Eclipse is by downloading it through <span class="fab f
 Red Eclipse is available for download at no cost.
 
 - The [latest release](https://redeclipse.net/download) can be downloaded for all supported operating systems.
-- GNU/Linux users can also use the [AppImage](AppImages.md).
+- GNU/Linux users can also use the [AppImage](Install-Guide.md#appimage).
 - Or [build from source](Install-Guide.md#building-from-source) using the developmental [Git version](https://redeclipse.net/devel), which is hosted by [GitHub](https://github.com/redeclipse/base).
 
 These are the only official sources. Packages from Linux distributions, the AUR, BSD ports and other third parties are not maintained or supported by the Red Eclipse development team, see the [Install Guide](Install-Guide.md#important-notice-about-unofficial-packages).
@@ -128,11 +128,11 @@ Only use bright colours with good contrast. A value of -1 will take your profile
 
 ## What is the game objective?
 
-This depends on the current [mode and mutators](gameplay/Modes-and-Mutators.md) of the game, which you can look up any time under **Documentation** in the main menu (**Game modes**, **Weapons** and **Scoring**). There is also a [guide](gameplay/Index.md) for beginners.
+This depends on the current [mode and mutators](gameplay/modes/Index.md) of the game, which you can look up any time under **Documentation** in the main menu (**Game modes**, **Weapons** and **Scoring**). There is also a [guide](gameplay/Index.md) for beginners.
 
 ## Why is my player score negative?
 
-Be careful not to shoot your team mates, especially when using explosive weapons. Each team kill subtracts six points. Team kills on [flag carriers](gameplay/Capture-the-Flag.md) or [bombers](gameplay/Bomber-Ball.md) even double this penalty. For details, see [Scoring System](gameplay/Scoring-System.md).
+Be careful not to shoot your team mates, especially when using explosive weapons. Each team kill subtracts six points. Team kills on [flag carriers](gameplay/modes/Capture-the-Flag.md) or [bombers](gameplay/modes/Bomber-Ball.md) even double this penalty. For details, see [Scoring System](gameplay/Scoring-System.md).
 
 ## dm, pzap, gg - what did they just say?
 
@@ -140,7 +140,7 @@ For frequently used abbreviations and player slang, see [glossary](Glossary.md).
 
 ## What are those symbols near player names?
 
-These are the [privileges](server-how-to/Privileges.md) or ranks of registered players.
+These are the [privileges](server/Privileges.md) or ranks of registered players.
 
 ## Why is there a timer when I get killed?
 
@@ -152,7 +152,7 @@ It is easy to hit someone with a shotgun, but the weapon is really only effectiv
 
 ## How did they take away their own flag?
 
-In [capture](gameplay/Capture-the-Flag.md) games, you can press **F** (per default) to pick up the flag in your own base, so the enemy cannot reach it that easily. The same button can also be used to drop a flag you carry, be it yours or the enemy's.
+In [capture](gameplay/modes/Capture-the-Flag.md) games, you can press **F** (per default) to pick up the flag in your own base, so the enemy cannot reach it that easily. The same button can also be used to drop a flag you carry, be it yours or the enemy's.
 
 ## Why are there no health pickups?
 

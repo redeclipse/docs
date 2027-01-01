@@ -56,7 +56,7 @@ With a compatible entity selection, a live viewport preview of the active entity
 - **Position**: X, Y, Z coordinates (or move offset when **Incremental** is on).
 - The entity type's dedicated editor (all 23 types have one: `light`, `lightfx`, `mapmodel`, `envmap`, `particles`, `sound`, `soundenv`, `decal`, `wind`, `rail`, `camera`, `mapui`, `playerstart`, `weapon`, `teleport`, `actor`, `trigger`, `pusher`, `physics`, `worldcol`, `affinity`, `checkpoint` and `route`).
 - Hold `1`–`9` (or `0` for attribute 10) + wheel to step attributes 1–10 directly, or press `.` to edit via [`entset`](../variables/Editing.md).
-- Common groups shared across types include **Palette** (**Type**, **Id**, **Enforce**), **Variant** (**Map variant** and **FX Level** 1–3; see [Fxlevels](Fxlevels.md)), **Game mode** / **Game mutators** (with **Normal** / **Inverted**), and **Flags**.
+- Common groups shared across types include **Palette** (**Type**, **Id**, **Enforce**), **Variant** (**Map variant** and **FX Level** 1–3; see [Fxlevels](fx/Levels.md)), **Game mode** / **Game mutators** (with **Normal** / **Inverted**), and **Flags**.
 
 For what each entity type's attributes mean, see [Entities](Entities.md).
 
@@ -100,7 +100,7 @@ Click **Templates** in the **Entities** Tool panel or open **Tools** → **Entit
 - **Cull from here** (offline only): remove unused map model slots from this one to the end of the list.
 - **Select entities using it**: select every `mapmodel` entity using that slot. Also available online.
 
-**Add a new map model**, **Cull map models** (removes all unused map model slots) and **Remove all map models** (removes every slot when none is in use) are in the **Tools** menu bar menu. All three are offline only, and culling or removing can't be undone. See [Models](Models.md#mapmodels) for loading models into a map.
+**Add a new map model**, **Cull map models** (removes all unused map model slots) and **Remove all map models** (removes every slot when none is in use) are in the **Tools** menu bar menu. All three are offline only, and culling or removing can't be undone. See [Models](models/Index.md#mapmodels) for loading models into a map.
 
 ## Linking entities
 

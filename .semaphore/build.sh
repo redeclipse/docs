@@ -39,9 +39,15 @@ semabuild_redirect() {
 }
 
 semabuild_build() {
+    local m n o p q r d t s u w x c f e g
     m=`echo "${2}" | sed -e "s/^\(.*\)\.\([^.]*\)$/\1/"`
     n=`echo "${2}" | sed -e "s/^\(.*\)\.\([^.]*\)$/\2/"`
     o=`echo "${m}" | sed -e "s/^\(.\).*$/\1/"`
+
+    # Skip repo-only markdown files (Readme.md, AGENTS.md, CLAUDE.md, _*.md)
+    case "${2}" in
+        Readme.md|README.md|AGENTS.md|CLAUDE.md) return 0 ;;
+    esac
 
     if [ "${o}" != "_" ] && [ "${n}" = "md" ]; then
         if [ "$(head -n 1 "${3}")" = "---" ]; then
@@ -84,11 +90,32 @@ semabuild_build() {
         # the names a page had before it was renamed, and older addresses still linked from elsewhere
         case "${m}" in
             Index) w="Home"; x="/docs/Main_Page/ /wiki/ /wiki/Main_Page/" ;;
+            Install-Guide) w="AppImages"; x="" ;;
             variables/Index) w="variables/Variables variables/Variables-home"; x="" ;;
             gameplay/Index) w="gameplay/Gameplay-Guide"; x="" ;;
+            gameplay/modes/Index) w="gameplay/Modes-and-Mutators Mutator-Tips"; x="" ;;
+            gameplay/modes/Speedrun) w="gameplay/Speedrun"; x="/docs/gameplay/Race/ /docs/gameplay/race/ /wiki/gameplay_Race/ /wiki/race/" ;;
+            gameplay/modes/*) w="gameplay/$(basename "${m}")"; x="" ;;
+            gameplay/weapons/Index) w="gameplay/Weapons-Guide"; x="" ;;
+            gameplay/weapons/*) w="gameplay/Weapon-$(basename "${m}")"; x="" ;;
+            editing/models/Index) w="editing/Models"; x="" ;;
+            editing/models/Configs) w="editing/Model-Configs"; x="" ;;
+            editing/models/Commands) w="editing/Model-Commands"; x="" ;;
+            editing/models/Editor) w="editing/Model-Editor"; x="" ;;
+            editing/fx/Index) w="editing/Fx"; x="" ;;
+            editing/fx/Particle) w="editing/Fx-Particle"; x="" ;;
+            editing/fx/Other) w="editing/Fx-Other"; x="" ;;
+            editing/fx/Levels) w="editing/Fxlevels"; x="" ;;
             maps/Index) w="Official-Maps"; x="" ;;
-            server-how-to/Index) w="server-how-to/Server-Setup"; x="" ;;
-            gameplay/Speedrun) w=""; x="/docs/gameplay/Race/ /docs/gameplay/race/ /wiki/gameplay_Race/ /wiki/race/" ;;
+            maps/former/Index) w="Former-Maps"; x="/docs/maps-old/" ;;
+            maps/former/*) w="maps-old/$(basename "${m}")"; x="" ;;
+            server/Index) w="server-how-to/Index"; x="/docs/server-how-to/" ;;
+            server/Setup) w="server-how-to/Server-Setup"; x="" ;;
+            server/Admin-Guide) w="server-how-to/Admin-Guide"; x="" ;;
+            server/Privileges) w="server-how-to/Privileges"; x="" ;;
+            server/Game-Filters) w="server-how-to/Server-GameFilters"; x="" ;;
+            server/HTTPS) w="server-how-to/Server-HTTPS"; x="" ;;
+            server/Web-API-Guide) w="Web-API-Guide"; x="" ;;
             *) w=""; x="" ;;
         esac
 
@@ -110,7 +137,7 @@ semabuild_build() {
         echo "{:toc}" >> "${1}"
 
         c=`cat "${3}"`
-        f=`echo "${c}" | sed -e "s/)/)\n/g" | grep "\[.*\]\([^:]*.md\)" | sed -e "s/.*\[\([^]]*\)\](\([^):]*\))$/\2/;s/^\([^#]*\)#.*$/\1/" | sort | uniq`
+        f=`echo "${c}" | grep -oE '\[[^]]*\]\([^):[:space:]]+\.md(#[^)[:space:]]*)?\)' | sed -e "s/^\[[^]]*\](\([^)#]*\).*)$/\1/" | sort -u`
         for d in ${f}; do
             echo -n "LINK CHECK: ${d} .. "
             if [ -n "${d}" ] && [ ! -e "${d}" ]; then
@@ -122,37 +149,49 @@ semabuild_build() {
             fi
         done
 
-        # a link to an Index.md goes to its folder, where the page is served
-        echo "${c}" | sed -e "s/\](Index\.md)/](.\/)/g;s/\](Index\.md#\([^)]*\))/](.\/#\L\1)/g;s/\](\([^)#]*\/\)Index\.md)/](\1)/g;s/\](\([^)#]*\/\)Index\.md#\([^)]*\))/](\1#\L\2)/g;s/\](\([^)]*\)\.md)/](\1)/g;s/\](\([^#)]*\)\.md#\([^)]*\))/](\1#\L\2)/g;s/](https\?:\/\/\(www\.\)\?redeclipse\.net/](/g" >> "${1}"
+        # a link to an Index.md goes to its folder, where the page is served; rewrite both Markdown and HTML .md links
+        echo "${c}" | sed -e "s/\](Index\.md)/](.\/)/g;s/\](Index\.md#\([^)]*\))/](.\/#\L\1)/g;s/\](\([^)#]*\/\)Index\.md)/](\1)/g;s/\](\([^)#]*\/\)Index\.md#\([^)]*\))/](\1#\L\2)/g;s/\](\([^)]*\)\.md)/](\1)/g;s/\](\([^#)]*\)\.md#\([^)]*\))/](\1#\L\2)/g;s/href=\"Index\.md\"/href=\".\/\"/g;s/href=\"\([^\"#]*\/\)Index\.md\"/href=\"\1\"/g;s/href=\"\([^\"#]*\)\.md\"/href=\"\1\"/g;s/](https\?:\/\/\(www\.\)\?redeclipse\.net/](/g" >> "${1}"
     fi
+}
+
+semabuild_dir() {
+    local rel="${1}" i sub
+    for i in *; do
+        [ -e "${i}" ] || continue
+        if [ -d "${i}" ]; then
+            if [ -z "${rel}" ] && [ "${i}" = "images" ]; then
+                cp -rv "${i}" "${SEMABUILD_DESTDOCS}/"
+            else
+                sub="${rel:+${rel}/}${i}"
+                pushd "${i}" > /dev/null || return 1
+                mkdir -pv "${SEMABUILD_DESTDOCS}/${sub}"
+                semabuild_dir "${sub}" || return 1
+                popd > /dev/null || return 1
+            fi
+        else
+            sub="${rel:+${rel}/}${i}"
+            semabuild_build "${SEMABUILD_DESTDOCS}/${sub}" "${sub}" "${i}" || return 1
+        fi
+    done
+    return 0
 }
 
 semabuild_process() {
     pushd "${SEMABUILD_GIT}" || return 1
-    for i in *; do
-        if [ -d "${i}" ]; then
-            if [ "${i}" = "images" ]; then
-                cp -rv "${i}" "${SEMABUILD_DESTDOCS}/"
-            else
-                pushd "${i}" || return 1
-                mkdir -pv "${SEMABUILD_DESTDOCS}/${i}"
-                for j in *; do
-                    if [ ! -d "${j}" ]; then
-                        semabuild_build "${SEMABUILD_DESTDOCS}/${i}/${j}" "${i}/${j}" "${j}" || return 1
-                    fi
-                done
-                popd || return 1
-            fi
-        else
-            semabuild_build "${SEMABUILD_DESTDOCS}/${i}" "${i}" "${i}" || return 1
-        fi
-    done
+    semabuild_dir "" || return 1
     popd || return 1
 
-    # Remove every published file, at any depth, whose source no longer exists.
+    # Remove every published file, at any depth, whose source no longer exists or is excluded.
     pushd "${SEMABUILD_DESTDOCS}" || return 1
     find . -type f | sort | while IFS= read -r i; do
         i="${i#./}"
+        case "${i}" in
+            Readme.md|README.md|AGENTS.md|CLAUDE.md)
+                echo "REMOVE: ${i}"
+                git rm -q -- "${i}" || exit 1
+                continue
+                ;;
+        esac
         if [ ! -e "${SEMABUILD_GIT}/${i}" ]; then
             echo "REMOVE: ${i}"
             git rm -q -- "${i}" || exit 1
@@ -166,12 +205,7 @@ semabuild_process() {
 semabuild_update() {
     pushd "${SEMABUILD_DESTPWD}" || return 1
 
-    git add * || return 1
-    for i in *; do
-        if [ -d "${i}" ] && [ "${i}" != ".git" ] && [ "${i}" != "bits" ]; then
-            git add "${i}"/* || return 1
-        fi
-    done
+    git add -A docs || return 1
 
     git commit -a -m "Build docs:${SEMAPHORE_WORKFLOW_NUMBER} from ${SEMAPHORE_GIT_SHA}" || return 1
     git pull --rebase || return 1
