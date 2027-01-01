@@ -7,7 +7,7 @@ Hosting one or more Red Eclipse servers on your system will require a decent ban
 ### Using the server shipped with Red Eclipse
 
 #### Windows
-1. Copy the [servinit.cfg](https://raw.githubusercontent.com/redeclipse/base/master/doc/examples/servinit.cfg) example template from `doc\examples` to the root Red Eclipse directory (copy to the same directory as `redeclipse_server.bat`).
+1. Copy the [servinit.cfg](https://raw.githubusercontent.com/redeclipse/base/master/src/doc/examples/servinit.cfg) example template from `doc\examples` to the root Red Eclipse directory (copy to the same directory as `redeclipse_server.bat`).
 1. Edit these files with a text editor as appropriate, see [Configuration Files](#configuration-files) for more.
 1. Start the server by executing `redeclipse_server.bat`.
 
@@ -15,7 +15,7 @@ Hosting one or more Red Eclipse servers on your system will require a decent ban
 
 ##### Installed
 This is normally the case if you installed Red Eclipse via your package manager, or using the "system-install" make target.
-1. Copy the [servinit.cfg](https://raw.githubusercontent.com/redeclipse/base/master/doc/examples/servinit.cfg) example template from `/usr/share/doc/redeclipse/examples/` to your homedir (`~/.redeclipse/` by default), using:
+1. Copy the [servinit.cfg](https://raw.githubusercontent.com/redeclipse/base/master/src/doc/examples/servinit.cfg) example template from `/usr/share/doc/redeclipse/examples/` to your homedir (`~/.redeclipse/` by default), using:
 ```sh
 cp /usr/share/doc/redeclipse/examples/servinit.cfg ~/.redeclipse/
 ```
@@ -28,7 +28,7 @@ redeclipse-server
 ##### From Unpacked Tarball
 This is the case if you are running Red Eclipse directly from the unpacked release archive.
 
-1. Copy the [servinit.cfg](https://raw.githubusercontent.com/redeclipse/base/master/doc/examples/servinit.cfg) example template located in `doc/examples` either to your homedir:
+1. Copy the [servinit.cfg](https://raw.githubusercontent.com/redeclipse/base/master/src/doc/examples/servinit.cfg) example template located in `doc/examples` either to your homedir:
 ```sh
 cp doc/examples/servinit.cfg ~/.redeclipse/
 ```
@@ -69,7 +69,7 @@ The [Docker image](https://github.com/IceflowRE/redeclipse-server-image) from Ic
 The configuration files are written in CubeScript; lines starting with `//` are ignored. If you want to configure a setting, remove the `//` in front of it and change its value.
 
 ### servinit.cfg
-[servinit.cfg](https://raw.githubusercontent.com/redeclipse/base/master/doc/examples/servinit.cfg) contains the configuration settings for a Red Eclipse server. Settings defined in `servinit.cfg` become the server's defaults, and using `resetvars` restores those defaults.
+[servinit.cfg](https://raw.githubusercontent.com/redeclipse/base/master/src/doc/examples/servinit.cfg) contains the configuration settings for a Red Eclipse server. Settings defined in `servinit.cfg` become the server's defaults, and using `resetvars` restores those defaults.
 
 #### Admin Password
 - The admin password can (and should!) be set using:
@@ -121,7 +121,7 @@ You can change the "openness" of your server; i.e., allowing anyone to claim loc
 
 ### Server Customization
 - For information on how to limit modes and mutators please see [Game Filters](Game-Filters.md)
-- For an example `servinit.cfg` configuration see [doc/examples/servinit.cfg](https://github.com/redeclipse/base/blob/master/doc/examples/servinit.cfg)
+- For an example `servinit.cfg` configuration see [src/doc/examples/servinit.cfg](https://github.com/redeclipse/base/blob/master/src/doc/examples/servinit.cfg)
 - For information on server and game variables, see the [server variables](../variables/Server.md) and the rest of the [variables](../variables/Index.md)
 
 ## Forwarding Ports

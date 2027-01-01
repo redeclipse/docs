@@ -1,6 +1,5 @@
 ## Submachine Gun
 
-[Click here to return to the main page.](Index.md)
 
 <img src="../../images/weapons/weaponsguide/smg.png" height="300px"/>
 

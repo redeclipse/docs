@@ -1,6 +1,5 @@
 ## Jet Chainsaw
 
-[Click here to return to the main page.](Index.md)
 
 <img src="../../images/weapons/jetsaw.png" width="128px"/>
 

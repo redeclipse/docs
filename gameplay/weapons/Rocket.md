@@ -1,6 +1,5 @@
 ## Rocket Launcher
 
-[Click here to return to the main page.](Index.md)
 
 <img src="../../images/weapons/weaponsguide/rocket.png" height="300px"/>
 

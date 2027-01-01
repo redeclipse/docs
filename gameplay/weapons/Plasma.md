@@ -1,6 +1,5 @@
 ## Plasma Inductor
 
-[Click here to return to the main page.](Index.md)
 
 <img src="../../images/weapons/weaponsguide/plasma.png" height="300px"/>
 

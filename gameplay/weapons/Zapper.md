@@ -1,6 +1,5 @@
 ## Electro Zapper
 
-[Click here to return to the main page.](Index.md)
 
 <img src="../../images/weapons/weaponsguide/zapper.png" height="300px"/>
 

@@ -1,6 +1,5 @@
 ## Eclipse Rod
 
-[Click here to return to the main page.](Index.md)
 
 <img src="../../images/weapons/eclipse.png" width="128px"/>
 

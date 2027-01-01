@@ -1,6 +1,5 @@
 ## Shock Mine
 
-[Click here to return to the main page.](Index.md)
 
 <img src="../../images/weapons/weaponsguide/mine.png" height="300px"/>
 

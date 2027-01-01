@@ -1,6 +1,5 @@
 ## Super Shotgun
 
-[Click here to return to the main page.](Index.md)
 
 <img src="../../images/weapons/weaponsguide/shotgun.png" height="300px"/>
 

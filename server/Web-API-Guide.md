@@ -297,9 +297,9 @@ Errors:
 | 404 | No such listed server holds a link to the master |
 | 429 | Too many failed attempts, more than 8 sessions waiting on servers for one sign-in, or `too many sessions asked for, try again in a minute`: one sign-in asks for at most `mastersigninsessions` (60) a minute, here and on the master together |
 | 501 | `this server doesn't support sessions from the master`: an older server, which can't be signed in on |
+| 502, 504 | The server's link closed, or it didn't answer within 10 seconds |
 
 `POST /api/v1/signin/session`, with no server named, gives a session on the master's own Web API, in the same form without `local`. Open the [live list](#websocket-apiv1live) with it to queue as the account in the [Matchmaking queue](#the-matchmaking-queue). It ends with the remembered sign-in that made it, and lapses unused like any other session. As on a server, a sign-in holds one, and asking again gives the same token back. When the master holds `httpsessionmax` sessions it answers 503 `the master has too many sessions, try again later` to an account below moderator, and it answers 429 past `mastersigninsessions` a minute, as above.
-| 502, 504 | The server's link closed, or it didn't answer within 10 seconds |
 
 ### Failed attempts
 

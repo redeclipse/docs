@@ -1,6 +1,5 @@
 ## Flame Thrower
 
-[Click here to return to the main page.](Index.md)
 
 <img src="../../images/weapons/weaponsguide/flamer.png" height="300px"/>
 

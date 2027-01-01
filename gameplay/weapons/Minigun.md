@@ -1,6 +1,5 @@
 ## Heavy Minigun
 
-[Click here to return to the main page.](Index.md)
 
 <img src="../../images/weapons/minigun.png" width="128px"/>
 

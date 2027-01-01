@@ -1,6 +1,5 @@
 ## Energy Sword
 
-[Click here to return to the main page.](Index.md)
 
 <img src="../../images/weapons/weaponsguide/sword.png" height="300px"/>
 

@@ -1,6 +1,5 @@
 ## Trident
 
-[Click here to return to the main page.](Index.md)
 
 <img src="../../images/weapons/trident.png" width="128px"/>
 

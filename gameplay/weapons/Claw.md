@@ -1,6 +1,5 @@
 ## Claw Attack
 
-[Click here to return to the main page.](Index.md)
 
 <img src="../../images/weapons/claw.png" width="128px"/>
 
