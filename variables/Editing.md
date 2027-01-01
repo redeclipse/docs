@@ -44,6 +44,7 @@ Editing maps: entities, the map's settings, its lighting and sky, textures and m
 | `lodmodels` | turns on using simpler versions of models when they are small on screen | `boolean` |
 | `lodmodelshadow` | sets how many levels simpler map models are in shadows than they are on screen | `value` |
 | `lodmodelscale` | sets how large models count as on screen when choosing their detail, higher keeps detail further away | `value` |
+| `lodmodelmargin` | sets how far past the size a model switches to less detail at it has to shrink before it does, so it doesn't flicker between the two | `value` |
 | `mdllod` | sets a simpler version of the model to use beyond this distance at 1080p, and nearer or further at other views | `name distance` |
 | `mdllodpixels` | sets a simpler version of the model to use when it is narrower on screen than this many pixels | `name pixels` |
 | `modeleditor` | opens the Model Editor, on the given host model when given one | `[model]` |
