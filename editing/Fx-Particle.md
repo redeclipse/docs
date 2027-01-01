@@ -63,6 +63,7 @@ Following pre-defined particles are available for use:
 | $PART_MUZZLE_FLARE       | 48    | Flare                |
 | $PART_LIGHTNING_FLARE    | 49    | Flare                |
 | $PART_LIGHTZAP_FLARE     | 50    | Flare                |
+| $PART_TRACER             | -     | Flare                |
 | $PART_MUZZLE_FLASH       | 51    |                      |
 | $PART_SNOW               | 52    |                      |
 | $PART_TEXT               | 53    | Text                 |
@@ -95,11 +96,39 @@ Those properties are only available when the effect type is particle.
 | gravity        | Float        | -FLT_MAX                | 0                    | FLT_MAX             | Random, Lerp | Particle gravity                                           |
 | text           | String       | [n/a]                   |                      | [n/a]               |              | Text                                                       |
 | parttrack      | Integer      | 0                       | 1                    | 1                   |              | Follow entity position (when not using offsets)            |
+| tracercore     | Float        | 0                       | 0.35                 | 1                   | Random, Lerp | How much of a tracer's width is its core                   |
+| tracersoft     | Float        | 0                       | 1                    | 1                   | Random, Lerp | How much of a tracer's glow fades out towards the edge     |
+| tracereven     | Float        | 0                       | 0                    | 1                   | Random, Lerp | How even a tracer's width looks from end to end            |
+| tracerglow     | Float        | 0                       | 1                    | 1                   | Random, Lerp | How bright a tracer's glow is next to its core             |
+| tracercolour   | Colour       | 0                       | 255                  | 255                 | Random, Lerp | Colour of a tracer's core                                  |
 
 **NOTE ON `parttrack`: This property makes particles follow a bound entity's position (when an entity calls an FX emitter, it's considered bound to it). There are two main motivations to use this mechanism:**
 
  * Making long-fade particles (single/explosion/flare/text) follow the entity's position.
  * Dealing with model tag positions, being always one frame behind (such as when creating muzzle effects for weapons).
+
+## Tracers
+
+`$PART_TRACER` is a glowing bar with round ends, for bullets and beams. It has no texture: its shape is worked out for each pixel, so it stays clean at any length and looks round when it comes straight at you. Use it with `$FX_PARTTYPE_FLARE`:
+
+```
+fxpropi parttype $FX_PARTTYPE_FLARE
+fxpropi part $PART_TRACER
+fxpropi colorized $FX_COLORIZE_PARAM
+fxpropi fade 1
+fxpropf partsize 0.16
+fxpropf shapesize 0
+fxpropf tracercore 0.25
+fxpropf tracerglow 0.5
+fxpropf tracereven 0.5
+```
+
+ * `partsize` is half its width, glow included, and its colour is the glow's.
+ * `tracercore` is the share of that width taken up by the core, in `tracercolour` (white by default). `0` has no core.
+ * `tracersoft` is `1` for a glow that fades all the way from the core to the edge, and nearer `0` for a solid bar with a crisp edge.
+ * `tracereven` counters perspective. At `0` a tracer fired away from you is wide near you and narrow far away, which looks like a cone. At `1` it is as wide on screen all along.
+ * `tracerglow` is how bright the glow is next to the core. Below `1` the core stands out more, with a deeper colour around it.
+ * A `fade` of `1` draws one bar where the shot is now. A longer one leaves copies behind it as it moves, unless `endfromprev` is set to cover the path since the last one.
 
 ## Particle collision
 

@@ -128,6 +128,8 @@ Particles allow you to add fire, rain, lasers, snow, etc.
 
 The `duration` attribute is how many milliseconds particles linked to something like a [trigger](#trigger) or [pusher](#pusher) carry on for once it has set them off or switched them off. `0` uses the trigger's `duration`, or the map's `triggerduration` if there isn't one, and `-1` is none.
 
+The **Tracer** type (`26`) is a clean glowing bar with round ends, for lasers and beams. The **Tracer** section of its editor sets the colour of its core (black for white), how much of its width the core takes up, how soft and how bright its glow is, and how even its width looks from end to end.
+
 ## Physics
 
 `/newent physics`
