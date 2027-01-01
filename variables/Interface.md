@@ -184,6 +184,7 @@ Menus, the HUD and the field of view.
 | `showtimestyle` | determines display style of remaining game time; 0 = seconds only, 1 = (minutes):(seconds to the thousandths place), 2 = (minutes):(seconds to the tenths place), 3 = (minutes):(seconds), no decimals, 4 = (minutes)m(seconds)s | `value` |
 | `showrealtime` | toggles display of local real time beneath gameplay time | `boolean` |
 | `deathanim` | 0 = hide player when dead, 1 = old death animation, 2 = ragdolls, 3 = ragdolls, but hide in duel/survivor | `value` |
+| `corpselimit` | how many dead bodies can stay behind after their owners respawn or leave, the oldest going first; 0 = none, so a body goes when its owner respawns | `value` |
 | `deathfade` | 0 = don't fade out dead players, 1 = fade them out | `value` |
 | `bloodsize` | sets the size of blood splatter | `value` |
 | `bloodfade` | determines the time (in milliseconds) for blood stains to disappear | `value` |
@@ -191,6 +192,7 @@ Menus, the HUD and the field of view.
 | `bloodsparks` | adds bubble like blood droplets, use with nogore = 1 | `value` |
 | `nogore` | 0 = gore is present, 1 = no blood | `value` |
 | `gibfade` | determines the time (in milliseconds) for giblets (body parts) to disappear | `value` |
+| `corpsefade` | how long a dead body stays, counted from the death; 0 = until its owner respawns | `milliseconds` |
 | `gibelasticity` | determines the coefficient of restituition for giblets (body parts) hitting walls or other surfaces | `value` |
 | `gibrelativity` | determines the factor by which player velocity is transfered to giblets (body parts) upon death | `value` |
 | `gibliquidcoast` | determines the speed at which giblets (body parts) can coast through liquids | `value` |
