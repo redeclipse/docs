@@ -193,6 +193,9 @@ Menus, the HUD and the field of view.
 | `nogore` | 0 = gore is present, 1 = no blood | `value` |
 | `gibfade` | determines the time (in milliseconds) for giblets (body parts) to disappear | `value` |
 | `corpsefade` | how long a dead body stays, counted from the death; 0 = until its owner respawns | `milliseconds` |
+| `corpsehealth` | how much damage from shots and explosions breaks a dead body up into pieces, 0 = none does | `value` |
+| `corpseblastscale` | multiplier of the damage explosions do to dead bodies, apart from those smaller than the body | `value` |
+| `corpsegrace` | how long after the death a body takes no damage, so that what killed someone doesn't break up their body too | `milliseconds` |
 | `corpsepushscale` | multiplier of how hard shots and explosions push dead bodies, 0 = not at all | `value` |
 | `gibpushscale` | multiplier of how hard shots and explosions push giblets, debris, and the pieces and vanities that came off someone, 0 = not at all | `value` |
 | `gibpushlift` | how fast a push lifts a giblet or other loose part that is lying on something, as a multiple of the push itself | `value` |
